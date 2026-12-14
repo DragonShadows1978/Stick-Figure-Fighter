@@ -239,7 +239,7 @@ def test_hit_flash_dodge_and_projectile_paths():
         events = set()
         for i in range(115):
             p1.input = InputState(right=i < 40, attack=i in (41, 69), jump=i == 88)
-            p2.input = InputState(left=i < 40, special=i == 92, shield=63 <= i <= 83)
+            p2.input = InputState(left=i < 40, special=i == 92, shield=62 <= i <= 83)
             game.game_loop.step()
             game._on_render(state)
             if any(effect.effect_type == EffectType.HIT_SPARK for effect in r.effects):

@@ -1,0 +1,20 @@
+{
+  "ticks": 3600,
+  "fighters": [
+    {
+      "edge": 1,
+      "episodes": 1,
+      "height": 0,
+      "height_span": []
+    },
+    {
+      "edge": 0,
+      "episodes": 0,
+      "height": 0,
+      "height_span": []
+    }
+  ],
+  "misses": 1,
+  "stdout": "artifacts/ps4/a1/mutants/f3_probe_v2.txt",
+  "sha256": "dff05d3191533c28f673176938d33d4c01d2d772a92d423e4ca3d16cbb2cc74e"
+}

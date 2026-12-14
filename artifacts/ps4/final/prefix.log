@@ -1,0 +1,23 @@
+20261213 first diff 154 equal prefix 153 probe t* 152 RED hurtbox t* 154 PASS
+20261214 first diff 222 equal prefix 221 probe t* 222 PASS hurtbox t* 222 PASS
+20261215 first diff 212 equal prefix 211 probe t* 212 PASS hurtbox t* 212 PASS
+20261216 first diff 227 equal prefix 226 probe t* 226 RED hurtbox t* 227 PASS
+20261217 first diff 542 equal prefix 541 probe t* 542 PASS hurtbox t* 542 PASS
+20261218 first diff 496 equal prefix 495 probe t* 496 PASS hurtbox t* 496 PASS
+20261219 first diff 234 equal prefix 233 probe t* 234 PASS hurtbox t* 234 PASS
+20261220 first diff 338 equal prefix 337 probe t* 338 PASS hurtbox t* 338 PASS
+20261221 first diff 275 equal prefix 274 probe t* 274 RED hurtbox t* 275 PASS
+20261222 first diff 496 equal prefix 495 probe t* 495 RED hurtbox t* 496 PASS
+20261223 first diff 312 equal prefix 311 probe t* 311 RED hurtbox t* 312 PASS
+20261224 first diff 264 equal prefix 263 probe t* 263 RED hurtbox t* 264 PASS
+20261225 first diff 454 equal prefix 453 probe t* 453 RED hurtbox t* 454 PASS
+20261226 first diff 709 equal prefix 708 probe t* 709 PASS hurtbox t* 709 PASS
+20261227 first diff 167 equal prefix 166 probe t* 167 PASS hurtbox t* 167 PASS
+20261228 first diff 183 equal prefix 182 probe t* 183 PASS hurtbox t* 183 PASS
+20261229 first diff 246 equal prefix 245 probe t* 245 RED hurtbox t* 246 PASS
+20261230 first diff 345 equal prefix 344 probe t* 343 RED hurtbox t* 345 PASS
+20261231 first diff 522 equal prefix 521 probe t* 520 RED hurtbox t* 522 PASS
+20261232 first diff 172 equal prefix 171 probe t* 171 RED hurtbox t* 172 PASS
+20261233 first diff 414 equal prefix 413 probe t* 413 RED hurtbox t* 414 PASS
+F4 probe RED 9 of 21
+F4 hurtbox PASS 21 of 21

@@ -1,0 +1,3 @@
+L174 [{'edge': 1, 'episodes': 1, 'height': 1, 'height_span': [2, 2]}, {'edge': 3, 'episodes': 2, 'height': 0, 'height_span': []}]
+baseline probe v2 21 traces [{'edge': 19873, 'episodes': 249, 'height': 17748}, {'edge': 19484, 'episodes': 176, 'height': 13164}] unsupported 70269 of 151200
+F3 BASE RED 70269 of 151200

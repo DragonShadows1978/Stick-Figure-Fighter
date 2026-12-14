@@ -1,0 +1,15 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+Initial y [[510.0, 510.0]] steps 115 case result {'events': ['dodge', 'flash', 'knockback', 'projectile', 'spark'], 'damage': 7.5}
+{'i': 61, 'y': np.float64(542.8084532103971), 'grounded': False, 'state': 'FALLING', 'shield': False, 'invincible': 0, 'dodge': None, 'afterimages': 0}
+{'i': 62, 'y': 510.0, 'grounded': True, 'state': 'DODGING', 'shield': True, 'invincible': 18, 'dodge': 'AIR_DODGE', 'afterimages': 0}
+{'i': 63, 'y': 510.0, 'grounded': True, 'state': 'DODGING', 'shield': True, 'invincible': 17, 'dodge': 'AIR_DODGE', 'afterimages': 0}
+{'i': 64, 'y': 510.0, 'grounded': True, 'state': 'DODGING', 'shield': True, 'invincible': 16, 'dodge': 'AIR_DODGE', 'afterimages': 1}
+{'i': 65, 'y': 510.0, 'grounded': True, 'state': 'DODGING', 'shield': True, 'invincible': 15, 'dodge': 'AIR_DODGE', 'afterimages': 1}
+{'i': 66, 'y': 510.0, 'grounded': True, 'state': 'DODGING', 'shield': True, 'invincible': 14, 'dodge': 'AIR_DODGE', 'afterimages': 1}
+First invincible dodge afterimage {'i': 64, 'y': 510.0, 'grounded': True, 'state': 'DODGING', 'shield': True, 'invincible': 16, 'dodge': 'AIR_DODGE', 'afterimages': 1}

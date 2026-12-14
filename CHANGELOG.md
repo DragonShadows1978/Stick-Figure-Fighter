@@ -19,3 +19,14 @@
   0.25, shake 3 px; M6 trace 89f6fd9c… equal to PS1; clips byte-identical to the seat's offscreen encodes; tests 96
   passed, 9 failed (the same :99 nine). D3 under machine load (load average 8): p99 21.77 ms RED, with sprites also
   RED under the same load (20.18 and 21.03 ms); a quiet-machine reading is pending.
+- 2026-12-14 | PS4 + A1 (David, 2026-12-14: "The floor is inconsistent LOL... They walk off the edge, but don't fall
+  until they get hit... Or just randomly fall. LOL"; plan docs/PLAN_PS4_FLOOR.md c56ca21). Fighters start on the main
+  platform at y = 510 (was 500, hovering) and stop being grounded on the first tick their hurtbox loses support; idle,
+  walking, running and landing fighters enter FALLING, moves in progress continue under the existing gravity, KO
+  respawns are unchanged. Before, grounded was cleared only by a hit, a jump or a respawn, so fighters stood on air past
+  edges. tests/test_ps1.py shield press moved from input 63 to 62 (assertions unchanged; the untouched game started
+  at y = 510 fails it the same way). Codex Astra 6.3 persistent, runs 20261214T054004Z-2099052 (STOP: lead probe
+  hurtbox width) and 20261214T060648Z-2261779. Lead recheck on X11 :2: probe v2 0 unsupported ticks; clip
+  byte-identical to the offscreen encode; tests 127 passed plus test_headless_match (> 50,000 FPS bar), which fails and
+  passes on both old and new code at load average ~12. AI walk-offs rose from 2 to 70 of 106 stock losses over 21
+  seeds: the policies were trained with the bug.

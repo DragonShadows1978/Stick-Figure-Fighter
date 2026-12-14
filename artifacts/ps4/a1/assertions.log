@@ -1,0 +1,6 @@
+Only 1 byte changed at tests/test_ps1.py:242
+Before ec1d09c7da09303c244bd2b48217f521180027f0d63992af127a3a22efb38b04
+After  266cb3ea633883f9500c1ae7db095e3b6eebdef41f7d464b09ef25e24b129224
+255 identical including whitespace and newline bf54454b763796bf15f156e1e4180b648b6cbcdcc644376d4a515f35eb9bdda8 b"        assert events == {'spark', 'flash', 'dodge', 'knockback', 'projectile'}\n"
+256 identical including whitespace and newline 46935a17fa7631b195f3512a4f1638ea41c1dc1ce6229bad00d2001d1a683cf7 b'        assert p2.damage_percent > 0\n'
+A1.2 assertion bytes PASS 2/2 no mask

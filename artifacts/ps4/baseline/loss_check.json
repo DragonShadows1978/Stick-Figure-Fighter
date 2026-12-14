@@ -1,0 +1,133 @@
+[
+  {
+    "seed": 20261213,
+    "tick": 649,
+    "player": 0,
+    "damage_in_window": [],
+    "walkoff": true
+  },
+  {
+    "seed": 20261213,
+    "tick": 558,
+    "player": 1,
+    "damage_in_window": [
+      500,
+      547
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261214,
+    "tick": 505,
+    "player": 0,
+    "damage_in_window": [
+      434
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261215,
+    "tick": 2395,
+    "player": 1,
+    "damage_in_window": [
+      2297
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261216,
+    "tick": 2384,
+    "player": 0,
+    "damage_in_window": [
+      2277
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261217,
+    "tick": 1232,
+    "player": 0,
+    "damage_in_window": [],
+    "walkoff": true
+  },
+  {
+    "seed": 20261217,
+    "tick": 1131,
+    "player": 1,
+    "damage_in_window": [
+      1033
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261218,
+    "tick": 498,
+    "player": 0,
+    "damage_in_window": [
+      464
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261218,
+    "tick": 630,
+    "player": 1,
+    "damage_in_window": [
+      505
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261222,
+    "tick": 2182,
+    "player": 1,
+    "damage_in_window": [
+      2002,
+      2022,
+      2062,
+      2106
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261225,
+    "tick": 2604,
+    "player": 0,
+    "damage_in_window": [
+      2490
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261225,
+    "tick": 2781,
+    "player": 1,
+    "damage_in_window": [
+      2666
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261231,
+    "tick": 234,
+    "player": 1,
+    "damage_in_window": [
+      69,
+      70,
+      72,
+      150
+    ],
+    "walkoff": false
+  },
+  {
+    "seed": 20261232,
+    "tick": 534,
+    "player": 0,
+    "damage_in_window": [
+      469,
+      471,
+      474
+    ],
+    "walkoff": false
+  }
+]

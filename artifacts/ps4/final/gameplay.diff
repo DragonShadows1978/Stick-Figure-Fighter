@@ -1,0 +1,100 @@
+--- 58d6505-lean
++++ PS4
+@@ -309,6 +309,15 @@
+         """Y position of the top surface."""
+         return self.y
+ 
++    # Prior art — SFF landing (2026), Ericson (2005) AABB intervals. PS4 shares contact across states.
++    # Unverified — lead to check "Ericson Real-Time Collision Detection AABB overlap".
++    @property
++    def standing_y(self) -> float:
++        return self.surface_y - FOOT_OFFSET
++
++    def overlaps_x(self, hurtbox: AABB) -> bool:
++        return hurtbox.right >= self.x and hurtbox.left <= self.x + self.width
++
+     @property
+     def contact_zone_y(self) -> float:
+         """Y position of the contact detection zone (OGC offset volume)."""
+@@ -709,6 +718,8 @@
+             if fighter_colors and i < len(fighter_colors):
+                 color = fighter_colors[i]
+             fighter = Fighter(player_id=i, stats=stats, spawn_pos=spawn_pos, color=color)
++            # Prior art — SFF landing height (2026), PS4 initial placement.
++            fighter.position.y = stage.main_platform.standing_y
+             self.fighters.append(fighter)
+ 
+     def add_projectile(self, projectile: Projectile):
+@@ -1528,15 +1539,13 @@
+         platforms_to_check = [self.state.stage.main_platform] + self.state.stage.platforms
+ 
+         for platform in platforms_to_check:
+-
+-            plat_aabb = platform.get_aabb()
+-            if hurtbox.right < plat_aabb.left or hurtbox.left > plat_aabb.right:
++            if not platform.overlaps_x(hurtbox):
+                 continue
+ 
+             if platform.passthrough and fighter.input.down:
+                 continue
+ 
+-            if platform.passthrough and foot_y > plat_aabb.top:
++            if platform.passthrough and foot_y > platform.surface_y:
+                 continue
+ 
+             distance_to_contact = platform.contact_zone_y - foot_y
+@@ -1563,18 +1572,24 @@
+     def _handle_platform_collision(self, fighter: Fighter):
+         """Handle collision between fighter and platforms."""
+         hurtbox = fighter.get_hurtbox_aabb()
+-
+-        main_plat = self.state.stage.main_platform
+-        self._check_platform_landing(fighter, main_plat, hurtbox)
+-
+-        for platform in self.state.stage.platforms:
++        stage = self.state.stage
++        platforms = (stage.main_platform, *stage.platforms)
++        for platform in platforms:
+             self._check_platform_landing(fighter, platform, hurtbox)
++
++        # Prior art — SFF PS4 plan and GameLoop landing (2026). PS4 adds support loss after movement.
++        if fighter.grounded and not any(
++            fighter.position.y == p.standing_y and p.overlaps_x(hurtbox) for p in platforms
++        ):
++            fighter.grounded = False
++            if fighter.state in (FighterState.IDLE, FighterState.WALKING,
++                                 FighterState.RUNNING, FighterState.LANDING):
++                fighter.state = FighterState.FALLING
++                fighter.state_frame = 0
+ 
+     def _check_platform_landing(self, fighter: Fighter, platform: Platform,
+                                  hurtbox: AABB):
+         """Check if fighter lands on a platform."""
+-        plat_aabb = platform.get_aabb()
+-
+         if fighter.velocity.y <= 0:
+             return
+ 
+@@ -1582,19 +1597,18 @@
+         prev_foot_y = foot_y - fighter.velocity.y
+ 
+         if platform.passthrough:
+-            if prev_foot_y >= plat_aabb.top:
++            if prev_foot_y >= platform.surface_y:
+                 return
+ 
+             if fighter.input.down:
+                 return
+ 
+-        if hurtbox.right < plat_aabb.left or hurtbox.left > plat_aabb.right:
++        if not platform.overlaps_x(hurtbox):
+             return
+ 
+         contact_zone_y = platform.contact_zone_y
+         if prev_foot_y <= contact_zone_y <= foot_y:
+-
+-            fighter.position.y = plat_aabb.top - FOOT_OFFSET
++            fighter.position.y = platform.standing_y
+             fighter.velocity.y = 0
+             fighter.grounded = True
+             fighter.can_double_jump = True

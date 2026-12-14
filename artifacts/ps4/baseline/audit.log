@@ -1,0 +1,3 @@
+Suite Counter({'pass': 96, 'RuntimeError: Cannot open display: :99': 9}) retained 96 of 96, added Counter()
+Checkpoint files and 600-tick records 49
+Literal lead readings matched 21 seeds. Loss windows matched 14 events, 2 qualifying.
