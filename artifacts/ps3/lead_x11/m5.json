@@ -1,0 +1,433 @@
+{
+  "stride_pixels": 71.67289699081394,
+  "locomotion_frames": 112,
+  "consecutive_ground": 52,
+  "max_phase_error": 9.71445146547012e-17,
+  "support_changes": 11,
+  "stance_slip": {
+    "count": 41,
+    "mean_px": 2.2182797604217763e-14,
+    "median_px": 0.0,
+    "max_px": 1.1368683772161603e-13,
+    "total_px": 9.094947017729282e-13
+  },
+  "all_entries_including_switches": {
+    "count": 112,
+    "mean_px": 0.3474833681740443,
+    "median_px": 0.0,
+    "max_px": 6.093476278982848,
+    "total_px": 38.918137235492964
+  },
+  "detail": [
+    {
+      "tick": 516,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": 0.6
+    },
+    {
+      "tick": 898,
+      "player": 0,
+      "slip_px": 5.684341886080802e-14,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.055809101737755384,
+      "expected": 0.055809101737755426,
+      "facing": 0.6
+    },
+    {
+      "tick": 1009,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": 1.0
+    },
+    {
+      "tick": 1010,
+      "player": 0,
+      "slip_px": 5.684341886080802e-14,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": 1.0
+    },
+    {
+      "tick": 1204,
+      "player": 0,
+      "slip_px": 2.842170943040401e-14,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": -1.0
+    },
+    {
+      "tick": 1307,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.047437736477091805,
+      "expected": 0.0474377364770918,
+      "facing": 0.6
+    },
+    {
+      "tick": 1623,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.04743773647709182,
+      "expected": 0.0474377364770918,
+      "facing": -0.6
+    },
+    {
+      "tick": 1671,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.04743773647709182,
+      "expected": 0.0474377364770918,
+      "facing": -1.0
+    },
+    {
+      "tick": 1672,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.8899999999999864,
+      "advance": 0.04032207600552812,
+      "expected": 0.040322076005528104,
+      "facing": -1.0
+    },
+    {
+      "tick": 1673,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": -0.8666666666666667
+    },
+    {
+      "tick": 1674,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.04743773647709182,
+      "expected": 0.0474377364770918,
+      "facing": -0.6
+    },
+    {
+      "tick": 1904,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.04743773647709182,
+      "expected": 0.0474377364770918,
+      "facing": -1.0
+    },
+    {
+      "tick": 1905,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.8899999999999864,
+      "advance": 0.04032207600552806,
+      "expected": 0.040322076005528104,
+      "facing": -1.0
+    },
+    {
+      "tick": 1969,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": 0.7333333333333333
+    },
+    {
+      "tick": 2241,
+      "player": 0,
+      "slip_px": 1.1368683772161603e-13,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.055809101737755426,
+      "expected": 0.055809101737755426,
+      "facing": -0.7333333333333333
+    },
+    {
+      "tick": 2573,
+      "player": 0,
+      "slip_px": 5.684341886080802e-14,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": -0.7333333333333333
+    },
+    {
+      "tick": 2817,
+      "player": 0,
+      "slip_px": 5.684341886080802e-14,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.04743773647709182,
+      "expected": 0.0474377364770918,
+      "facing": -0.6
+    },
+    {
+      "tick": 3446,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.3999999999999773,
+      "advance": 0.04743773647709182,
+      "expected": 0.0474377364770918,
+      "facing": 0.6
+    },
+    {
+      "tick": 3507,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 4.0,
+      "advance": 0.055809101737755426,
+      "expected": 0.055809101737755426,
+      "facing": -0.6
+    },
+    {
+      "tick": 3509,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "rAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775541,
+      "expected": 0.055809101737755426,
+      "facing": 0.06666666666666667
+    },
+    {
+      "tick": 3581,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 3.4000000000000057,
+      "advance": 0.04743773647709221,
+      "expected": 0.04743773647709219,
+      "facing": 0.6
+    },
+    {
+      "tick": 3583,
+      "player": 0,
+      "slip_px": 0.0,
+      "stance": "rAnkle",
+      "travel_px": 4.0,
+      "advance": 0.05580910173775544,
+      "expected": 0.055809101737755426,
+      "facing": -0.2
+    },
+    {
+      "tick": 3584,
+      "player": 0,
+      "slip_px": 2.842170943040401e-14,
+      "stance": "rAnkle",
+      "travel_px": 3.4000000000000057,
+      "advance": 0.04743773647709221,
+      "expected": 0.04743773647709219,
+      "facing": -0.3333333333333333
+    },
+    {
+      "tick": 218,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.380000000000109,
+      "advance": 0.033206415533966006,
+      "expected": 0.033206415533966,
+      "facing": -1.0
+    },
+    {
+      "tick": 220,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "rAnkle",
+      "travel_px": 2.380000000000109,
+      "advance": 0.033206415533966,
+      "expected": 0.033206415533966,
+      "facing": -1.0
+    },
+    {
+      "tick": 833,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "rAnkle",
+      "travel_px": 2.3799999999999955,
+      "advance": 0.03320641553396442,
+      "expected": 0.03320641553396442,
+      "facing": -0.2
+    },
+    {
+      "tick": 881,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.3799999999999955,
+      "advance": 0.03320641553396442,
+      "expected": 0.03320641553396442,
+      "facing": 0.6
+    },
+    {
+      "tick": 1162,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.3799999999999955,
+      "advance": 0.03320641553396442,
+      "expected": 0.03320641553396442,
+      "facing": 1.0
+    },
+    {
+      "tick": 1299,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": -0.6
+    },
+    {
+      "tick": 1300,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.3799999999999955,
+      "advance": 0.03320641553396442,
+      "expected": 0.03320641553396442,
+      "facing": -0.2
+    },
+    {
+      "tick": 1572,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": -0.6
+    },
+    {
+      "tick": 1573,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": -0.2
+    },
+    {
+      "tick": 1574,
+      "player": 1,
+      "slip_px": 1.1368683772161603e-13,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": 0.3333333333333333
+    },
+    {
+      "tick": 1576,
+      "player": 1,
+      "slip_px": 1.1368683772161603e-13,
+      "stance": "rAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": 0.8666666666666667
+    },
+    {
+      "tick": 1608,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.3799999999999955,
+      "advance": 0.03320641553396442,
+      "expected": 0.03320641553396442,
+      "facing": 0.6
+    },
+    {
+      "tick": 2419,
+      "player": 1,
+      "slip_px": 1.1368683772161603e-13,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.03906637121642814,
+      "expected": 0.03906637121642816,
+      "facing": 1.0
+    },
+    {
+      "tick": 2421,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "rAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.03906637121642814,
+      "expected": 0.03906637121642816,
+      "facing": 0.8666666666666667
+    },
+    {
+      "tick": 2672,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.03906637121642814,
+      "expected": 0.03906637121642816,
+      "facing": -0.7333333333333333
+    },
+    {
+      "tick": 2867,
+      "player": 1,
+      "slip_px": 5.684341886080802e-14,
+      "stance": "lAnkle",
+      "travel_px": 2.3799999999999955,
+      "advance": 0.03320641553396442,
+      "expected": 0.03320641553396442,
+      "facing": -0.6
+    },
+    {
+      "tick": 3364,
+      "player": 1,
+      "slip_px": 0.0,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": 0.6
+    },
+    {
+      "tick": 3365,
+      "player": 1,
+      "slip_px": 1.1368683772161603e-13,
+      "stance": "lAnkle",
+      "travel_px": 2.7999999999999545,
+      "advance": 0.0390663712164282,
+      "expected": 0.03906637121642816,
+      "facing": 0.3333333333333333
+    }
+  ]
+}

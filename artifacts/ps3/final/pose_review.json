@@ -1,0 +1,22 @@
+{
+  "script_draws": 4080,
+  "script_exposed": 4072,
+  "max_error": 0.0,
+  "blended_moves": {
+    "jump": 8
+  },
+  "grounded_script": {
+    "count": 3710,
+    "max_vertical_error_px": 0.0
+  },
+  "grounded_match": {
+    "count": 6578,
+    "max_vertical_error_px": 0.0
+  },
+  "sheet_crops": 748,
+  "sheet_joint_margin_px": 13.01678069496188,
+  "reel_ticks": 2040,
+  "reel_joint_margin_px": 19.0,
+  "gait_ticks": 112,
+  "gait_clock_max_error": 0.0
+}

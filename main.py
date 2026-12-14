@@ -85,7 +85,7 @@ class StickFighterGame:
                  p1_character: Optional[str] = None,
                  p2_character: Optional[str] = None,
                  training_mode: bool = False,
-                 use_sprites: bool = True):
+                 use_sprites: Optional[bool] = None):
         """Initialize the game."""
         self.display_name = display_name
         self.headless = headless
@@ -1706,8 +1706,8 @@ def main():
     parser.add_argument('--training', action='store_true',
                        help='Start in training mode with CPU opponent')
     art = parser.add_mutually_exclusive_group()
-    art.add_argument('--use-sprites', action='store_true', default=True,
-                     help='Use Full_Assets artwork (default)')
+    art.add_argument('--sprites', '--use-sprites', dest='use_sprites', action='store_true', default=None,
+                     help='Use PS1 eight-frame sprites instead of the live rig')
     art.add_argument('--procedural', dest='use_sprites', action='store_false',
                      help='Use the procedural line renderer')
 

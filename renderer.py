@@ -11,6 +11,7 @@ from dataclasses import dataclass, field
 from enum import Enum, auto
 
 from art_surface import Surface
+from fighter_art import FighterArt
 from arena_art import Arena
 from sprite_system import SpriteSystem, foot_line, FX_COLORS
 from game_engine import (
@@ -777,7 +778,7 @@ class X11Renderer:
 
     def __init__(self, width: int = None, height: int = None,
                  display_name: str = None, title: str = "Stick Figure Fighter",
-                 use_sprites: bool = True):
+                 use_sprites: Optional[bool] = None):
         self.width = width or CONFIG.screen_width
         self.height = height or CONFIG.screen_height
 
@@ -849,8 +850,10 @@ class X11Renderer:
 
         self.fighter_afterimages: dict = {}
 
-        self.sprite_system = SpriteSystem() if use_sprites else None
+        self.sprite_system = SpriteSystem() if use_sprites is not False else None
         self.use_sprites = bool(self.sprite_system and self.sprite_system.enabled)
+
+        self.rig = FighterArt(self.sprite_system) if use_sprites is None else None
 
         self.knockback_trails: dict = {}
 
@@ -1502,25 +1505,31 @@ class X11Renderer:
         offset_x += shake_x
         offset_y += shake_y
 
-        if hit_freeze_active and not is_afterimage:
-            vibration = 3 if hit_freeze_frame % 2 == 0 else -3
-            if fighter.grounded:
-                offset_x += vibration
-            else:
-                offset_y += vibration
-
-        tint = afterimage_color if is_afterimage else self._resolve_sprite_tint(fighter)
         stage = self.arena.stage if self.arena else None
-        sprite = self.sprite_system.pose(fighter, stage) if self.use_sprites else None
-        if sprite is not None:
-            ground = foot_line(fighter, stage)
-            hx, hy = sprite.draw(self.canvas, pos.x + offset_x, ground + offset_y,
-                                 fighter.facing_right, tint, alpha, outline=not is_afterimage)
+        sprite = None
+        if self.rig:
+            hx, hy = self.rig.paint(self.canvas, fighter, stage, hit_freeze_frame, self.shake_offset,
+                                    offset_x, offset_y, alpha, is_afterimage, afterimage_color)
+        else:
+            if hit_freeze_active and not is_afterimage:
+                vibration = 3 if hit_freeze_frame % 2 == 0 else -3
+                if fighter.grounded:
+                    offset_x += vibration
+                else:
+                    offset_y += vibration
+
+            tint = afterimage_color if is_afterimage else self._resolve_sprite_tint(fighter)
+            sprite = self.sprite_system.pose(fighter, stage) if self.use_sprites else None
+            if sprite is not None:
+                ground = foot_line(fighter, stage)
+                hx, hy = sprite.draw(self.canvas, pos.x + offset_x, ground + offset_y,
+                                     fighter.facing_right, tint, alpha, outline=not is_afterimage)
+        if self.rig or sprite is not None:
             if fighter.super_armor_active and not is_afterimage:
                 self.canvas.save()
-                self.canvas.color(self.colors['armor_gold'], .55)
                 self.canvas.width(2)
                 for radius in (15, 18):
+                    self.canvas.color(self.colors['armor_gold'], 1 if self.rig and radius == 15 else .55)
                     self.canvas.circle(hx, hy, radius)
                 self.canvas.restore()
             if not is_afterimage:
@@ -2428,6 +2437,8 @@ class X11Renderer:
             self.update_effects()
 
         stage = game_state.stage
+        if self.rig:
+            self.rig.paused = game_state.paused
         if self.use_sprites:
             self.prepare_stage(stage)
             self.arena.draw(self.canvas, game_state.fighters, self.shake_offset)

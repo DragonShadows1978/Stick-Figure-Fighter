@@ -1,0 +1,563 @@
+{
+  "transport": "offscreen",
+  "renderer": "sprites",
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 60,
+  "samples": 4080,
+  "frames": 2130,
+  "joints": [
+    "pelvis",
+    "shoulderMid",
+    "lShoulder",
+    "rShoulder",
+    "lHip",
+    "rHip",
+    "neckEnd",
+    "headCenter",
+    "lElbow",
+    "lWrist",
+    "rElbow",
+    "rWrist",
+    "lKnee",
+    "lAnkle",
+    "lToe",
+    "rKnee",
+    "rAnkle",
+    "rToe"
+  ],
+  "pairs": [
+    [
+      "ivy",
+      "block"
+    ],
+    [
+      "ivy",
+      "hit"
+    ],
+    [
+      "ivy",
+      "hook"
+    ],
+    [
+      "ivy",
+      "idle"
+    ],
+    [
+      "ivy",
+      "jab"
+    ],
+    [
+      "ivy",
+      "jump"
+    ],
+    [
+      "ivy",
+      "kick"
+    ],
+    [
+      "ivy",
+      "roundhouse"
+    ],
+    [
+      "ivy",
+      "run"
+    ],
+    [
+      "ivy",
+      "stance"
+    ],
+    [
+      "ivy",
+      "uppercut"
+    ],
+    [
+      "pyre",
+      "block"
+    ],
+    [
+      "pyre",
+      "hit"
+    ],
+    [
+      "pyre",
+      "hook"
+    ],
+    [
+      "pyre",
+      "idle"
+    ],
+    [
+      "pyre",
+      "jab"
+    ],
+    [
+      "pyre",
+      "jump"
+    ],
+    [
+      "pyre",
+      "kick"
+    ],
+    [
+      "pyre",
+      "roundhouse"
+    ],
+    [
+      "pyre",
+      "run"
+    ],
+    [
+      "pyre",
+      "stance"
+    ],
+    [
+      "pyre",
+      "uppercut"
+    ],
+    [
+      "rush",
+      "block"
+    ],
+    [
+      "rush",
+      "hit"
+    ],
+    [
+      "rush",
+      "hook"
+    ],
+    [
+      "rush",
+      "idle"
+    ],
+    [
+      "rush",
+      "jab"
+    ],
+    [
+      "rush",
+      "jump"
+    ],
+    [
+      "rush",
+      "kick"
+    ],
+    [
+      "rush",
+      "roundhouse"
+    ],
+    [
+      "rush",
+      "run"
+    ],
+    [
+      "rush",
+      "stance"
+    ],
+    [
+      "rush",
+      "uppercut"
+    ],
+    [
+      "zone",
+      "block"
+    ],
+    [
+      "zone",
+      "hit"
+    ],
+    [
+      "zone",
+      "hook"
+    ],
+    [
+      "zone",
+      "idle"
+    ],
+    [
+      "zone",
+      "jab"
+    ],
+    [
+      "zone",
+      "jump"
+    ],
+    [
+      "zone",
+      "kick"
+    ],
+    [
+      "zone",
+      "roundhouse"
+    ],
+    [
+      "zone",
+      "run"
+    ],
+    [
+      "zone",
+      "stance"
+    ],
+    [
+      "zone",
+      "uppercut"
+    ]
+  ],
+  "groups": [
+    {
+      "key": "rush_zone_idle",
+      "last_tick": [
+        140,
+        140
+      ],
+      "frames": 141
+    },
+    {
+      "key": "rush_zone_stance",
+      "last_tick": [
+        105,
+        105
+      ],
+      "frames": 106
+    },
+    {
+      "key": "rush_zone_run",
+      "last_tick": [
+        28,
+        28
+      ],
+      "frames": 29
+    },
+    {
+      "key": "rush_zone_jump",
+      "last_tick": [
+        50,
+        45
+      ],
+      "frames": 51
+    },
+    {
+      "key": "rush_zone_jab",
+      "last_tick": [
+        13,
+        17
+      ],
+      "frames": 18
+    },
+    {
+      "key": "rush_zone_hook",
+      "last_tick": [
+        21,
+        27
+      ],
+      "frames": 28
+    },
+    {
+      "key": "rush_zone_uppercut",
+      "last_tick": [
+        19,
+        25
+      ],
+      "frames": 26
+    },
+    {
+      "key": "rush_zone_kick",
+      "last_tick": [
+        17,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "rush_zone_roundhouse",
+      "last_tick": [
+        34,
+        49
+      ],
+      "frames": 50
+    },
+    {
+      "key": "rush_zone_block",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "rush_zone_hit",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "pyre_ivy_idle",
+      "last_tick": [
+        140,
+        140
+      ],
+      "frames": 141
+    },
+    {
+      "key": "pyre_ivy_stance",
+      "last_tick": [
+        105,
+        105
+      ],
+      "frames": 106
+    },
+    {
+      "key": "pyre_ivy_run",
+      "last_tick": [
+        32,
+        28
+      ],
+      "frames": 33
+    },
+    {
+      "key": "pyre_ivy_jump",
+      "last_tick": [
+        41,
+        49
+      ],
+      "frames": 50
+    },
+    {
+      "key": "pyre_ivy_jab",
+      "last_tick": [
+        23,
+        19
+      ],
+      "frames": 24
+    },
+    {
+      "key": "pyre_ivy_hook",
+      "last_tick": [
+        34,
+        27
+      ],
+      "frames": 35
+    },
+    {
+      "key": "pyre_ivy_uppercut",
+      "last_tick": [
+        31,
+        25
+      ],
+      "frames": 32
+    },
+    {
+      "key": "pyre_ivy_kick",
+      "last_tick": [
+        29,
+        23
+      ],
+      "frames": 30
+    },
+    {
+      "key": "pyre_ivy_roundhouse",
+      "last_tick": [
+        54,
+        39
+      ],
+      "frames": 55
+    },
+    {
+      "key": "pyre_ivy_block",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "pyre_ivy_hit",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "zone_rush_idle",
+      "last_tick": [
+        140,
+        140
+      ],
+      "frames": 141
+    },
+    {
+      "key": "zone_rush_stance",
+      "last_tick": [
+        105,
+        105
+      ],
+      "frames": 106
+    },
+    {
+      "key": "zone_rush_run",
+      "last_tick": [
+        28,
+        28
+      ],
+      "frames": 29
+    },
+    {
+      "key": "zone_rush_jump",
+      "last_tick": [
+        45,
+        50
+      ],
+      "frames": 51
+    },
+    {
+      "key": "zone_rush_jab",
+      "last_tick": [
+        17,
+        13
+      ],
+      "frames": 18
+    },
+    {
+      "key": "zone_rush_hook",
+      "last_tick": [
+        27,
+        21
+      ],
+      "frames": 28
+    },
+    {
+      "key": "zone_rush_uppercut",
+      "last_tick": [
+        25,
+        19
+      ],
+      "frames": 26
+    },
+    {
+      "key": "zone_rush_kick",
+      "last_tick": [
+        21,
+        17
+      ],
+      "frames": 22
+    },
+    {
+      "key": "zone_rush_roundhouse",
+      "last_tick": [
+        49,
+        34
+      ],
+      "frames": 50
+    },
+    {
+      "key": "zone_rush_block",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "zone_rush_hit",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "ivy_pyre_idle",
+      "last_tick": [
+        140,
+        140
+      ],
+      "frames": 141
+    },
+    {
+      "key": "ivy_pyre_stance",
+      "last_tick": [
+        105,
+        105
+      ],
+      "frames": 106
+    },
+    {
+      "key": "ivy_pyre_run",
+      "last_tick": [
+        28,
+        32
+      ],
+      "frames": 33
+    },
+    {
+      "key": "ivy_pyre_jump",
+      "last_tick": [
+        49,
+        41
+      ],
+      "frames": 50
+    },
+    {
+      "key": "ivy_pyre_jab",
+      "last_tick": [
+        19,
+        23
+      ],
+      "frames": 24
+    },
+    {
+      "key": "ivy_pyre_hook",
+      "last_tick": [
+        27,
+        34
+      ],
+      "frames": 35
+    },
+    {
+      "key": "ivy_pyre_uppercut",
+      "last_tick": [
+        25,
+        31
+      ],
+      "frames": 32
+    },
+    {
+      "key": "ivy_pyre_kick",
+      "last_tick": [
+        23,
+        29
+      ],
+      "frames": 30
+    },
+    {
+      "key": "ivy_pyre_roundhouse",
+      "last_tick": [
+        39,
+        54
+      ],
+      "frames": 55
+    },
+    {
+      "key": "ivy_pyre_block",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    },
+    {
+      "key": "ivy_pyre_hit",
+      "last_tick": [
+        21,
+        21
+      ],
+      "frames": 22
+    }
+  ]
+}

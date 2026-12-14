@@ -1,0 +1,835 @@
+[
+  {
+    "path": "checkpoints/anti_aggressive_v3/checkpoint_0100.npz",
+    "sha256": "cf61a76e834eef353dc6cee27641c06ff8cf3ed04c7dcf79d5f4df2804141f48",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "bddbbab134d3581aa77d874ef50fcca32aa90e1872565cf41b4804a99457c416",
+    "positions": [
+      [
+        761.732871938989,
+        359.6
+      ],
+      [
+        1114.3489999999974,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/anti_aggressive_v3/checkpoint_0200.npz",
+    "sha256": "88518320872aa36d769d3a88375616a2bf7836e80127562d631b6bf16ce35d78",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "a7dd53ee43b581425651eef6c1fd482036d4a1ded99ccb36764d89e643f0186c",
+    "positions": [
+      [
+        705.3102985932172,
+        238.49999999999997
+      ],
+      [
+        1135.5799999999947,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/anti_aggressive_v3/checkpoint_0300.npz",
+    "sha256": "520a2d14ff6a956a2d8bbf37a9596cb6976f50cf7032a5160c6e5fc372e577c2",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "0753a880f5640cabbd05badacb653167529d65d3e5003850d39addf8ec690764",
+    "positions": [
+      [
+        636.5530777842077,
+        322.3
+      ],
+      [
+        1135.5799999999947,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/anti_aggressive_v3/checkpoint_0400.npz",
+    "sha256": "53483c69769296762372d5428826c0e7ddd08374e166535a11741d24e437f7ac",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "e75669eac1f4ba4a3e125fe8889d61c88bc0bae1f9f883cd81d3e1f1b74a7795",
+    "positions": [
+      [
+        485.25309494708864,
+        302.2
+      ],
+      [
+        1134.3199999999952,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/anti_aggressive_v3/checkpoint_0500.npz",
+    "sha256": "fc7c734b2ea3bafed62f41a0a532c0ea66569e0e43571a1ed1729b9ea071ae70",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "91b2d0ea4d5db56fe04bd884c7405ce8e0d2e4fced30db8b9324cdea8e15fffd",
+    "positions": [
+      [
+        485.2844971335058,
+        380.0
+      ],
+      [
+        1049.6199999999967,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/anti_aggressive_v3/checkpoint_0600.npz",
+    "sha256": "9b4cec9158283f9ae31b57e974db0fc5f3f95f676e8d6316127b509dc267d712",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "190f762ad6a0685ea52c57bb99c63b5fd5e79f27ff4ff2ba268abbaf3b37eadc",
+    "positions": [
+      [
+        485.2844971335058,
+        380.0
+      ],
+      [
+        1135.9999999999945,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/anti_aggressive_v4/checkpoint_0100.npz",
+    "sha256": "7bc8d2f049a6979508bed9e70c42e65ef79d5240d8cb0cd82b5f435178a8db1c",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "ed577c96dd2c0f47c9f3e3d2b9be477153b02ceb7a33971ff96a7309b9fb3201",
+    "positions": [
+      [
+        643.8791723217284,
+        216.1
+      ],
+      [
+        1099.6195921249969,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/char_variety/flex_policy.npz",
+    "sha256": "2f8251f282bf23eeb782f988f800362e290a40be81bd03e0095584712794368c",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "c7db28be362779ab0fdc4d35b9d0edec17671c412e27ad79e0e0dea83c754f15",
+    "positions": [
+      [
+        752.8964999999995,
+        500
+      ],
+      [
+        1049.6199999999967,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/char_variety/rush_policy.npz",
+    "sha256": "a016c833c87741bb373d1d87c77a30d45945cc011db955bcec85ee1e82e6feaf",
+    "ticks": 120,
+    "frame": 118,
+    "actions_sha256": "4f91ff6ad97da2de9c7a30cf551632e035aa581979f284153bab301c604a62e4",
+    "positions": [
+      [
+        525.7659180142437,
+        510.0
+      ],
+      [
+        778.672921629281,
+        380.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/char_variety/zone_policy.npz",
+    "sha256": "a07afb4b21b1b070ec9944561a8ac830c4f1055eba76241fc948a409ace83d38",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "6ba48370026300cecedad6db6b300ab1845eb53e5c9133cfde9a100346774dd4",
+    "positions": [
+      [
+        676.7973909791517,
+        510.0
+      ],
+      [
+        825.1999999999996,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/crossgen_test/checkpoint_000030.npz",
+    "sha256": "5899c13f08671c31c1dfbe9522c5db78c4f6cdaafc46c653db78de698162755b",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "48aba262abcab7810a1cc33861700c687c68b05e4e1ab1b163ddf4c336325507",
+    "positions": [
+      [
+        636.5773697443499,
+        345.90000000000003
+      ],
+      [
+        1051.3402500000002,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/curriculum/checkpoint_phase1.npz",
+    "sha256": "244d526c604a254db41bd7ea8322bd8b0afc78862dd6686037f874a5afa21508",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "afa560d34ddce0005bb1ffe72851491f126c526a49916a810cf83280d0295afd",
+    "positions": [
+      [
+        942.9999999999997,
+        500
+      ],
+      [
+        1054.7999999999959,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/curriculum_v2/checkpoint_anti_aggro.npz",
+    "sha256": "f9a84e8c77a2ee5887d978a570b6264f41723dc9379bedd5872026c68ae0a3a0",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "6cd49a2c49d6df51cc8bc2b3429b92d71def7d8cc834cedd6e4312989ca9716b",
+    "positions": [
+      [
+        636.097007675945,
+        236.1
+      ],
+      [
+        797.2410523116579,
+        250.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/cycle2_1k/checkpoint_000100.npz",
+    "sha256": "98e39a332941b0b20c9d3d2216f3fb4abaf35428997dbd06a339ea6ebee361c9",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "f91e59c054baefb914f04f7fb9be065013f4ac0cdc61877e95f25f1b806513e3",
+    "positions": [
+      [
+        894.9845249999995,
+        500
+      ],
+      [
+        998.6063092419699,
+        467.3294715214678
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/cycle2_final/checkpoint_000100.npz",
+    "sha256": "e41783ae9ca796cf053e3310839a55ba4c72b72e2241bda2ca68ed1b457763e4",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "de3cf4eb227be1c34e9d6253b488224997bb0eebf0a9fa406a061150b633f46c",
+    "positions": [
+      [
+        960.0,
+        500
+      ],
+      [
+        1054.7999999999959,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/cycle3_1k/checkpoint_000100.npz",
+    "sha256": "d3ee261a03cf61031de202e1be00f6b0594e4e6743419169ece81b5c495e39ea",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "422047647dfd81808462d4cfb67d1280625806f8ad953d512619f8420c7cdce7",
+    "positions": [
+      [
+        351.0154749999998,
+        500
+      ],
+      [
+        615.7600000000027,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000100.npz",
+    "sha256": "f90400d4ca8b67f208501f7e0e4218c81855dc388020a4820a471852ef46cd3a",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "c3452e81d99b306e8bf9d69725c8bb7d8383c8aabb8bf8daafbc101a04783cbe",
+    "positions": [
+      [
+        686.8927624827547,
+        510.0
+      ],
+      [
+        815.9457499999993,
+        380.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000200.npz",
+    "sha256": "e8b9923fd452db3eca4a66f2a23b1dc816bc07832032535d69e93356d473ff5b",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "938ca8c102fc46eadacdb76f27149a919bace8ba4ee69aded6a36b066ad690b0",
+    "positions": [
+      [
+        357.69999999999965,
+        380.0
+      ],
+      [
+        633.1200000000015,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000300.npz",
+    "sha256": "164507ddb3e39226b6d2e72492fa55d6a95e54b9dcb538152d798b0283b417cb",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "f76c7089ef47e65507b8f4f62b3da1daefb795aa1fcc6820393688aed7179d0b",
+    "positions": [
+      [
+        481.0475220708524,
+        380.0
+      ],
+      [
+        738.7261999999978,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000400.npz",
+    "sha256": "1573a9b5370b4a695f0911f7e0da8205f09420ce21e5982ccd66ade0f7a48915",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "e9c96a21458d48840654860079a0aecb1101e3fc151e70eb66d4c9a141af07b4",
+    "positions": [
+      [
+        480.0,
+        215.29999999999993
+      ],
+      [
+        660.5975158562476,
+        366.59999999999997
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000500.npz",
+    "sha256": "a191d14c3ef4ed400b0f5bda7834cba61234176db6e413bf47e664e8abf2f055",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "7f8ef448d037b03718fb78faff2c566f3b4b9b50cecc027302060b67d7f55444",
+    "positions": [
+      [
+        480.0,
+        250.0
+      ],
+      [
+        608.2910000000018,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000600.npz",
+    "sha256": "7756a7dc0c4d1aa4e9f3e15700d871b035c9cab809387e3c97ee27ff6a750816",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "bcc685a8dd75ff5b8e0d538c0a4f7ab31efd631e39ab23a67376341c60c7211e",
+    "positions": [
+      [
+        515.0201228171462,
+        380.0
+      ],
+      [
+        802.7739501253068,
+        303.6
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000700.npz",
+    "sha256": "4a95b0310f2d22f8b4c131d0ad8094c793347ce03d629987959904ed20e615ee",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "e6a806ba448203336c4c406377581f5030b63e7fb2292321216192651ee88256",
+    "positions": [
+      [
+        642.5997909164072,
+        465.9999999999999
+      ],
+      [
+        812.063957983923,
+        250.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000800.npz",
+    "sha256": "12ff99006b022a9d9dc8567c54a44ea4a18ae924f714dab5960e8929c1dca56c",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "438690385a34bc19f9e2f960e8facf7686a527aeb69d114c19e01c97e4826c20",
+    "positions": [
+      [
+        958.29,
+        500
+      ],
+      [
+        1135.9999999999945,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_000900.npz",
+    "sha256": "81ab3f92bdacce2ce7352f716d562754f05ab18d29a763f1a5b0527267a80a90",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "6ae74118d22cf01b00f83f0ec7b45053628a8aedb763328c6d796df0542bcbf0",
+    "positions": [
+      [
+        900.4277718026376,
+        335.3
+      ],
+      [
+        1052.0489999999959,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/full_run/checkpoint_001000.npz",
+    "sha256": "f0291ce2fd1c0fada089e4c15a4ad167034fdf889f3dfc0c050b79b43cb11a97",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "913dcadd7200ba134942ea1042d7ed2e797593acd00d4e8d866ed9d3135121c0",
+    "positions": [
+      [
+        959.4,
+        500
+      ],
+      [
+        1135.9999999999945,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/multichar/flex_policy.npz",
+    "sha256": "02cfa204e004565e47edbf339d05adf1339d0a669252c3aacec2b9689a05c850",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "7946228d32d1fb4234e827069538878e39c412ae52cf55c0c9e50f02118d15ed",
+    "positions": [
+      [
+        468.19000000000017,
+        500
+      ],
+      [
+        755.3204729144143,
+        388.6
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/quick_test/checkpoint_000010.npz",
+    "sha256": "8a821cb1f0a18a951980f526f35e24ffde2683e6b6a54b746bd6ca1e6e96da4c",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "ee1253c3050a1a3d1ce1a87cfbe6a088539f04c4c5351e405e1b598e586f7908",
+    "positions": [
+      [
+        731.549999999999,
+        500
+      ],
+      [
+        916.9490000000001,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play/checkpoint_000100.npz",
+    "sha256": "3900b56586281068a61ac10a257f388e84f1699e0ab48b2605186b72f74c6043",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "b36e47f160e6644ac7c7b54b84dffe722b8d83cbb20dd743db04f5ddcfdfc134",
+    "positions": [
+      [
+        396.26249999999993,
+        500
+      ],
+      [
+        641.6855500000008,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play/checkpoint_000200.npz",
+    "sha256": "1eda8645705606f6b54502c3df0297d3fd606e1226b6693be4832d0dfea8c012",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "b8f02bc1971c1dfcffa457cda96e3da3725b2dc122483d59fe317b3dad7010a7",
+    "positions": [
+      [
+        454.40623542822016,
+        358.1
+      ],
+      [
+        800.0,
+        380.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1000/checkpoint_000100.npz",
+    "sha256": "481cbc251797e2902452cb25a840d776004d2d1dde8171944bb2b43152ebb0c5",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "0943d7c4691eae794dd5715037a7470bb9007304335f85997077672656d1fab6",
+    "positions": [
+      [
+        544.6354749999999,
+        500
+      ],
+      [
+        721.6000000000013,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000100.npz",
+    "sha256": "0e7a81af713feb5ed789233a30218c602b3bffc42160d2bf2897541b72a6ec13",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "8cee8836ff97740bba0d2c3a6f45ad23d954f4f542ac5249656c9b118215844d",
+    "positions": [
+      [
+        535.2020167815857,
+        337.32440726004734
+      ],
+      [
+        721.6000000000013,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000200.npz",
+    "sha256": "f05b6dc8f6ac744ad8a460a9516db72fbc56014c06ec14be720f367b640eb4ee",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "ed6b432d72c4211cedcb4657798e9aa2da7966d30356811f4d2282572e90adc7",
+    "positions": [
+      [
+        670.4770890218201,
+        250.0
+      ],
+      [
+        845.6399999999999,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000300.npz",
+    "sha256": "354902ad9a41d27b1d5e14971cf90db398746f316da15b828b87f13d393c352a",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "2a8f4524a7ec1a25c78e09712c2e35d5461b8595238e0bc2b5cd76b93921ea4e",
+    "positions": [
+      [
+        598.4427466326142,
+        186.02297865580113
+      ],
+      [
+        670.5733418790538,
+        368.20000000000005
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000400.npz",
+    "sha256": "5c5684e45d1ad146c6448fc98ce9b54758f7ed1d400a542a820f5dbf23382fcb",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "711c6cdd4f690f817587dc4b59ed23597e34b92177233c25240fb95ee2ad1aee",
+    "positions": [
+      [
+        484.91550286649414,
+        510.0
+      ],
+      [
+        586.5768542547899,
+        366.59999999999997
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000500.npz",
+    "sha256": "f9369a3b9d10f26dc1d1f7fa6f3efbb45cd0d2cb74f4f4bd9c7899c58652006d",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "b65c397bb8c408a0833787125dabb75ec7a7e6907ca5021093bc1a6e474ac6e4",
+    "positions": [
+      [
+        485.2844971335058,
+        380.0
+      ],
+      [
+        649.4604500000012,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000600.npz",
+    "sha256": "46583590898481e66d50d65473a03f48c771930e6fa5cc8ff8011cb3cafd6b81",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "cadfcd98b8ac2dfc58f2f2b7b38077ead8ad4e070b26bfbc3fb59b13ca458025",
+    "positions": [
+      [
+        406.6452506188294,
+        541.9999999999997
+      ],
+      [
+        603.2251177280634,
+        510.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000700.npz",
+    "sha256": "d7c024612469848da19a701b976fa9b1b127a67f13a7ec0a2150e8d64a1bb4a1",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "30f928f4c76fb21e4fa489458c018869e97a7ceac3a83fbf42c3737c15f7714e",
+    "positions": [
+      [
+        463.60814115376814,
+        375.2999999999997
+      ],
+      [
+        661.2483552622919,
+        510.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000800.npz",
+    "sha256": "e795022377a6ae166f1d0d8f4586ba11f5882df80885d1ec1b0761de0fd8017b",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "efa377258e5e5db1e427a7a315af167cecb9949983e131d769cdc2bfbc2f9f63",
+    "positions": [
+      [
+        631.6492298025372,
+        362.8
+      ],
+      [
+        615.1214219787273,
+        454.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_000900.npz",
+    "sha256": "29700f93bed93cfc960c72725c8e2bd7c5212871bdbccd1d117742d9836b3dd6",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "e17575c30d7a469b81e1e2689b84c8dc0f4d429779ec1b10dfedbee26de7b3c0",
+    "positions": [
+      [
+        467.539348305756,
+        380.0
+      ],
+      [
+        584.4330489260641,
+        333.6
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/self_play_1k/checkpoint_001000.npz",
+    "sha256": "fb2f0acc26db070033a6cba1efb7f275a18477408e40e86fb367f9053ec47494",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "7d73fc0c00afb199bbf61439dd694e065b158d1df3f002fab5b4fc6e7187460a",
+    "positions": [
+      [
+        528.4286453152188,
+        510.0
+      ],
+      [
+        698.720991065822,
+        410.20000000000005
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/test_100g/checkpoint_000050.npz",
+    "sha256": "830f0ecbd1730d8919ade34650e1a29fd72ce0d7a24bf65616e3eacf0ccf6a56",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "fb13adcd30dc5cf0a497544786cc93c71a31c7e2ab87df18a3d6c92fdec87d77",
+    "positions": [
+      [
+        93.46350000000032,
+        500
+      ],
+      [
+        853.1999999999991,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/test_20games/checkpoint_000010.npz",
+    "sha256": "a3a062acae79c7c8576f66377cc7f14430254dea8cc416e319d82141b9141832",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "4092c22d57e05615eb4c7217346a96e509b2b2bae6776c7659bd568ea12580ea",
+    "positions": [
+      [
+        758.9845249999995,
+        500
+      ],
+      [
+        800.0,
+        334.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/test_20games/checkpoint_000020.npz",
+    "sha256": "be978aff7bddec104a26aede9b87f7adef503a0dec664dc89ad698d9ed7ea731",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "f6434b6102ddf343d994a3f4c1ea5f6774722ffe44caab36b4a2ddc97daa001d",
+    "positions": [
+      [
+        752.8964999999995,
+        500
+      ],
+      [
+        800.0,
+        334.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/test_quick/checkpoint_000010.npz",
+    "sha256": "23f0ce246caa459631c43f3285d20b96dcb1747cd99f1e7a7880e77c950cb2d1",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "7a10da43886a611a43f0ad632471e962084e1148717f7ff1fc6af192beff438d",
+    "positions": [
+      [
+        349.1034999999998,
+        500
+      ],
+      [
+        648.2331672296377,
+        365.6
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/test_run/checkpoint_000010.npz",
+    "sha256": "777fa367d456318e837360523ec8d19a7ba83c49b8b90e3200d5407eeaef0e6c",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "6bcc7cd94a15b1997abe8e03249c776e4b583799c1c98356c687d72ef5eeb490",
+    "positions": [
+      [
+        752.8964999999995,
+        500
+      ],
+      [
+        800.0,
+        334.0
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/test_run/checkpoint_000020.npz",
+    "sha256": "01ea67d0bcaafdd5807fd23e9f47f44a7d66ae643c374e637ce6658c51a1f13d",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "dc48f5c1e727b4173cf93f60a54f48bb8312f9187fcdc7e3835ca4b4901294c1",
+    "positions": [
+      [
+        612.8476759816677,
+        510.0
+      ],
+      [
+        951.7668327703623,
+        365.6
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/training_run/checkpoint_000100.npz",
+    "sha256": "f8d83a1c74ec74d4a179c2f03b03050f7e91b8472a7ef4eeacf955d992d3addc",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "0228360cc47b9f67800635547a963264beef85cbd2a0d9c2f8db52c050a4cc9e",
+    "positions": [
+      [
+        575.2764999999998,
+        500
+      ],
+      [
+        800,
+        500
+      ]
+    ]
+  },
+  {
+    "path": "checkpoints/verify_test/checkpoint_000020.npz",
+    "sha256": "aea9c34ff8761a2d7bfcf1c8f6cc315c5c86f43fe23fe27c61198fc624936fff",
+    "ticks": 120,
+    "frame": 120,
+    "actions_sha256": "cc42232187ddb14fc2e7fe36616146db42defbb244cd4d2bf21983e2e8153986",
+    "positions": [
+      [
+        888.8964999999995,
+        500
+      ],
+      [
+        951.7668327703623,
+        365.6
+      ]
+    ]
+  }
+]

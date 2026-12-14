@@ -48,6 +48,9 @@ _text = _bind('show_text', None, _P, _S)
 _extents = _bind('text_extents', None, _P, _S, _P)
 _new = _bind('new_path', None, _P)
 _close = _bind('close_path', None, _P)
+_scale = _bind('scale', None, _P, _D, _D)
+_translate = _bind('translate', None, _P, _D, _D)
+_curve = _bind('curve_to', None, _P, _D, _D, _D, _D, _D, _D)
 
 
 class Surface:
@@ -129,6 +132,38 @@ class Surface:
         if r > 0:
             _arc(self.ctx, x, y, r, 0, math.tau)
             (_fill if filled else _stroke)(self.ctx)
+
+    # Prior art — Cairo (Worth & Packard 2005), Euclidean circle tangents and Bézier (1960s).
+    # PS3 adds tapered capsules, ellipses and curved strips. Unverified — lead to check "Cairo arc curve_to".
+    def taper(self, a, b, ra, rb):
+        v = b - a
+        length = abs(v)
+        if length <= abs(ra-rb):
+            p = a if ra >= rb else b
+            self.circle(p.real, p.imag, max(ra, rb), True)
+            return
+        angle = math.atan2(v.imag, v.real)
+        turn = math.acos((ra-rb)/length)
+        _arc(self.ctx, a.real, a.imag, ra, angle+turn, angle+math.tau-turn)
+        _arc(self.ctx, b.real, b.imag, rb, angle-turn, angle+turn)
+        _fill(self.ctx)
+
+    def ellipse(self, x, y, rx, ry):
+        _save(self.ctx)
+        _translate(self.ctx, x, y)
+        _scale(self.ctx, rx, ry)
+        _arc(self.ctx, 0, 0, 1, 0, math.tau)
+        _restore(self.ctx)
+        _fill(self.ctx)
+
+    def ribbon(self, a, b, bow, width):
+        _move(self.ctx, a.real, a.imag)
+        _curve(self.ctx, (a+bow).real, (a+bow).imag, (b+bow+width).real, (b+bow+width).imag,
+               (b+width).real, (b+width).imag)
+        _line(self.ctx, (b-width).real, (b-width).imag)
+        _curve(self.ctx, (b+bow-width).real, (b+bow-width).imag, (a+bow).real, (a+bow).imag,
+               a.real, a.imag)
+        _fill(self.ctx)
 
     def polygon(self, points):
         _move(self.ctx, *points[0])
