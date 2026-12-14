@@ -1,0 +1,6 @@
+palettes 6 ['ghost', 'ivy', 'pyre', 'rush', 'void', 'zone']
+moves 12 ['block', 'hit', 'hook', 'idle', 'jab', 'jump', 'kick', 'ko', 'roundhouse', 'run', 'stance', 'uppercut']
+pairs 72 frames per pair [8]
+reachable palettes 4 ['ivy', 'pyre', 'rush', 'zone']
+reachable moves 8 ['block', 'hit', 'idle', 'jab', 'jump', 'roundhouse', 'run', 'stance']
+reachable pairs 32
