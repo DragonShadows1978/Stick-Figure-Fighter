@@ -17,7 +17,7 @@ Cycle 5: Training Mode Visualization
 """
 import ctypes
 from ctypes import (
-    c_void_p, c_int, c_uint, c_ulong, c_char_p, c_long, c_short,
+    c_void_p, c_int, c_uint, c_ulong, c_char_p, c_long, c_short, c_ubyte,
     POINTER, Structure, byref, cast
 )
 import math
@@ -374,6 +374,92 @@ _x11.XSetWMProtocols.restype = Status
 
 _x11.XInternAtom.argtypes = [Display, c_char_p, Bool]
 _x11.XInternAtom.restype = Atom
+
+# XImage bindings for blitting RGBA sprite buffers (used by sprite renderer).
+# XDefaultVisual returns the visual; we pass it into XCreateImage and rely on
+# the server's default 24/32-bit TrueColor visual (standard on modern X servers).
+_x11.XDefaultVisual.argtypes = [Display, c_int]
+_x11.XDefaultVisual.restype = c_void_p
+
+_x11.XCreateImage.argtypes = [
+    Display,       # display
+    c_void_p,      # Visual*
+    c_uint,        # depth
+    c_int,         # format (ZPixmap=2)
+    c_int,         # offset
+    c_void_p,      # data
+    c_uint,        # width
+    c_uint,        # height
+    c_int,         # bitmap_pad
+    c_int,         # bytes_per_line (0 = computed)
+]
+_x11.XCreateImage.restype = c_void_p  # XImage*
+
+_x11.XPutImage.argtypes = [
+    Display, Drawable, GC, c_void_p,
+    c_int, c_int, c_int, c_int, c_uint, c_uint,
+]
+_x11.XPutImage.restype = c_int
+
+# XGetImage lets us read backbuffer pixels for proper alpha compositing.
+_x11.XGetImage.argtypes = [
+    Display, Drawable, c_int, c_int, c_uint, c_uint, c_ulong, c_int,
+]
+_x11.XGetImage.restype = c_void_p
+
+# XImage is an opaque struct in Python; its data field lives at a known
+# offset but easier: XInitImage() / direct member access via casts.
+# For our needs we only need to extract the data pointer.
+class _XImageHeader(Structure):
+    """Partial XImage layout — enough to read/write the `data` field safely.
+
+    Full layout from Xlib.h: width, height, xoffset, format, data, byte_order,
+    bitmap_unit, bitmap_bit_order, bitmap_pad, depth, bytes_per_line,
+    bits_per_pixel, red_mask, green_mask, blue_mask, obdata, f (funcs struct).
+    """
+    _fields_ = [
+        ("width", c_int),
+        ("height", c_int),
+        ("xoffset", c_int),
+        ("format", c_int),
+        ("data", c_void_p),
+        ("byte_order", c_int),
+        ("bitmap_unit", c_int),
+        ("bitmap_bit_order", c_int),
+        ("bitmap_pad", c_int),
+        ("depth", c_int),
+        ("bytes_per_line", c_int),
+        ("bits_per_pixel", c_int),
+        ("red_mask", c_ulong),
+        ("green_mask", c_ulong),
+        ("blue_mask", c_ulong),
+    ]
+
+AllPlanes = 0xFFFFFFFF
+
+# XDestroyImage is a macro — XFree works on the XImage struct directly on
+# modern libX11, but the portable primitive is XFree. We use XFree.
+_x11.XFree.argtypes = [c_void_p]
+_x11.XFree.restype = c_int
+
+# XImage returned by XGetImage must be freed via XDestroyImage (which frees
+# both the struct AND its Xlib-allocated data buffer). XDestroyImage is a
+# macro that dispatches through the image's `f.destroy_image` function
+# pointer. libX11 exposes `XDestroyImage` as an inline macro in C, so for
+# ctypes we instead call the destroy function directly. But libX11 also
+# exports `XFree` which leaks the data buffer. Safer: use `XImageFree`
+# indirection via the func-pointer inside the XImage struct. That's fiddly.
+# Simplest working approach on modern libX11: call into the image struct's
+# `f.destroy_image` at offset 72 (64-bit). Avoid that fragility entirely —
+# use Xutil.h-defined XDestroyImage if loadable via libXext/libX11.
+try:
+    _x11.XDestroyImage.argtypes = [c_void_p]
+    _x11.XDestroyImage.restype = c_int
+    _HAS_X_DESTROY_IMAGE = True
+except AttributeError:
+    _HAS_X_DESTROY_IMAGE = False
+
+ZPixmap = 2
 
 
 class XColor(Structure):
@@ -827,7 +913,8 @@ class X11Renderer:
     """X11-based renderer for the game."""
 
     def __init__(self, width: int = None, height: int = None,
-                 display_name: str = None, title: str = "Stick Figure Fighter"):
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: bool = False):
         self.width = width or CONFIG.screen_width
         self.height = height or CONFIG.screen_height
 
@@ -902,6 +989,25 @@ class X11Renderer:
 
         # Afterimage storage for fighters during dodge
         self.fighter_afterimages: dict = {}  # player_id -> list of (x, y, alpha, frame_data)
+
+        # Sprite renderer (Full_Assets SVG artwork). Falls back silently to
+        # procedural line-drawn rendering if the asset folder is missing or
+        # the sprite subsystem fails to initialize.
+        self.use_sprites = use_sprites
+        self.sprite_system = None
+        if use_sprites:
+            try:
+                from sprite_system import SpriteSystem
+                self.sprite_system = SpriteSystem(preload=True)
+                if not self.sprite_system.enabled:
+                    self.sprite_system = None
+                    self.use_sprites = False
+                else:
+                    self._visual = _x11.XDefaultVisual(self.display, self.screen)
+            except Exception as exc:
+                print(f"[renderer] sprite system disabled: {exc}")
+                self.sprite_system = None
+                self.use_sprites = False
 
         # Knockback trail storage for fighters in hitstun
         self.knockback_trails: dict = {}  # player_id -> list of (x, y) positions
@@ -1530,6 +1636,99 @@ class X11Renderer:
         _x11.XDrawString(self.display, self.buffer, self.gc,
                         int(x), int(y), text.encode(), len(text))
 
+    def blit_rgba(self, dst_x: int, dst_y: int, rgba: "np.ndarray"):
+        """Blit an RGBA ndarray into the back buffer with proper transparency.
+
+        Strategy: read the backbuffer pixels under the sprite footprint via
+        XGetImage, composite sprite pixels on top where alpha>16, then push
+        the merged tile back with XPutImage. This preserves the arena behind
+        transparent sprite pixels instead of flattening them to a flat color.
+
+        Assumes the X default visual is TrueColor 24/32-bit with little-endian
+        BGRX byte order (standard on modern Xorg/Xvfb).
+        """
+        import numpy as np
+
+        if rgba is None or rgba.size == 0:
+            return
+        h, w = rgba.shape[0], rgba.shape[1]
+
+        # Clip destination to screen bounds.
+        sx, sy = 0, 0
+        if dst_x < 0:
+            sx = -dst_x
+            dst_x = 0
+        if dst_y < 0:
+            sy = -dst_y
+            dst_y = 0
+        blit_w = min(w - sx, self.width - dst_x)
+        blit_h = min(h - sy, self.height - dst_y)
+        if blit_w <= 0 or blit_h <= 0:
+            return
+
+        region = rgba[sy:sy + blit_h, sx:sx + blit_w]
+        alpha_mask = region[..., 3] > 16  # treat low alpha as transparent
+
+        # Read existing backbuffer pixels under the sprite footprint so
+        # transparent pixels pass through cleanly (arena, platform, etc.).
+        bgrx = None
+        got = _x11.XGetImage(
+            self.display, self.buffer,
+            int(dst_x), int(dst_y),
+            int(blit_w), int(blit_h),
+            AllPlanes, ZPixmap,
+        )
+        if got:
+            try:
+                header = _XImageHeader.from_address(int(got))
+                bpp = header.bits_per_pixel
+                bpl = header.bytes_per_line
+                data_addr = header.data
+                if bpp == 32 and data_addr and bpl >= blit_w * 4:
+                    raw_bytes = ctypes.string_at(data_addr, bpl * blit_h)
+                    flat = np.frombuffer(raw_bytes, dtype=np.uint8).reshape(blit_h, bpl)
+                    bgrx = flat[:, : blit_w * 4].reshape(blit_h, blit_w, 4).copy()
+            except Exception:
+                bgrx = None
+            finally:
+                if _HAS_X_DESTROY_IMAGE:
+                    _x11.XDestroyImage(got)
+                else:
+                    _x11.XFree(got)
+
+        if bgrx is None:
+            # Readback failed — fall back to solid background fill (better
+            # than crashing). The arena sky color produces a rectangle but
+            # the mode still functions.
+            bgrx = np.zeros((blit_h, blit_w, 4), dtype=np.uint8)
+            bgrx[..., 0] = 5   # B
+            bgrx[..., 1] = 8   # G
+            bgrx[..., 2] = 20  # R
+
+        # Composite sprite pixels (opaque replacement) on top of readback.
+        bgrx[..., 0] = np.where(alpha_mask, region[..., 2], bgrx[..., 0])  # B
+        bgrx[..., 1] = np.where(alpha_mask, region[..., 1], bgrx[..., 1])  # G
+        bgrx[..., 2] = np.where(alpha_mask, region[..., 0], bgrx[..., 2])  # R
+        # leave bgrx[...,3] (X byte) as-is
+
+        bgrx_contig = np.ascontiguousarray(bgrx)
+        data_ptr = bgrx_contig.ctypes.data
+
+        ximage = _x11.XCreateImage(
+            self.display, self._visual, self.depth, ZPixmap, 0,
+            data_ptr, bgrx_contig.shape[1], bgrx_contig.shape[0],
+            32,  # bitmap_pad (32-bit alignment)
+            0,   # bytes_per_line: 0 -> let Xlib compute
+        )
+        if not ximage:
+            return
+        _x11.XPutImage(
+            self.display, self.buffer, self.gc, ximage,
+            0, 0, int(dst_x), int(dst_y),
+            bgrx_contig.shape[1], bgrx_contig.shape[0],
+        )
+        _x11.XFree(ximage)
+
     # =========================================================================
     # FPS COUNTER & FRAME GRAPH (Cycle 17)
     # =========================================================================
@@ -1625,6 +1824,41 @@ class X11Renderer:
         self.set_color_rgb(150, 150, 150)
         self.draw_text(graph_x, graph_y - 5, "FRAME")
 
+    def _resolve_sprite_tint(self, fighter: Fighter) -> Optional[Tuple[int, int, int]]:
+        """Pick the RGB tint for a sprite based on fighter state flags.
+
+        Mirrors the color-override cascade in the procedural draw path so
+        both render modes give the same gameplay feedback (damage flash,
+        super armor, counter stance, invincibility).
+        """
+        if getattr(fighter, '_damage_flash_frames', 0) > 0:
+            fighter._damage_flash_frames -= 1
+            return (255, 255, 255)
+        if fighter.super_armor_active:
+            return (255, 200, 50)
+        if fighter.counter_active:
+            return (100, 150, 255)
+        if fighter.invincible_frames > 0 and (fighter.invincible_frames // 4) % 2 == 0:
+            return (255, 255, 255)
+        return None
+
+    def _tint_sprite(self, sprite: np.ndarray, tint_rgb: Tuple[int, int, int]) -> np.ndarray:
+        """Return a tinted copy of `sprite` where opaque pixels are recolored.
+
+        Pure-color replacement on opaque pixels matches how the procedural
+        path recolors every line of the stick figure — we don't multiply
+        because the sprite is already a flat-lines style drawing, so a tint
+        that preserved per-pixel shading would look duller than intended.
+        """
+        alpha = sprite[..., 3:4]
+        tinted = sprite.copy()
+        mask = alpha > 0
+        mask3 = np.broadcast_to(mask, tinted[..., :3].shape)
+        color = np.array(tint_rgb, dtype=np.uint8)
+        solid = np.broadcast_to(color, tinted[..., :3].shape)
+        tinted[..., :3] = np.where(mask3, solid, tinted[..., :3])
+        return tinted
+
     def draw_stick_figure(self, fighter: Fighter, offset_x: int = 0, offset_y: int = 0,
                           alpha: float = 1.0, is_afterimage: bool = False,
                           afterimage_color: Optional[Tuple[int, int, int]] = None,
@@ -1641,6 +1875,63 @@ class X11Renderer:
         shake_x, shake_y = self.shake_offset if not is_afterimage else (0, 0)
         offset_x += shake_x
         offset_y += shake_y
+
+        # Sprite path: blit Full_Assets artwork instead of procedural lines.
+        # Afterimages still use the procedural path (they need color tinting
+        # that the sprite path doesn't support yet).
+        if (self.use_sprites and self.sprite_system is not None
+                and not is_afterimage):
+            sprite = self.sprite_system.get_sprite(fighter)
+            if sprite is not None:
+                # Hit-freeze vibration (same logic as procedural path below).
+                sprite_offset_x = offset_x
+                sprite_offset_y = offset_y
+                if hit_freeze_active:
+                    vibration = 3 if (hit_freeze_frame % 2) == 0 else -3
+                    if fighter.grounded:
+                        sprite_offset_x += vibration
+                    else:
+                        sprite_offset_y += vibration
+
+                # Visual state effects: recolor the opaque sprite pixels to
+                # match damage flash / super armor / counter stance / invincible
+                # so the sprite path has the same gameplay feedback as
+                # procedural rendering.
+                tint_rgb = self._resolve_sprite_tint(fighter)
+                if tint_rgb is not None:
+                    sprite = self._tint_sprite(sprite, tint_rgb)
+
+                # Sprite feet anchor: (90, 230) in sprite-local coords.
+                blit_x = int(pos.x) + sprite_offset_x - 90
+                blit_y = int(pos.y) + sprite_offset_y - 230
+                self.blit_rgba(blit_x, blit_y, sprite)
+
+                # Super armor glow: outline halo around the sprite.
+                if fighter.super_armor_active:
+                    self.set_color('armor_gold')
+                    cx = int(pos.x) + sprite_offset_x
+                    head_y = int(pos.y) + sprite_offset_y - 200
+                    for gx, gy in ((-2, 0), (2, 0), (0, -2), (0, 2)):
+                        self.draw_circle(cx + gx, head_y + gy, 18, filled=False)
+
+                # Draw hitbox / hurtbox debug overlays even in sprite mode.
+                if self.show_hitboxes:
+                    self.set_color('hitbox')
+                    for hitbox_aabb in fighter.get_active_hitbox_aabbs():
+                        self.draw_rect(
+                            hitbox_aabb.x, hitbox_aabb.y,
+                            hitbox_aabb.width, hitbox_aabb.height,
+                            filled=False,
+                        )
+                if self.show_hurtboxes:
+                    self.set_color('hurtbox')
+                    hurtbox = fighter.get_hurtbox_aabb()
+                    self.draw_rect(
+                        hurtbox.x, hurtbox.y,
+                        hurtbox.width, hurtbox.height,
+                        filled=False,
+                    )
+                return
 
         # Cycle 15: Hit freeze vibration (2-3 pixel oscillation)
         if hit_freeze_active and not is_afterimage:

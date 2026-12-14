@@ -138,7 +138,8 @@ class StickFighterGame:
                  stage_name: str = "battlefield",
                  p1_character: Optional[str] = None,
                  p2_character: Optional[str] = None,
-                 training_mode: bool = False):
+                 training_mode: bool = False,
+                 use_sprites: bool = False):
         """
         Initialize the game.
 
@@ -166,7 +167,8 @@ class StickFighterGame:
         if not headless:
             self.renderer = X11Renderer(
                 display_name=display_name,
-                title="Stick Figure Fighter"
+                title="Stick Figure Fighter",
+                use_sprites=use_sprites,
             )
 
         # Create input manager
@@ -2037,6 +2039,8 @@ def main():
                        help='Maximum frames (0 = no limit)')
     parser.add_argument('--training', action='store_true',
                        help='Start in training mode with CPU opponent')
+    parser.add_argument('--use-sprites', action='store_true',
+                       help='Render fighters using Full_Assets SVG sprite artwork')
 
     args = parser.parse_args()
 
@@ -2063,7 +2067,8 @@ def main():
         stage_name=args.stage,
         p1_character=args.p1,
         p2_character=args.p2,
-        training_mode=args.training
+        training_mode=args.training,
+        use_sprites=args.use_sprites,
     )
 
     try:
