@@ -1,0 +1,4 @@
+{"fighters": [{"grounded": true, "position": {"x": 600, "y": 510}}, {"grounded": true, "position": {"x": 1100, "y": 510}}]}
+{"fighters": [{"grounded": true, "position": {"x": 400, "y": 380}}, {"grounded": true, "position": {"x": 600, "y": 380}}]}
+{"fighters": [{"grounded": true, "position": {"x": 480, "y": 500}}, {"grounded": false, "position": {"x": 1100, "y": 700}}]}
+{"fighters": [{"grounded": true, "position": {"x": 1062, "y": 510}}, {"grounded": true, "position": {"x": 640, "y": 250}}]}
