@@ -1,0 +1,17 @@
+main.py: OK
+input_system.py: OK
+sprite_system.py: OK
+renderer.py: OK
+arena_art.py: OK
+art_surface.py: OK
+tests/test_ps1.py: OK
+game_engine.py: OK
+characters.py: OK
+policy.py: OK
+evaluate.py: OK
+docs/PLAN_PS1_SMOOTH_GRAPHICS.md: OK
+orders/PS1_SMOOTH_GRAPHICS.md: OK
+artifacts/ps1/REGISTRATION.md: OK
+artifacts/ps1/tools/screen.py: OK
+artifacts/ps1/tools/measure.py: OK
+artifacts/ps1/tools/visuals.py: OK

@@ -1,0 +1,4 @@
+artifacts/ps1/final/repeat offscreen timestamps 3601 presents/tick 1 tick-end elapsed_ns 60000628039
+artifacts/ps1/final/repeat/pacing.json frames 3600 p50/p99 ns 16664138.5 16946673.54 over 20 ms 0 over 33.3 ms 0 elapsed_ns 60000628039 flags [True, True, True]
+full match metadata, transport, states and action stream identical
+min ms 15.823573 max ms 17.406905

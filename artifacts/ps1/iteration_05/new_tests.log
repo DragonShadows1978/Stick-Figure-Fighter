@@ -1,0 +1,27 @@
+.F.........                                                              [100%]
+=================================== FAILURES ===================================
+_________ test_run_interpolates_between_keys_and_across_loop_boundary __________
+
+    def test_run_interpolates_between_keys_and_across_loop_boundary():
+        state = create_game('battlefield', 'RUSH', 'ZONE')
+        f = state.fighters[0]
+        system = SpriteSystem()
+        loop = GameLoop(state, headless=True)
+        f.input.right = True
+        poses = []
+        for _ in range(23):
+            loop.step()
+            poses.append(system.pose(f))
+        assert poses[2] == system.cache.pose('rush', 'run', 1)
+        assert len(set(poses[:21])) == 21
+>       assert poses[:2] == poses[21:]
+E       AssertionError: assert [Pose(lines=(...0, pupil=2.8)] == [Pose(lines=(...0, pupil=2.8)]
+E         
+E         At index 0 diff: Pose(lines=(((-19.44438873719956-4.696908091679747j), (-43.73224261480527+24.52957164299697j)), ((-43.73224261480527+24.52957164299697j), (-73.59574760014338+44.63292871170269j)), ((-73.59574760014338+44.63292871170269j), (-80.29472657045686+34.67624724085533j)), ((-16.255517051549703-51.955737238883906j), (-5.260301530666446-21.896549563959073j)), ((-5.260301530666446-21.896549563959073j), (-30.038594050968754-4.9887844935229j)), (0j, (10.962617592710467-45.38039922156536j)), ((-16.255517051549703-51.955737238883906j), (38.18075223697064-38.80506120424...
+E         
+E         ...Full output truncated (2 lines hidden), use '-vv' to show
+
+tests/test_ps1.py:57: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ps1.py::test_run_interpolates_between_keys_and_across_loop_boundary
+1 failed, 10 passed in 3.46s

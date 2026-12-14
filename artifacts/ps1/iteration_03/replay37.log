@@ -1,0 +1,11 @@
+Mon Dec 14 02:14:37 UTC 2026
+[AudioSystem] sounddevice not available - audio disabled
+mutated 37 intervals in /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/artifacts/ps1/iteration_03/replay37.json
+mutant exit=0
+[AudioSystem] sounddevice not available - audio disabled
+read /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/artifacts/ps1/iteration_03/replay37.json
+frame-count 3600
+over-33.3 ms 37 / 3600 share 0.010277777777777778
+p50 ms 16.665275 p99 ms 34.0
+S1 RED
+check exit=1

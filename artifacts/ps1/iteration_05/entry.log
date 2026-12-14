@@ -1,0 +1,64 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+270 countdown presents
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+go GameMode.MATCH 271 1 False
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+[DEBUG] FPS Display: ON
+[TRAINING] Hitbox Mode: HITBOX_ONLY
+[TRAINING] Frame Data: ON
+debug GameMode.MATCH 272 2 False
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+debug2 GameMode.MATCH 273 3 False
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+[PAUSED] Navigate with arrows, Enter to select
+pause GameMode.MATCH 274 3 True

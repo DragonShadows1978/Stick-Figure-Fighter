@@ -1,0 +1,1850 @@
+[
+  {
+    "game": "motion_frames/run_001.png",
+    "action": "run",
+    "tick": 1,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      476.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "b0ebf19bd9ad34316cacb72f5cc74e35c04c0aa261fbff5f6c3c5137622faecb"
+  },
+  {
+    "game": "motion_frames/run_002.png",
+    "action": "run",
+    "tick": 2,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      480.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "8b86a931e035ead6bff57fa1d555a060bda73c03d49c9538a837b8a3c7b5df2a"
+  },
+  {
+    "game": "motion_frames/run_003.png",
+    "action": "run",
+    "tick": 3,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      484.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "3b90bcb36ea5b01755bc8cc9dd43638475b1cc549423697b650c760421bdd474"
+  },
+  {
+    "game": "motion_frames/run_004.png",
+    "action": "run",
+    "tick": 4,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      488.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "1314e681a913aace524648a9ec5c03d3572a6b5e3d678d6b036d65044ed9796c"
+  },
+  {
+    "game": "motion_frames/run_005.png",
+    "action": "run",
+    "tick": 5,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      492.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "8d08abf3e7cc623f6b05ed78696ed3cf670317c8765dd7f5cd9a6ddbf003efbe"
+  },
+  {
+    "game": "motion_frames/run_006.png",
+    "action": "run",
+    "tick": 6,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      496.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "08884696cada831dc13c424c705585929fe62744ec99123bd55852c15c6ddb02"
+  },
+  {
+    "game": "motion_frames/run_007.png",
+    "action": "run",
+    "tick": 7,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      500.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "fc71d5fb05115b6350ad495308924dcc4120fb634f65d10b23b85b960f179d88"
+  },
+  {
+    "game": "motion_frames/run_008.png",
+    "action": "run",
+    "tick": 8,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      504.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "c8fbe5f8ccdd0aee1c12634333bedc61ccf3c00c712653708b759533f7150135"
+  },
+  {
+    "game": "motion_frames/run_009.png",
+    "action": "run",
+    "tick": 9,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      508.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "2337227918d5d823d6f589a83e122102664a3e6629f2093dc259d535a3079586"
+  },
+  {
+    "game": "motion_frames/run_010.png",
+    "action": "run",
+    "tick": 10,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      512.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "810c4e8eff9946389d14d5f8100262ca6dd74fea1b92d27e863b78f1a4445eab"
+  },
+  {
+    "game": "motion_frames/run_011.png",
+    "action": "run",
+    "tick": 11,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      516.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "d86f6a252573c5505cbac842ad6ee4ed76c6aac9f7146fb68119fe99da614cba"
+  },
+  {
+    "game": "motion_frames/run_012.png",
+    "action": "run",
+    "tick": 12,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      520.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "d17fa0b7acf7eeefac0c520dfccaba7ce7d0f0ff20cef5f2cbef57bcedbccacb"
+  },
+  {
+    "game": "motion_frames/run_013.png",
+    "action": "run",
+    "tick": 13,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      524.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "451801967b1e901ee6455034b3766cb21d653c02235586f45cbb790f240bbffb"
+  },
+  {
+    "game": "motion_frames/run_014.png",
+    "action": "run",
+    "tick": 14,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      528.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "fc82682990f66a41f456c158e0633c6a4b8f690bb36c0c026e4d6ace42aaf548"
+  },
+  {
+    "game": "motion_frames/run_015.png",
+    "action": "run",
+    "tick": 15,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      532.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "1522e052c6347b21c9d28004efc53b7aa21854938c07d5dbd832686381465ee7"
+  },
+  {
+    "game": "motion_frames/run_016.png",
+    "action": "run",
+    "tick": 16,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      536.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "1689c6bd30e25826e9b2ab9ff5b35e212fb760de8868a7419eee1328fe90d8f7"
+  },
+  {
+    "game": "motion_frames/run_017.png",
+    "action": "run",
+    "tick": 17,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      540.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "e3b37e1d7d52d801ae15ed3b421206f3c863c7759dd188633034fef5831ff372"
+  },
+  {
+    "game": "motion_frames/run_018.png",
+    "action": "run",
+    "tick": 18,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      544.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "2a828731364e345ff068548bb492a8c628176423b55d9adbe9c6e2bc790c1cb2"
+  },
+  {
+    "game": "motion_frames/run_019.png",
+    "action": "run",
+    "tick": 19,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      548.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "0f197ea467fccacff860fbe45de1b10237e677cf256b835101319689e2eb3622"
+  },
+  {
+    "game": "motion_frames/run_020.png",
+    "action": "run",
+    "tick": 20,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      552.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "e5ea313f285141b0cb411c9cbdba7d217c2fc62f28e0453de0b7c056004f6b69"
+  },
+  {
+    "game": "motion_frames/run_021.png",
+    "action": "run",
+    "tick": 21,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      556.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "1a7410083dfa1f8cf75e702f369bbd98081df8b2036406901f1c06eaf77cabdd"
+  },
+  {
+    "game": "motion_frames/run_022.png",
+    "action": "run",
+    "tick": 22,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      560.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "cff5592edb165454263f0f475850144f6317a73c4415fc22edc88924033cfd64"
+  },
+  {
+    "game": "motion_frames/run_023.png",
+    "action": "run",
+    "tick": 23,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      564.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "68cd80d78f82d37e6a365e03b2df5f7f704df311a2f27743fd33b336b0b2b63f"
+  },
+  {
+    "game": "motion_frames/run_024.png",
+    "action": "run",
+    "tick": 24,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      568.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "f9a44159867d65dce16d146b9fe19ef4f59c4abc611932e59f603e6e8ebaf0d2"
+  },
+  {
+    "game": "motion_frames/run_025.png",
+    "action": "run",
+    "tick": 25,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      572.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "147bdce28457cc182e2d0065f1b1da223b246f4f3e42f7011cd73254bdffb264"
+  },
+  {
+    "game": "motion_frames/run_026.png",
+    "action": "run",
+    "tick": 26,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      576.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "fa2fae664269ff5229e51e2a16ac87ac05d848a093e0eeb4cf074e9a509b3725"
+  },
+  {
+    "game": "motion_frames/run_027.png",
+    "action": "run",
+    "tick": 27,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      580.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "19b2f766a95247bad0aa78018bb2fc97f56f962fbe243da93daa0e94284790a1"
+  },
+  {
+    "game": "motion_frames/run_028.png",
+    "action": "run",
+    "tick": 28,
+    "xywh": [
+      399,
+      390,
+      258,
+      188
+    ],
+    "position": [
+      584.0,
+      510
+    ],
+    "velocity": [
+      4.0,
+      0
+    ],
+    "state": "WALKING",
+    "grounded": true,
+    "crop_bgr_sha256": "371f1e54e153e164abbd95009ab942408903a9f982c9a464dea845c310d7fcd2"
+  },
+  {
+    "game": "motion_frames/jump_001.png",
+    "action": "jump",
+    "tick": 1,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640,
+      510
+    ],
+    "velocity": [
+      0,
+      0
+    ],
+    "state": "IDLE",
+    "grounded": true,
+    "crop_bgr_sha256": "284f46f6e2ea6339987eb5f1c5f58969717230fbcdbd3dd3a8a071e1e678ff3b"
+  },
+  {
+    "game": "motion_frames/jump_002.png",
+    "action": "jump",
+    "tick": 2,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640,
+      510
+    ],
+    "velocity": [
+      0,
+      0
+    ],
+    "state": "IDLE",
+    "grounded": true,
+    "crop_bgr_sha256": "7a759cacb661776a7b2d453425b36cc2025ecefef3e246de9da2aa76660b5435"
+  },
+  {
+    "game": "motion_frames/jump_003.png",
+    "action": "jump",
+    "tick": 3,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      496.1
+    ],
+    "velocity": [
+      0.0,
+      -13.9
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "e649ad4a7d1808efc617ea5f9ba9bf4c60bce60778a4860cbc5665d1ff204fd6"
+  },
+  {
+    "game": "motion_frames/jump_004.png",
+    "action": "jump",
+    "tick": 4,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      482.8
+    ],
+    "velocity": [
+      0.0,
+      -13.3
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "a2c6a85df7a1d67c98aeefa22127f6572899e7b5feceef0a81250b5c49bc9fd4"
+  },
+  {
+    "game": "motion_frames/jump_005.png",
+    "action": "jump",
+    "tick": 5,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      470.1
+    ],
+    "velocity": [
+      0.0,
+      -12.700000000000001
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "87a1ae1d9d5ab2fd4079c875fba46ee1a6ff3514c63054417556daed47bdbe6a"
+  },
+  {
+    "game": "motion_frames/jump_006.png",
+    "action": "jump",
+    "tick": 6,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      458.0
+    ],
+    "velocity": [
+      0.0,
+      -12.100000000000001
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "30a5abb8554dff637011742ab5087313630e797beabfb6586b7a63128604aa8b"
+  },
+  {
+    "game": "motion_frames/jump_007.png",
+    "action": "jump",
+    "tick": 7,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      446.5
+    ],
+    "velocity": [
+      0.0,
+      -11.500000000000002
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "2355ea6e31a37cea2e82083555ee5933c5ac9130175e1604a09d32a093df2acd"
+  },
+  {
+    "game": "motion_frames/jump_008.png",
+    "action": "jump",
+    "tick": 8,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      435.6
+    ],
+    "velocity": [
+      0.0,
+      -10.900000000000002
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "2b1cddf0675003272a6a2488daf7d6d96d91cba6558199e752019975ad58e1cc"
+  },
+  {
+    "game": "motion_frames/jump_009.png",
+    "action": "jump",
+    "tick": 9,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      425.3
+    ],
+    "velocity": [
+      0.0,
+      -10.300000000000002
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "6e5608a79c5135e8ed0b64d715269f8748f6b1a8bc4a3f707595ce06f71e9f02"
+  },
+  {
+    "game": "motion_frames/jump_010.png",
+    "action": "jump",
+    "tick": 10,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      415.6
+    ],
+    "velocity": [
+      0.0,
+      -9.700000000000003
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "fbdb7f0b4ee52f6715eb0115c8099c90e4771aaece81ea1cf221c0d66763b837"
+  },
+  {
+    "game": "motion_frames/jump_011.png",
+    "action": "jump",
+    "tick": 11,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      406.5
+    ],
+    "velocity": [
+      0.0,
+      -9.100000000000003
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "15fc7ec079c147444c477ea36119606a2b1fd9a6abd0871eb193281789d37514"
+  },
+  {
+    "game": "motion_frames/jump_012.png",
+    "action": "jump",
+    "tick": 12,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      398.0
+    ],
+    "velocity": [
+      0.0,
+      -8.500000000000004
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "0fb278f0934edd326651ad5b1f471104023028e670cfba1f52c07a2e46ea37f6"
+  },
+  {
+    "game": "motion_frames/jump_013.png",
+    "action": "jump",
+    "tick": 13,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      390.1
+    ],
+    "velocity": [
+      0.0,
+      -7.900000000000004
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "f2e3c2be4ec49986d072df38f2beeee5f0065c3e5a571e1559cac604dc5e5b35"
+  },
+  {
+    "game": "motion_frames/jump_014.png",
+    "action": "jump",
+    "tick": 14,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      382.8
+    ],
+    "velocity": [
+      0.0,
+      -7.300000000000004
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "a1f05f4a786c1e721996b8004174290163fc8117914bfabfcda1691762dfda9b"
+  },
+  {
+    "game": "motion_frames/jump_015.png",
+    "action": "jump",
+    "tick": 15,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      376.1
+    ],
+    "velocity": [
+      0.0,
+      -6.700000000000005
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "6193f7be3eb2d532ebc74c1c0bdc77c21e0a704c59261d66e84ff2acd477753d"
+  },
+  {
+    "game": "motion_frames/jump_016.png",
+    "action": "jump",
+    "tick": 16,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      370.0
+    ],
+    "velocity": [
+      0.0,
+      -6.100000000000005
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "18dbb6bbda33e62d77768ae2e54b74a4421c8f8977df14059d90fc0d4169afae"
+  },
+  {
+    "game": "motion_frames/jump_017.png",
+    "action": "jump",
+    "tick": 17,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      364.5
+    ],
+    "velocity": [
+      0.0,
+      -5.500000000000005
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "175beb9adc96f8dd2fe031a356157e8b01b1aac8fbcea005a4a3fd318fe278b1"
+  },
+  {
+    "game": "motion_frames/jump_018.png",
+    "action": "jump",
+    "tick": 18,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      359.6
+    ],
+    "velocity": [
+      0.0,
+      -4.900000000000006
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "a62766464dad56659f501ab9d1545ae9ebe37af52884aa87ed6e63c4b62f1cf2"
+  },
+  {
+    "game": "motion_frames/jump_019.png",
+    "action": "jump",
+    "tick": 19,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      355.3
+    ],
+    "velocity": [
+      0.0,
+      -4.300000000000006
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "087f2d19d3fad1fa277b43e827ce94b741b19d8cfc705d9aa7597e2db4ee4b23"
+  },
+  {
+    "game": "motion_frames/jump_020.png",
+    "action": "jump",
+    "tick": 20,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      351.6
+    ],
+    "velocity": [
+      0.0,
+      -3.700000000000006
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "c20b6f7932f89c65816afc720a2d6f6092c256ac7dc3f51eeb597bd82c4669b7"
+  },
+  {
+    "game": "motion_frames/jump_021.png",
+    "action": "jump",
+    "tick": 21,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      348.5
+    ],
+    "velocity": [
+      0.0,
+      -3.100000000000006
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "2b744cedf93c6f5e3c82c09b15c303a2d2dc14cc9b467657fcaf0c685e77b929"
+  },
+  {
+    "game": "motion_frames/jump_022.png",
+    "action": "jump",
+    "tick": 22,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      346.0
+    ],
+    "velocity": [
+      0.0,
+      -2.5000000000000058
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "d2e748f131be8b88d13b4e19cd1f5bb15d77ac73ad95d7702cb1a1408ef328a4"
+  },
+  {
+    "game": "motion_frames/jump_023.png",
+    "action": "jump",
+    "tick": 23,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      344.1
+    ],
+    "velocity": [
+      0.0,
+      -1.9000000000000057
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "77f210334fe51e1f3d6464fe5e717e0efa4eb6173fc9f6f8fd64c04664008603"
+  },
+  {
+    "game": "motion_frames/jump_024.png",
+    "action": "jump",
+    "tick": 24,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      342.8
+    ],
+    "velocity": [
+      0.0,
+      -1.3000000000000056
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "ea6e7ff918ad12836d1c1644b42ce201370fc128a411170ef711ff5d672dbfbd"
+  },
+  {
+    "game": "motion_frames/jump_025.png",
+    "action": "jump",
+    "tick": 25,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      342.1
+    ],
+    "velocity": [
+      0.0,
+      -0.7000000000000056
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "64dbc39f75df687b60463c091d80f88d0b26f3bd670eb5c9ce156cc6a729e32d"
+  },
+  {
+    "game": "motion_frames/jump_026.png",
+    "action": "jump",
+    "tick": 26,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      342.0
+    ],
+    "velocity": [
+      0.0,
+      -0.10000000000000564
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "c342be0438e30cfbbdee4076ffc4fe88e643718253e9d51ebf0cae8d4ded6414"
+  },
+  {
+    "game": "motion_frames/jump_027.png",
+    "action": "jump",
+    "tick": 27,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      342.5
+    ],
+    "velocity": [
+      0.0,
+      0.49999999999999434
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "a3cb4093152a7c0a3f6e217bdc4e9f6efc720414c8d980c6fca78e2c1c08c5d1"
+  },
+  {
+    "game": "motion_frames/jump_028.png",
+    "action": "jump",
+    "tick": 28,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      343.6
+    ],
+    "velocity": [
+      0.0,
+      1.0999999999999943
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "f3a9724cfaa71ca294c531dca86610047bd6e23b692e7a670c578bcd9be5727c"
+  },
+  {
+    "game": "motion_frames/jump_029.png",
+    "action": "jump",
+    "tick": 29,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      345.3
+    ],
+    "velocity": [
+      0.0,
+      1.6999999999999944
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "f40af036512690aa73d8646d09e7f88477e2e3201fa2b8e859e9c40992872624"
+  },
+  {
+    "game": "motion_frames/jump_030.png",
+    "action": "jump",
+    "tick": 30,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      347.6
+    ],
+    "velocity": [
+      0.0,
+      2.2999999999999945
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "c7593df1495c680581a9aeaff61b3d917d804c626364e8ea17c728998b0a8c76"
+  },
+  {
+    "game": "motion_frames/jump_031.png",
+    "action": "jump",
+    "tick": 31,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      350.5
+    ],
+    "velocity": [
+      0.0,
+      2.8999999999999946
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "97afe34f7c6eb423fe154105cde923281bf2768e96a8f6fff4d26439fe557d60"
+  },
+  {
+    "game": "motion_frames/jump_032.png",
+    "action": "jump",
+    "tick": 32,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      354.0
+    ],
+    "velocity": [
+      0.0,
+      3.4999999999999947
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "b36dc3477308bc5f685120902d3ef39541f3f8579979c103e15c458cf54f3224"
+  },
+  {
+    "game": "motion_frames/jump_033.png",
+    "action": "jump",
+    "tick": 33,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      358.1
+    ],
+    "velocity": [
+      0.0,
+      4.099999999999994
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "e8b72402233437486ebde5a7a0bab27149f9a171b28055f7ec03b2df5a0ae243"
+  },
+  {
+    "game": "motion_frames/jump_034.png",
+    "action": "jump",
+    "tick": 34,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      362.8
+    ],
+    "velocity": [
+      0.0,
+      4.699999999999994
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "427ac6fe7d0b3e5af9854314c304c5bf006f3ce9439c71cdb434740869504a92"
+  },
+  {
+    "game": "motion_frames/jump_035.png",
+    "action": "jump",
+    "tick": 35,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      368.1
+    ],
+    "velocity": [
+      0.0,
+      5.299999999999994
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "9f0add3b54f819239da318a6e59aacf28cb3fd32a41385d1e968f2b772d1b3b4"
+  },
+  {
+    "game": "motion_frames/jump_036.png",
+    "action": "jump",
+    "tick": 36,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      374.0
+    ],
+    "velocity": [
+      0.0,
+      5.899999999999993
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "cc5bf9060ed07f2e58dc0e0078559b1dd9e089ed379711ce353e3982d28e7c88"
+  },
+  {
+    "game": "motion_frames/jump_037.png",
+    "action": "jump",
+    "tick": 37,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      380.5
+    ],
+    "velocity": [
+      0.0,
+      6.499999999999993
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "0698b968c37d5b0dbe2736a6622c5c4b6b341a289f1bbc39868efe3769b84fb6"
+  },
+  {
+    "game": "motion_frames/jump_038.png",
+    "action": "jump",
+    "tick": 38,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      387.59999999999997
+    ],
+    "velocity": [
+      0.0,
+      7.0999999999999925
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "d16ca21ca43cde74985c18aed36def0b5ee326d7460a7a155443d8c1e00145a2"
+  },
+  {
+    "game": "motion_frames/jump_039.png",
+    "action": "jump",
+    "tick": 39,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      395.29999999999995
+    ],
+    "velocity": [
+      0.0,
+      7.699999999999992
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "0f3cdd66b494f069efdd70b0e6ad502d73e6e934435210d9ab46f22f6ac6aa61"
+  },
+  {
+    "game": "motion_frames/jump_040.png",
+    "action": "jump",
+    "tick": 40,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      403.59999999999997
+    ],
+    "velocity": [
+      0.0,
+      8.299999999999992
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "affd8fcb18b8b7aa2df80ca65e5b44634d165e7216bb0bc38be702d445ddfb77"
+  },
+  {
+    "game": "motion_frames/jump_041.png",
+    "action": "jump",
+    "tick": 41,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      412.49999999999994
+    ],
+    "velocity": [
+      0.0,
+      8.899999999999991
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "42852e8e8e125426e888e9144a14333f9a2cf093ea0b6da0fbcfc101c8e4b14d"
+  },
+  {
+    "game": "motion_frames/jump_042.png",
+    "action": "jump",
+    "tick": 42,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      421.99999999999994
+    ],
+    "velocity": [
+      0.0,
+      9.499999999999991
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "69c064eea9ce3ffe357106cd9bb8a7586a804ee43afd4a6cf735bb1099dc53b7"
+  },
+  {
+    "game": "motion_frames/jump_043.png",
+    "action": "jump",
+    "tick": 43,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      432.0999999999999
+    ],
+    "velocity": [
+      0.0,
+      10.09999999999999
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "5a97c9aa201f9897ab67f4a749fa5260392ad634f7a51d40e715d1753e98bdf7"
+  },
+  {
+    "game": "motion_frames/jump_044.png",
+    "action": "jump",
+    "tick": 44,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      442.7999999999999
+    ],
+    "velocity": [
+      0.0,
+      10.69999999999999
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "9c30d62fef85753ec765ccb22aebd8a14b744504282817bbd8cda1f39de81941"
+  },
+  {
+    "game": "motion_frames/jump_045.png",
+    "action": "jump",
+    "tick": 45,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      454.0999999999999
+    ],
+    "velocity": [
+      0.0,
+      11.29999999999999
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "8967ddb333a58f7ce7ef5ae5a0000b11b21cdb9adf9985876466173ea2775251"
+  },
+  {
+    "game": "motion_frames/jump_046.png",
+    "action": "jump",
+    "tick": 46,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      465.9999999999999
+    ],
+    "velocity": [
+      0.0,
+      11.89999999999999
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "38b3fec2bdd6bf38bf2dba67e3fe4932a9ddb9fa6b16b3e6966eace33582d10b"
+  },
+  {
+    "game": "motion_frames/jump_047.png",
+    "action": "jump",
+    "tick": 47,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      478.4999999999999
+    ],
+    "velocity": [
+      0.0,
+      12.49999999999999
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "034512b474738266b29b5fa54a4c4cd75634974ba216729c4918275fb1741fb0"
+  },
+  {
+    "game": "motion_frames/jump_048.png",
+    "action": "jump",
+    "tick": 48,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      491.59999999999985
+    ],
+    "velocity": [
+      0.0,
+      13.099999999999989
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "4ce3ed1efe592c0625ac1c671bfb2602bf5b5fba544ccb212cce7079cc8f9704"
+  },
+  {
+    "game": "motion_frames/jump_049.png",
+    "action": "jump",
+    "tick": 49,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      505.29999999999984
+    ],
+    "velocity": [
+      0.0,
+      13.699999999999989
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "95a324d95f6c94b44155e6e05038787a15348abeaa8511f6ee1cd900726bf950"
+  },
+  {
+    "game": "motion_frames/jump_050.png",
+    "action": "jump",
+    "tick": 50,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      519.5999999999998
+    ],
+    "velocity": [
+      0.0,
+      14.299999999999988
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "ae3796a29e754a917774673a8599c425cbc9ff18aef2e906787c87616c7cdf48"
+  },
+  {
+    "game": "motion_frames/jump_051.png",
+    "action": "jump",
+    "tick": 51,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      534.4999999999998
+    ],
+    "velocity": [
+      0.0,
+      14.899999999999988
+    ],
+    "state": "JUMPING",
+    "grounded": false,
+    "crop_bgr_sha256": "caadb18a1df5ed42ffdd245d9974d187e90f7445277834c5ec715f9c14aa2270"
+  },
+  {
+    "game": "motion_frames/jump_052.png",
+    "action": "jump",
+    "tick": 52,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      510.0
+    ],
+    "velocity": [
+      0.0,
+      0
+    ],
+    "state": "LANDING",
+    "grounded": true,
+    "crop_bgr_sha256": "18e661dc62fd199b0590941c6873996969b5ea362f00aeefa1324a21d0f09eec"
+  },
+  {
+    "game": "motion_frames/jump_053.png",
+    "action": "jump",
+    "tick": 53,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      510.0
+    ],
+    "velocity": [
+      0,
+      0
+    ],
+    "state": "LANDING",
+    "grounded": true,
+    "crop_bgr_sha256": "4334b09eee1f696c9f713dc5fad01ba02a5c0adb9049725a8252f28074be3098"
+  },
+  {
+    "game": "motion_frames/jump_054.png",
+    "action": "jump",
+    "tick": 54,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      510.0
+    ],
+    "velocity": [
+      0,
+      0
+    ],
+    "state": "LANDING",
+    "grounded": true,
+    "crop_bgr_sha256": "9f9dabddc6239e97ce7ca07c07158cc4f11a56162307bfc62ba20a618f1ff3a9"
+  },
+  {
+    "game": "motion_frames/jump_055.png",
+    "action": "jump",
+    "tick": 55,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      510.0
+    ],
+    "velocity": [
+      0,
+      0
+    ],
+    "state": "LANDING",
+    "grounded": true,
+    "crop_bgr_sha256": "9584b64e8ad0a45a0847d25cb79aeccfbf8294c9dc426fc8caf6319c45f8056d"
+  },
+  {
+    "game": "motion_frames/jump_056.png",
+    "action": "jump",
+    "tick": 56,
+    "xywh": [
+      551,
+      190,
+      178,
+      385
+    ],
+    "position": [
+      640.0,
+      510.0
+    ],
+    "velocity": [
+      0,
+      0
+    ],
+    "state": "LANDING",
+    "grounded": true,
+    "crop_bgr_sha256": "f305d36ae4eb1f1f21d19c990271c80441d38803b2f6f7aa011294ffd2cce13c"
+  }
+]

@@ -1,0 +1,63 @@
+[AudioSystem] sounddevice not available - audio disabled
+argv ['main.py', '--quick', '--p1', 'RUSH', '--p2', 'ZONE', '--max-frames', '274']
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+last frame default (720, 1280, 4)
+argv ['main.py', '--quick', '--p1', 'RUSH', '--p2', 'ZONE', '--max-frames', '274', '--procedural']
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+last frame procedural (720, 1280, 4)
+argv ['main.py', '--quick', '--p1', 'RUSH', '--p2', 'ZONE', '--max-frames', '274', '--use-sprites']
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+last frame sprites (720, 1280, 4)
+default == --use-sprites True
+default vs --procedural differing RGB pixels 920398
