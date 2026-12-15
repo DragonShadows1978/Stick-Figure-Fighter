@@ -1,0 +1,34 @@
+{
+  "clips": {
+    "walk_reel_quarter.mp4": {
+      "sha256": "1d9c94d39b661c2de470418de9b8dbe69fabe45ca770fa2c16a95d999ae53f1f",
+      "probe": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "60/1",
+        "nb_read_packets": "10496"
+      },
+      "ps5i_sha256": null
+    },
+    "walk_reel.mp4": {
+      "sha256": "580b7eb9054a182a68a6bebe9ef8b97f750f32209ab5547eabd4e905df846487",
+      "probe": {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "60/1",
+        "nb_read_packets": "2624"
+      },
+      "ps5i_sha256": null
+    }
+  },
+  "checks": {
+    "current_full_equal_to_ps5i_current": 2624,
+    "current_sent_equal_to_ps5i_current": 2624,
+    "proposed_full_equal_to_ps5i_proposed": 2228,
+    "frames": 2624
+  },
+  "still": "artifacts/ps5_ga2/look_final/clip_quarter_grab_out_of_tilt.png",
+  "still_frame": 7516
+}

@@ -179,6 +179,18 @@ def test_attack_from_a_walk_keeps_the_rig_above_the_pelvis_and_steps(sprites):
     assert lifts >= 1
 
 
+@pytest.mark.parametrize('character', ROSTER)
+def test_stop_inside_a_forward_tilt_plants_its_closing_step_on_time(character, sprites):
+    rows = play(sprites, character, [(20, {}), (40, dict(right=True)), (1, dict(right=True, attack=True)), (70, {})])
+    first = next(i for i, r in enumerate(rows) if r['state'] == FighterState.ATTACKING)
+    assert rows[first + 1]['x'] > rows[first]['x']
+    stop = next(i for i in range(first + 1, len(rows)) if rows[i]['x'] == rows[i-1]['x'])
+    assert rows[stop - 1]['state'] == FighterState.ATTACKING
+    downs = [i for i in range(first + 1, len(rows)) for s in 'lr' if touching(rows[i], s) and not touching(rows[i-1], s)]
+    assert downs and abs(max(downs) - stop) <= 12
+    assert touching(rows[-1], 'l') and touching(rows[-1], 'r')
+
+
 def test_jump_and_landing_keep_natural_bends_and_replant(sprites):
     rows = play(sprites, 'FLEX', [(10, {}), (1, dict(jump=True)), (80, {})])
     assert any(not r['grounded'] for r in rows) and rows[-1]['grounded']
