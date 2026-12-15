@@ -1,0 +1,9 @@
+# command: python3 -m pytest -q -p no:cacheprovider tests/test_ps1.py::test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press
+# cwd: /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps5ga2
+# DISPLAY=:2
+# start: 2026-12-14T22:03:21-05:00
+# loadavg before: (23.7060546875, 27.9501953125, 30.7744140625)
+# loadavg after: (23.81005859375, 27.90087890625, 30.7431640625)
+.                                                                        [100%]
+1 passed in 0.72s
+# exit code: 0

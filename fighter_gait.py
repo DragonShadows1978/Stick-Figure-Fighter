@@ -15,6 +15,7 @@ FOOT = abs(_REST['lToe'] - _REST['lAnkle']) * SCALE
 LEG = THIGH + SHIN
 IDLE_PERIOD = STATE_TO_MOVE[FighterState.IDLE][2] * LAST
 LOCO = (FighterState.IDLE, FighterState.WALKING, FighterState.RUNNING)
+ATTACKS = (FighterState.ATTACKING, FighterState.SPECIAL, FighterState.COUNTER, FighterState.REFLECTING)
 UPPER = ('torso_tilt', 'head_tilt', 'neck_len', 'squash', 'l_shoulder', 'l_elbow', 'r_shoulder', 'r_elbow')
 ARM = ('Shoulder', 'Elbow', 'Wrist')
 ARM_PARAMS = ('l_shoulder', 'l_elbow', 'r_shoulder', 'r_elbow')
@@ -111,6 +112,7 @@ class Gait:
         self.closed = True
         self.ratio = 0.
         self._offset = {'l': 0., 'r': 0.}
+        self.carry = None
 
     def _upper(self, sign):
         rest = DEFAULT_POSE | sample_track(MOVES['idle']['track'], (self.clock % IDLE_PERIOD) / IDLE_PERIOD)
@@ -165,8 +167,10 @@ class Gait:
         foot.pitch = T.TOE_PUSH_DEG*(1-u)**3 - T.TOE_UP_DEG*sin(pi*u)*u
         return False
 
-    def _step(self, homes, facing, running, loco):
+    def _step(self, homes, facing, running, loco, stance=None):
         feet = self.feet
+        seat = stance or homes
+        shut = stance or {s: homes[s] - self._offset[s] for s in SIDES}
         v = self.v
         speed = abs(v)
         moving = speed > T.MOVING
@@ -191,7 +195,7 @@ class Gait:
                 rem = foot.span - foot.age
                 target = homes[s] + v*rem + direction*ahead if moving and foot.kind == 'step' else None
                 if foot.kind == 'close' and moving and 0 < self.ratio < 1:
-                    target = homes[s] - self._offset[s] + v / (1 - self.ratio)
+                    target = shut[s] + v / (1 - self.ratio)
                 self._swing(foot, target)
             else:
                 foot.age += 1
@@ -209,11 +213,14 @@ class Gait:
             if speed < T.STOP_SPEED and self.acc * direction < 0 and abs(self.push) < T.STOP_SPEED:
                 if self.closed:
                     return
-                trail = max(SIDES, key=lambda k: (homes[k] - feet[k].x) * direction)
+                if stance:
+                    trail = max(SIDES, key=lambda k: abs(stance[k] - feet[k].x))
+                else:
+                    trail = max(SIDES, key=lambda k: (homes[k] - feet[k].x) * direction)
                 if trail != self.pivot and feet[trail].planted and feet[OTHER[trail]].planted and feet[OTHER[trail]].age >= T.MIN_DOUBLE:
                     self.closed = True
                     rest = v / (1 - self.ratio) if 0 < self.ratio < 1 else 0.
-                    self._lift(feet[trail], homes[trail] - self._offset[trail] + rest, T.SETTLE_SWING, 'close')
+                    self._lift(feet[trail], shut[trail] + rest, T.SETTLE_SWING, 'close')
                     self.settles = 1
                 return
             lags = {s: (homes[s] - feet[s].x) * direction for s in SIDES}
@@ -233,13 +240,13 @@ class Gait:
             self.still += 1
             if self.still >= T.STILL_WAIT and all(f.planted for f in feet.values()):
                 tol = T.SETTLE_TOL if self.settles == 0 else T.SETTLE_TOL_SECOND
-                worst = max(SIDES, key=lambda k: abs(feet[k].x - homes[k]))
+                worst = max(SIDES, key=lambda k: abs(feet[k].x - seat[k]))
                 foot, other = feet[worst], feet[OTHER[worst]]
-                if abs(foot.x - homes[worst]) > tol and other.age >= T.MIN_DOUBLE and \
+                if abs(foot.x - seat[worst]) > tol and other.age >= T.MIN_DOUBLE and \
                         not (turning and self.pivot == worst):
-                    target = homes[worst]
+                    target = seat[worst]
                     if self.settles:
-                        target = other.x + homes[worst] - homes[OTHER[worst]]
+                        target = other.x + seat[worst] - seat[OTHER[worst]]
                     self._lift(foot, target, T.SETTLE_SWING, 'settle')
                     self.settles += 1
 
@@ -362,6 +369,11 @@ class Gait:
         ground = foot_line(f, stage)
         sx = SCALE * facing
         hips_rel = {s: complex(joints[s + 'Hip'].real * sx, joints[s + 'Hip'].imag * SCALE) for s in SIDES}
+        if not freeze:
+            if f.state not in ATTACKS:
+                self.carry = None
+            elif abs(self.v) > T.MOVING:
+                self.carry = base.move
         if loco:
             homes = {s: px + _REST[s + 'Hip'].real * sx * profile for s in SIDES}
             self._offset = {s: _REST[s + 'Hip'].real * sx * (profile - 1) for s in SIDES}
@@ -385,7 +397,12 @@ class Gait:
             elif self.pivot is None and abs(facing) < 1.:
                 planted = [s for s in SIDES if self.feet[s].planted]
                 self.pivot = max(planted, key=lambda k: self.feet[k].age) if planted else None
-            self._step(homes, facing, running, loco)
+            # Prior art (PS5_G_A2): none known to me for closing a stop inside a carried attack on the standing stance;
+            # unverified, lead to check "procedural stepping stop inside attack animation foot settle".
+            stance = None
+            if not loco and self.carry == base.move:
+                stance = {s: px + _REST[s + 'Hip'].real * sx for s in SIDES}
+            self._step(homes, facing, running, loco, stance)
         speed = abs(self.v)
         if loco:
             crouch = (T.RUN_CROUCH if running else T.WALK_CROUCH) * min(2., speed / T.WALK_REF)
