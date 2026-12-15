@@ -1,0 +1,716 @@
+{
+  "task": "reel",
+  "paths": [
+    "walk_reel.mp4",
+    "walk_reel_quarter.mp4"
+  ],
+  "frames": [
+    2624,
+    10496
+  ],
+  "decoded_frames_hash_checked": 2624,
+  "labels": [
+    "Current",
+    "Proposed"
+  ],
+  "sides": {
+    "current": {
+      "side": "current",
+      "game": "/tmp/ps5i/current",
+      "task": "reel",
+      "frames": 2624,
+      "pose_source": "Animator",
+      "transport": "X11 :2",
+      "equal_to_side_reel_record": null,
+      "timeline": [
+        {
+          "character": "RUSH",
+          "label": "idle",
+          "start_frame": 0,
+          "ticks": 45
+        },
+        {
+          "character": "RUSH",
+          "label": "start_walk_right",
+          "start_frame": 45,
+          "ticks": 90
+        },
+        {
+          "character": "RUSH",
+          "label": "stop",
+          "start_frame": 135,
+          "ticks": 45
+        },
+        {
+          "character": "RUSH",
+          "label": "turn_walk_left",
+          "start_frame": 180,
+          "ticks": 70
+        },
+        {
+          "character": "RUSH",
+          "label": "stop",
+          "start_frame": 250,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "walk_right",
+          "start_frame": 290,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "turn_in_walk_left",
+          "start_frame": 330,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "stop",
+          "start_frame": 370,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "run_right",
+          "start_frame": 410,
+          "ticks": 60
+        },
+        {
+          "character": "RUSH",
+          "label": "stop_from_run",
+          "start_frame": 470,
+          "ticks": 45
+        },
+        {
+          "character": "RUSH",
+          "label": "turn_walk_left",
+          "start_frame": 515,
+          "ticks": 35
+        },
+        {
+          "character": "RUSH",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 550,
+          "ticks": 1
+        },
+        {
+          "character": "RUSH",
+          "label": "out_of_tilt",
+          "start_frame": 551,
+          "ticks": 75
+        },
+        {
+          "character": "RUSH",
+          "label": "idle",
+          "start_frame": 626,
+          "ticks": 30
+        },
+        {
+          "character": "ZONE",
+          "label": "idle",
+          "start_frame": 656,
+          "ticks": 45
+        },
+        {
+          "character": "ZONE",
+          "label": "start_walk_right",
+          "start_frame": 701,
+          "ticks": 90
+        },
+        {
+          "character": "ZONE",
+          "label": "stop",
+          "start_frame": 791,
+          "ticks": 45
+        },
+        {
+          "character": "ZONE",
+          "label": "turn_walk_left",
+          "start_frame": 836,
+          "ticks": 70
+        },
+        {
+          "character": "ZONE",
+          "label": "stop",
+          "start_frame": 906,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "walk_right",
+          "start_frame": 946,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "turn_in_walk_left",
+          "start_frame": 986,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "stop",
+          "start_frame": 1026,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "run_right",
+          "start_frame": 1066,
+          "ticks": 60
+        },
+        {
+          "character": "ZONE",
+          "label": "stop_from_run",
+          "start_frame": 1126,
+          "ticks": 45
+        },
+        {
+          "character": "ZONE",
+          "label": "turn_walk_left",
+          "start_frame": 1171,
+          "ticks": 35
+        },
+        {
+          "character": "ZONE",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 1206,
+          "ticks": 1
+        },
+        {
+          "character": "ZONE",
+          "label": "out_of_tilt",
+          "start_frame": 1207,
+          "ticks": 75
+        },
+        {
+          "character": "ZONE",
+          "label": "idle",
+          "start_frame": 1282,
+          "ticks": 30
+        },
+        {
+          "character": "GRAB",
+          "label": "idle",
+          "start_frame": 1312,
+          "ticks": 45
+        },
+        {
+          "character": "GRAB",
+          "label": "start_walk_right",
+          "start_frame": 1357,
+          "ticks": 90
+        },
+        {
+          "character": "GRAB",
+          "label": "stop",
+          "start_frame": 1447,
+          "ticks": 45
+        },
+        {
+          "character": "GRAB",
+          "label": "turn_walk_left",
+          "start_frame": 1492,
+          "ticks": 70
+        },
+        {
+          "character": "GRAB",
+          "label": "stop",
+          "start_frame": 1562,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "walk_right",
+          "start_frame": 1602,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "turn_in_walk_left",
+          "start_frame": 1642,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "stop",
+          "start_frame": 1682,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "run_right",
+          "start_frame": 1722,
+          "ticks": 60
+        },
+        {
+          "character": "GRAB",
+          "label": "stop_from_run",
+          "start_frame": 1782,
+          "ticks": 45
+        },
+        {
+          "character": "GRAB",
+          "label": "turn_walk_left",
+          "start_frame": 1827,
+          "ticks": 35
+        },
+        {
+          "character": "GRAB",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 1862,
+          "ticks": 1
+        },
+        {
+          "character": "GRAB",
+          "label": "out_of_tilt",
+          "start_frame": 1863,
+          "ticks": 75
+        },
+        {
+          "character": "GRAB",
+          "label": "idle",
+          "start_frame": 1938,
+          "ticks": 30
+        },
+        {
+          "character": "FLEX",
+          "label": "idle",
+          "start_frame": 1968,
+          "ticks": 45
+        },
+        {
+          "character": "FLEX",
+          "label": "start_walk_right",
+          "start_frame": 2013,
+          "ticks": 90
+        },
+        {
+          "character": "FLEX",
+          "label": "stop",
+          "start_frame": 2103,
+          "ticks": 45
+        },
+        {
+          "character": "FLEX",
+          "label": "turn_walk_left",
+          "start_frame": 2148,
+          "ticks": 70
+        },
+        {
+          "character": "FLEX",
+          "label": "stop",
+          "start_frame": 2218,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "walk_right",
+          "start_frame": 2258,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "turn_in_walk_left",
+          "start_frame": 2298,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "stop",
+          "start_frame": 2338,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "run_right",
+          "start_frame": 2378,
+          "ticks": 60
+        },
+        {
+          "character": "FLEX",
+          "label": "stop_from_run",
+          "start_frame": 2438,
+          "ticks": 45
+        },
+        {
+          "character": "FLEX",
+          "label": "turn_walk_left",
+          "start_frame": 2483,
+          "ticks": 35
+        },
+        {
+          "character": "FLEX",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 2518,
+          "ticks": 1
+        },
+        {
+          "character": "FLEX",
+          "label": "out_of_tilt",
+          "start_frame": 2519,
+          "ticks": 75
+        },
+        {
+          "character": "FLEX",
+          "label": "idle",
+          "start_frame": 2594,
+          "ticks": 30
+        }
+      ],
+      "intermediate": "/tmp/ps5i/current_reel.mkv",
+      "crop": "320x360 game pixels around the side's own fighter, doubled to 640x720"
+    },
+    "proposed": {
+      "side": "proposed",
+      "game": "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2",
+      "task": "reel",
+      "frames": 2624,
+      "pose_source": "Gait",
+      "transport": "X11 :2",
+      "equal_to_side_reel_record": 2624,
+      "timeline": [
+        {
+          "character": "RUSH",
+          "label": "idle",
+          "start_frame": 0,
+          "ticks": 45
+        },
+        {
+          "character": "RUSH",
+          "label": "start_walk_right",
+          "start_frame": 45,
+          "ticks": 90
+        },
+        {
+          "character": "RUSH",
+          "label": "stop",
+          "start_frame": 135,
+          "ticks": 45
+        },
+        {
+          "character": "RUSH",
+          "label": "turn_walk_left",
+          "start_frame": 180,
+          "ticks": 70
+        },
+        {
+          "character": "RUSH",
+          "label": "stop",
+          "start_frame": 250,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "walk_right",
+          "start_frame": 290,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "turn_in_walk_left",
+          "start_frame": 330,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "stop",
+          "start_frame": 370,
+          "ticks": 40
+        },
+        {
+          "character": "RUSH",
+          "label": "run_right",
+          "start_frame": 410,
+          "ticks": 60
+        },
+        {
+          "character": "RUSH",
+          "label": "stop_from_run",
+          "start_frame": 470,
+          "ticks": 45
+        },
+        {
+          "character": "RUSH",
+          "label": "turn_walk_left",
+          "start_frame": 515,
+          "ticks": 35
+        },
+        {
+          "character": "RUSH",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 550,
+          "ticks": 1
+        },
+        {
+          "character": "RUSH",
+          "label": "out_of_tilt",
+          "start_frame": 551,
+          "ticks": 75
+        },
+        {
+          "character": "RUSH",
+          "label": "idle",
+          "start_frame": 626,
+          "ticks": 30
+        },
+        {
+          "character": "ZONE",
+          "label": "idle",
+          "start_frame": 656,
+          "ticks": 45
+        },
+        {
+          "character": "ZONE",
+          "label": "start_walk_right",
+          "start_frame": 701,
+          "ticks": 90
+        },
+        {
+          "character": "ZONE",
+          "label": "stop",
+          "start_frame": 791,
+          "ticks": 45
+        },
+        {
+          "character": "ZONE",
+          "label": "turn_walk_left",
+          "start_frame": 836,
+          "ticks": 70
+        },
+        {
+          "character": "ZONE",
+          "label": "stop",
+          "start_frame": 906,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "walk_right",
+          "start_frame": 946,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "turn_in_walk_left",
+          "start_frame": 986,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "stop",
+          "start_frame": 1026,
+          "ticks": 40
+        },
+        {
+          "character": "ZONE",
+          "label": "run_right",
+          "start_frame": 1066,
+          "ticks": 60
+        },
+        {
+          "character": "ZONE",
+          "label": "stop_from_run",
+          "start_frame": 1126,
+          "ticks": 45
+        },
+        {
+          "character": "ZONE",
+          "label": "turn_walk_left",
+          "start_frame": 1171,
+          "ticks": 35
+        },
+        {
+          "character": "ZONE",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 1206,
+          "ticks": 1
+        },
+        {
+          "character": "ZONE",
+          "label": "out_of_tilt",
+          "start_frame": 1207,
+          "ticks": 75
+        },
+        {
+          "character": "ZONE",
+          "label": "idle",
+          "start_frame": 1282,
+          "ticks": 30
+        },
+        {
+          "character": "GRAB",
+          "label": "idle",
+          "start_frame": 1312,
+          "ticks": 45
+        },
+        {
+          "character": "GRAB",
+          "label": "start_walk_right",
+          "start_frame": 1357,
+          "ticks": 90
+        },
+        {
+          "character": "GRAB",
+          "label": "stop",
+          "start_frame": 1447,
+          "ticks": 45
+        },
+        {
+          "character": "GRAB",
+          "label": "turn_walk_left",
+          "start_frame": 1492,
+          "ticks": 70
+        },
+        {
+          "character": "GRAB",
+          "label": "stop",
+          "start_frame": 1562,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "walk_right",
+          "start_frame": 1602,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "turn_in_walk_left",
+          "start_frame": 1642,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "stop",
+          "start_frame": 1682,
+          "ticks": 40
+        },
+        {
+          "character": "GRAB",
+          "label": "run_right",
+          "start_frame": 1722,
+          "ticks": 60
+        },
+        {
+          "character": "GRAB",
+          "label": "stop_from_run",
+          "start_frame": 1782,
+          "ticks": 45
+        },
+        {
+          "character": "GRAB",
+          "label": "turn_walk_left",
+          "start_frame": 1827,
+          "ticks": 35
+        },
+        {
+          "character": "GRAB",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 1862,
+          "ticks": 1
+        },
+        {
+          "character": "GRAB",
+          "label": "out_of_tilt",
+          "start_frame": 1863,
+          "ticks": 75
+        },
+        {
+          "character": "GRAB",
+          "label": "idle",
+          "start_frame": 1938,
+          "ticks": 30
+        },
+        {
+          "character": "FLEX",
+          "label": "idle",
+          "start_frame": 1968,
+          "ticks": 45
+        },
+        {
+          "character": "FLEX",
+          "label": "start_walk_right",
+          "start_frame": 2013,
+          "ticks": 90
+        },
+        {
+          "character": "FLEX",
+          "label": "stop",
+          "start_frame": 2103,
+          "ticks": 45
+        },
+        {
+          "character": "FLEX",
+          "label": "turn_walk_left",
+          "start_frame": 2148,
+          "ticks": 70
+        },
+        {
+          "character": "FLEX",
+          "label": "stop",
+          "start_frame": 2218,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "walk_right",
+          "start_frame": 2258,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "turn_in_walk_left",
+          "start_frame": 2298,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "stop",
+          "start_frame": 2338,
+          "ticks": 40
+        },
+        {
+          "character": "FLEX",
+          "label": "run_right",
+          "start_frame": 2378,
+          "ticks": 60
+        },
+        {
+          "character": "FLEX",
+          "label": "stop_from_run",
+          "start_frame": 2438,
+          "ticks": 45
+        },
+        {
+          "character": "FLEX",
+          "label": "turn_walk_left",
+          "start_frame": 2483,
+          "ticks": 35
+        },
+        {
+          "character": "FLEX",
+          "label": "forward_tilt_from_walk",
+          "start_frame": 2518,
+          "ticks": 1
+        },
+        {
+          "character": "FLEX",
+          "label": "out_of_tilt",
+          "start_frame": 2519,
+          "ticks": 75
+        },
+        {
+          "character": "FLEX",
+          "label": "idle",
+          "start_frame": 2594,
+          "ticks": 30
+        }
+      ],
+      "intermediate": "/tmp/ps5i/proposed_reel.mkv",
+      "crop": "320x360 game pixels around the side's own fighter, doubled to 640x720"
+    }
+  }
+}

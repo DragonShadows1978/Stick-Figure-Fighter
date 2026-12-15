@@ -1,0 +1,6 @@
+# tests/test_ps1.py::test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press
+Mon Dec 14 09:01:19 PM EST 2026
+ 21:01:19 up 64 days,  6:38,  1 user,  load average: 20.31, 21.97, 23.46
+.                                                                        [100%]
+1 passed in 0.60s
+rc=0

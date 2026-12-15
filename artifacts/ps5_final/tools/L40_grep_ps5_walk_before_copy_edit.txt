@@ -1,0 +1,1 @@
+artifacts/ps5_walk/tools/stagekit.py:22:PS3 = ROOT / 'artifacts/ps5_walk'
