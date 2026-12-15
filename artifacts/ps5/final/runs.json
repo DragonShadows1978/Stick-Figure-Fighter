@@ -1,0 +1,565 @@
+{
+  "sources": {
+    "game_engine.py": "37cac567fdfa6a1dda9a02d0c92ada075549b663c2c1530e5aadb7ab10f2fcf2",
+    "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20"
+  },
+  "policies": {
+    "checkpoints/char_variety/rush_policy.npz": "a016c833c87741bb373d1d87c77a30d45945cc011db955bcec85ee1e82e6feaf",
+    "checkpoints/char_variety/zone_policy.npz": "a07afb4b21b1b070ec9944561a8ac830c4f1055eba76241fc948a409ace83d38"
+  },
+  "runs": [
+    {
+      "seed": 20261213,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "f8fbf100afb97f36b1b6b463a0654a0262ea88f5fbc19b5a0a0031c0b09be4a7",
+      "states": {
+        "ATTACKING": 6611,
+        "IDLE": 387,
+        "WALKING": 151,
+        "HITSTUN": 20,
+        "FALLING": 19,
+        "JUMPING": 9,
+        "LANDING": 3
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "d8c96834b1aed4f7fb3a810ffce9e3a9ec76aa812d8f8ca2c02813752283d400",
+      "trace_sha256": "75b947dfdce51c5945d7f8878ce3e96e9cbaa331d7a549534a04c630046e653f"
+    },
+    {
+      "seed": 20261214,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "dda6f10637d6225a15006fc3d876fbd32fd603edf2736d8a402a59f31f7737f5",
+      "states": {
+        "WALKING": 159,
+        "IDLE": 392,
+        "ATTACKING": 6623,
+        "JUMPING": 6,
+        "FALLING": 14,
+        "HITSTUN": 6
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "847856dc3ab2a4adab77167fe445f3e70f66713f2c875c4e0325ce5e3e0cb77e",
+      "trace_sha256": "685ab287d16c698e533d39767764a98517acadd1130a74b2fd9e53ea2cd22e78"
+    },
+    {
+      "seed": 20261215,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "db2da1375460f27b95707b568ad9784b108392ac1722740d7c3f964d487e7788",
+      "states": {
+        "IDLE": 409,
+        "ATTACKING": 6625,
+        "WALKING": 109,
+        "HITSTUN": 12,
+        "JUMPING": 17,
+        "FALLING": 25,
+        "LANDING": 3
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "887c71dfa94ae4cf93b66a6a7b6314f57ee1ef2071c295d18a17aa1db46ecace",
+      "trace_sha256": "fc318f6e1e2df6c43f8dbae57781b3e011cf141300c249cc8e15690123fe458b"
+    },
+    {
+      "seed": 20261216,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "7920346cfb7baddcb2bbefc17d0e07968bece5afa0c972d9c659acec2a5f474e",
+      "states": {
+        "WALKING": 121,
+        "IDLE": 409,
+        "ATTACKING": 6641,
+        "JUMPING": 10,
+        "FALLING": 10,
+        "LANDING": 2,
+        "HITSTUN": 7
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "24b749d0c13034359267cd8ee3f49d1ea34c1341217e2f7d1f264efb9991ab4a",
+      "trace_sha256": "4da31b18809073e25c31ed158865e3314ecdb25de75bbd10ac2f753d3554f1c3"
+    },
+    {
+      "seed": 20261217,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "d4a0e962855f2cda6a1b6abbe211443117b804415e7c7a195268dc6e026f641c",
+      "states": {
+        "ATTACKING": 6647,
+        "IDLE": 374,
+        "WALKING": 135,
+        "JUMPING": 19,
+        "FALLING": 16,
+        "LANDING": 3,
+        "HITSTUN": 6
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "af0e786253d5f9785f4e8045db85a53b10e6fce4a03b6f2374552a4dc2a7ecde",
+      "trace_sha256": "f061aa1ce8db58de459bb97c64064d7b018aa3aed5c7abb4f83992d0342a9a65"
+    },
+    {
+      "seed": 20261218,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "84470cfd9d9a3629f8e937cca86ef5b4f2b0d5f4f74ca2c31b8a6272cd85a208",
+      "states": {
+        "IDLE": 402,
+        "ATTACKING": 6649,
+        "WALKING": 121,
+        "JUMPING": 13,
+        "FALLING": 13,
+        "LANDING": 2
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "7a1618b1765f992926bfc365c82d8d8eb0ec836438ac669df2fe6985aac835dc",
+      "trace_sha256": "4a0d91b5e35df5dbcf126948fe38d5cee148a2cec9238e97b6595e1f15a86f70"
+    },
+    {
+      "seed": 20261219,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "1b71281dfe29889be3e0d8972f62d2fb6d5f11d1ff2e77534fc4de0820b94292",
+      "states": {
+        "ATTACKING": 6587,
+        "IDLE": 401,
+        "WALKING": 165,
+        "JUMPING": 10,
+        "FALLING": 23,
+        "HITSTUN": 13,
+        "LANDING": 1
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "f250a579e5f46610b47d8cda6d834280c5da4434314af236ae8e57965587d2d8",
+      "trace_sha256": "8f42353874301e8ef25053fcac81d3035c408c49b5ac1131e5699eed6aacfa28"
+    },
+    {
+      "seed": 20261220,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "f4f4eb364684f77e9e9227587eed39afda521632c3f85fb99b46e08d52ab979d",
+      "states": {
+        "ATTACKING": 6634,
+        "IDLE": 413,
+        "WALKING": 147,
+        "JUMPING": 3,
+        "FALLING": 3
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "a1a5b909f5153b687aff91908680c71fefabcdb7d4ddbc4b1d106679c1d9a7ee",
+      "trace_sha256": "2cdde95d342ab3e16d9f3fd9aee36c87fb6b9105a443e0dda56968f1c41bfb99"
+    },
+    {
+      "seed": 20261221,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "6e811062014925777cc19a220fd0eff8269a7378f7d9f368bd98a027c0ec8ace",
+      "states": {
+        "ATTACKING": 6616,
+        "IDLE": 413,
+        "WALKING": 149,
+        "HITSTUN": 12,
+        "FALLING": 6,
+        "JUMPING": 3,
+        "LANDING": 1
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "ef12b7e313dfb3aba8f2636a3264fb6854fa855dd27bb14b79cb7edd9cbb27f1",
+      "trace_sha256": "d59f030b826117d086e7030c6b3ac5407601cd495d5e553ad2f872db2ba08966"
+    },
+    {
+      "seed": 20261222,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "227b300c19cb8c4bede99f6f9c2a58f3b7cf3e4ad0d8306e0fa949e7cc4c945e",
+      "states": {
+        "ATTACKING": 6638,
+        "IDLE": 398,
+        "WALKING": 149,
+        "JUMPING": 3,
+        "FALLING": 10,
+        "HITSTUN": 2
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "42d2aabe12550bd90260b1c0ae10418a5e441e8982e334e78b8a9eaddc6766f3",
+      "trace_sha256": "2be9ed447066615147b0c34a7fbd8ad8219065ed37376cdb1f7f612073f279bc"
+    },
+    {
+      "seed": 20261223,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "792e3d2803c858561d429ee0345ed8933cf9f24370020088e212bbf2d3ce50c2",
+      "states": {
+        "IDLE": 398,
+        "ATTACKING": 6627,
+        "WALKING": 164,
+        "HITSTUN": 6,
+        "JUMPING": 3,
+        "FALLING": 2
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "e9346dc77fe07bcd7df97d5a6472fc0b2b6c0a14c3b9fba45f5424ff2d34c5d4",
+      "trace_sha256": "63cd64bc618b4e54320a3f1be07ace67f4878e9522f326d542328968c589e587"
+    },
+    {
+      "seed": 20261224,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "53e75f4eaae361788a73c137c1ef8dfbf9c78e2c7d83bc70abca446bb3ca32a3",
+      "states": {
+        "WALKING": 116,
+        "ATTACKING": 6669,
+        "IDLE": 415
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "598be7c20d48a9a81e5232f7e88404ca2892772b013a22cc9b3a93c733e56b2a",
+      "trace_sha256": "5d8cab4a9f9e0aae94c7e736d01d46178bfd89aeb1b02a4acb5f44ef29bea3ce"
+    },
+    {
+      "seed": 20261225,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "c6bb68742885777c0ff7cae7b5501ca618ff72d83d2b8fd4ad585b0c11fb2bec",
+      "states": {
+        "IDLE": 390,
+        "WALKING": 117,
+        "ATTACKING": 6644,
+        "HITSTUN": 21,
+        "LANDING": 1,
+        "JUMPING": 20,
+        "FALLING": 7
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "038c8fcf79754bc146b491754fdab1b48595082fa8b1443d57e9e413b8968a5e",
+      "trace_sha256": "d39a2ae18dfc2169b10fcc57b9577a3890a437d01e2e3fe7e47bf22c582bf072"
+    },
+    {
+      "seed": 20261226,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "75a4d596463e8c23f7d5005fedf7e53ef8b3f20bc46bf93901be32db399ddde4",
+      "states": {
+        "ATTACKING": 6659,
+        "IDLE": 396,
+        "JUMPING": 8,
+        "FALLING": 10,
+        "WALKING": 119,
+        "LANDING": 1,
+        "HITSTUN": 7
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "9762060d20911a7ac2fc421da48ea31642ba69ea1695b8bc93814766855e6c5f",
+      "trace_sha256": "5601aadee26ff36bdf3f13790afa23923c23eca8d0c321835afcd060764b1cbc"
+    },
+    {
+      "seed": 20261227,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "5f09093094930d9b99dd5e4fb5b23bab07bc92428dc69392f12242afa3ba0dc9",
+      "states": {
+        "ATTACKING": 6647,
+        "IDLE": 396,
+        "WALKING": 106,
+        "JUMPING": 24,
+        "FALLING": 22,
+        "LANDING": 3,
+        "HITSTUN": 2
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "8b55d295cf2bd60acab3b0abdcd1703ff68eb84fa05adc4f90fa3eb856fff565",
+      "trace_sha256": "fc4f30b8e527fa189334293a633451cf84a5fa337b0fe6f201813a680ca38392"
+    },
+    {
+      "seed": 20261228,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "0e26d4af66ba6c5b4a278af22774f1613fe7924cc09392aa7fa58c625ffa9f3f",
+      "states": {
+        "WALKING": 162,
+        "ATTACKING": 6611,
+        "IDLE": 394,
+        "JUMPING": 24,
+        "FALLING": 8,
+        "LANDING": 1
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "b4a2943d32c3f92b0e72ce79f0b761234ab9c53e7605d50da1317f47b516e81a",
+      "trace_sha256": "28e01a456a92e6e59f1c1429a0c9208321ca63b78a3a6bc3f6533725af9bff6c"
+    },
+    {
+      "seed": 20261229,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "a66941ceeb1d5c34593a6f092a735743fe3bd2ad240be452bee270956971dfda",
+      "states": {
+        "ATTACKING": 6650,
+        "IDLE": 401,
+        "WALKING": 99,
+        "JUMPING": 25,
+        "HITSTUN": 16,
+        "FALLING": 7,
+        "LANDING": 2
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "d7cd83a39a53671d016941fea47fd10b006b2219856ae13b71cf30a007749d88",
+      "trace_sha256": "b9c4b7b62b69a596dec74610fbb1d2a5aa9363bf1dc083932d62419486cac5ed"
+    },
+    {
+      "seed": 20261230,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "0c6bcf8b2e37c8a63b75dfc1309cff3cc2f096ea14af8c7d9dba7000237249dc",
+      "states": {
+        "ATTACKING": 6648,
+        "IDLE": 397,
+        "WALKING": 139,
+        "HITSTUN": 2,
+        "JUMPING": 10,
+        "FALLING": 4
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "5fe79d86fba91efcf716bef899f31d0570b04ea9e80222ba185b58851f2c4675",
+      "trace_sha256": "8ca6b01d9c60f3d7e4608149e5ac3f2ec23421151e2d7dd57450bef9752f3e16"
+    },
+    {
+      "seed": 20261231,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "28109ddb62726fa8923016cae86d94d446a383710be5762fe10a33682d5eb6c9",
+      "states": {
+        "ATTACKING": 6658,
+        "IDLE": 403,
+        "WALKING": 110,
+        "HITSTUN": 12,
+        "FALLING": 11,
+        "JUMPING": 5,
+        "LANDING": 1
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "eb572067437224f36a2b11f22ed40c69cda750e6b01d6b68e65effa36db199bf",
+      "trace_sha256": "72d6d5ea21bc7969dfa49e7d68c0a0d78e25de5abc83b41261f614467308b161"
+    },
+    {
+      "seed": 20261232,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "f3a4e7d899bbc7df92c07561aba75d6f7eccf453f80e278df0bc9a9e01449542",
+      "states": {
+        "ATTACKING": 6665,
+        "IDLE": 389,
+        "WALKING": 130,
+        "JUMPING": 6,
+        "FALLING": 4,
+        "HITSTUN": 6
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "604c70596293c19ab8100076daf04dc0ebb2eee62e37ee8c1782dac2b0865ae5",
+      "trace_sha256": "657bc94601c24caa668df2029808677e306037d6e024fad3b7b75181d40db074"
+    },
+    {
+      "seed": 20261233,
+      "fighters": [
+        "RUSH",
+        "ZONE"
+      ],
+      "weights": [
+        "checkpoints/char_variety/rush_policy.npz",
+        "checkpoints/char_variety/zone_policy.npz"
+      ],
+      "stage": "Battlefield",
+      "ticks": 3600,
+      "actions_sha256": "6f4ba5fa42f04e489bd1302796810688a283a2fac34fbff7fddd816f8d6c43e3",
+      "states": {
+        "ATTACKING": 6600,
+        "IDLE": 417,
+        "WALKING": 165,
+        "JUMPING": 9,
+        "FALLING": 9
+      },
+      "rematches_after": [],
+      "forced_start": false,
+      "file_sha256": "c418f77e9b4e948bd268e215fbb3ce17e59d48271fcfa74f99f0d6116c29e6c9",
+      "trace_sha256": "4923130a029c32a464b177f65f07a806c5d5ef339e962eccb7635f0673cf6d7a"
+    }
+  ],
+  "starts_sha256": "495568c5a49950493f3716bf9bd00c3d29873a26ffd536aefe76d55c9579cd10"
+}

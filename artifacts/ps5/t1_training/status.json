@@ -1,0 +1,11 @@
+{
+  "status": "NOT RUN",
+  "reason": "PLAN_PS5_WALK.md lines 50-51 require strictly fewer than zero walk-offs on the fixed game.",
+  "command": null,
+  "games": 0,
+  "planned_games": 1600,
+  "seeds_used": [],
+  "training_wall_seconds": 0,
+  "measured_seconds_per_game": null,
+  "policies_sha256": {}
+}

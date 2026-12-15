@@ -1,0 +1,14 @@
+{
+  "character": "FLEX",
+  "seed": 2026121401,
+  "games": 400,
+  "wins": 25,
+  "updates": 40,
+  "frames": 4071490,
+  "batch_wall_seconds": 2930.8387515731156,
+  "wall_seconds": 2934.185735397972,
+  "win_rate": 0.0625,
+  "path": "checkpoints/char_variety_ps5/flex_policy.npz",
+  "sha256": "96cf7032e4332df9136a19e5ad071736ee5b9ce1b0fb8e35ebed5e1b6f9091cb",
+  "tensors_checked": 8
+}

@@ -1,0 +1,25 @@
+--- artifacts/ps5/a1/r1_tools/common.py	2026-12-14 15:56:42.387108338 -0500
++++ artifacts/ps5/tools/common.py	2026-12-14 20:42:15.896256774 -0500
+@@ -14,15 +14,18 @@
+ ROSTER = ('RUSH', 'ZONE')
+ CHARACTERS = ('FLEX', 'RUSH', 'ZONE', 'GRAB')
+ SHIPPED = Path('checkpoints/char_variety')
+-DEFAULT = Path('checkpoints/char_variety_ps5')
++RETRAINED = Path('checkpoints/char_variety_ps5')
++# Prior art — David's PS5 ruling (2026), PS5_PT_A1 fixes the delivered choice after measured T2.
++DEFAULT = SHIPPED
++DEFAULT_SHIPPED = DEFAULT == SHIPPED
+ 
+ 
+ # Prior art — SFF PS4 common.py (2026). PS5 adds a policy-set selector and CPU constraints.
+-def weight(name, shipped=False):
+-    return (SHIPPED if shipped else DEFAULT) / (name.lower() + '_policy.npz')
++def weight(name, shipped=DEFAULT_SHIPPED):
++    return (SHIPPED if shipped else RETRAINED) / (name.lower() + '_policy.npz')
+ 
+ 
+-def weights(shipped=False):
++def weights(shipped=DEFAULT_SHIPPED):
+     return tuple(weight(name, shipped) for name in ROSTER)
+ 
+ 

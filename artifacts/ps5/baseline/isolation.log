@@ -1,0 +1,8 @@
+local pytest 137 128 9 lead failures 11 extra fails set() local pass vs lead failures ['tests/test_ps1.py::test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press', 'tests/test_ps3.py::test_command_line_renderer[args2-procedural]']
+game_engine.py byte-identical to pin
+characters.py byte-identical to pin
+Identical to PS4 final in all records and F5 data 21 seeds
+FLEX 81 19 0 222419 52.74183785635978
+RUSH 76 24 0 178076 39.64369360730052
+ZONE 89 11 0 248687 55.84721285011619
+Measured 104 cases. Attack ratio 0.9258221768816525

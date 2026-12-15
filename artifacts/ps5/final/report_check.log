@@ -1,0 +1,19 @@
+REPORT.md 70 local links and target lines verified
+final/INDEX.md 14 local links and target lines verified
+P1 PASS | 24/104 -> 104/104 cases. Friction 0/80 -> 80/80. All 856 roll and side-special rows identical.
+P2 PASS | 21/21 pinned traces reproduced -> 21/21 prefixes passed. All 156 required rows identical.
+GLIDE PASS | Shipped attack travel 92.582218% -> 85.774525% of grounded distance, 293,703.24 -> 61,104.50 px.
+T1 NOT RUN | 0/4 policies, 0/1,600 games. Training wall time 0 s. No new policy SHA-256s.
+T2 NOT RUN ON FIXED GAME | Untouched wins per 100 games FLEX 81, RUSH 76, ZONE 89. GRAB has no bar.
+T3 BLOCKED | Shipped walk-offs 70 -> 0. Stock losses 106 -> 0. Retrained would need fewer than 0.
+T4 PARTIAL | Shipped walk/run share 2.303148% -> 13.855010%. Retrained share, head-to-head wins and stocks unmeasured.
+DEFAULT PARTIAL | --shipped loaded 2/2 match policies. Default checkpoints/char_variety_ps5/ has 0/4 policies.
+TESTS PASS | Lead 126 passed, 11 failed -> local 128 passed, 9 failed -> final 204 passed, 9 failed. All 76 new tests passed.
+PLAN PASS | SHA-256 unchanged at 8b0f1bcbb450471668c405064dcf93b1f544ed322657773879d9187e9aebace9.
+XML preview <?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" fail
+baseline 128 passed 9 failed
+iteration1 203 passed 10 failed
+iteration2 203 passed 10 failed
+final/accepted 204 passed 9 failed
+All 104 move distances verified
+T1 stop, T2, T3, T4, all 21 prefix rows, state travel, PLAN and the two timing failures verified

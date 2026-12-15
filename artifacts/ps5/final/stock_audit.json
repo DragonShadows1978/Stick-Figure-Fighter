@@ -1,0 +1,893 @@
+{
+  "sources": {
+    "artifacts/ps5/iteration2/game_engine.py": "aced59d56ff6863347390cb2fe5f27bf5f50c6802a4b4c7aead467904b763116",
+    "game_engine.py": "37cac567fdfa6a1dda9a02d0c92ada075549b663c2c1530e5aadb7ab10f2fcf2",
+    "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20",
+    "checkpoints/char_variety/rush_policy.npz": "a016c833c87741bb373d1d87c77a30d45945cc011db955bcec85ee1e82e6feaf",
+    "checkpoints/char_variety/zone_policy.npz": "a07afb4b21b1b070ec9944561a8ac830c4f1055eba76241fc948a409ace83d38"
+  },
+  "untouched": {
+    "stock_values": {
+      "3": 70490,
+      "2": 53567,
+      "1": 27124,
+      "0": 19
+    },
+    "observations": 151200,
+    "rematches": 19,
+    "damage_increases": [
+      190,
+      256
+    ],
+    "losses": 106,
+    "walkoffs": 70,
+    "replay_rows": 0,
+    "seeds": [
+      {
+        "seed": 20261213,
+        "stocks_histogram": {
+          "3": 4608,
+          "2": 1331,
+          "1": 1258,
+          "0": 3
+        },
+        "damage_increases": [
+          16,
+          13
+        ],
+        "rematches": [
+          1165,
+          2036,
+          3236
+        ],
+        "losses": 11,
+        "walkoffs": 6,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261214,
+        "stocks_histogram": {
+          "3": 3193,
+          "2": 3072,
+          "1": 934,
+          "0": 1
+        },
+        "damage_increases": [
+          5,
+          8
+        ],
+        "rematches": [
+          3114
+        ],
+        "losses": 6,
+        "walkoffs": 5,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          2
+        ]
+      },
+      {
+        "seed": 20261215,
+        "stocks_histogram": {
+          "3": 3797,
+          "2": 2698,
+          "1": 704,
+          "0": 1
+        },
+        "damage_increases": [
+          12,
+          13
+        ],
+        "rematches": [
+          1986
+        ],
+        "losses": 6,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          1,
+          3
+        ]
+      },
+      {
+        "seed": 20261216,
+        "stocks_histogram": {
+          "3": 5844,
+          "2": 950,
+          "1": 405,
+          "0": 1
+        },
+        "damage_increases": [
+          7,
+          16
+        ],
+        "rematches": [
+          2951
+        ],
+        "losses": 5,
+        "walkoffs": 4,
+        "replayed_rows": 0,
+        "final_stocks": [
+          2,
+          3
+        ]
+      },
+      {
+        "seed": 20261217,
+        "stocks_histogram": {
+          "3": 3512,
+          "2": 2381,
+          "1": 1306,
+          "0": 1
+        },
+        "damage_increases": [
+          8,
+          14
+        ],
+        "rematches": [
+          3170
+        ],
+        "losses": 5,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261218,
+        "stocks_histogram": {
+          "3": 2103,
+          "2": 3519,
+          "1": 1577,
+          "0": 1
+        },
+        "damage_increases": [
+          7,
+          11
+        ],
+        "rematches": [
+          3520
+        ],
+        "losses": 4,
+        "walkoffs": 3,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261219,
+        "stocks_histogram": {
+          "3": 4313,
+          "2": 2484,
+          "1": 402,
+          "0": 1
+        },
+        "damage_increases": [
+          11,
+          5
+        ],
+        "rematches": [
+          3170
+        ],
+        "losses": 6,
+        "walkoffs": 4,
+        "replayed_rows": 0,
+        "final_stocks": [
+          1,
+          3
+        ]
+      },
+      {
+        "seed": 20261220,
+        "stocks_histogram": {
+          "3": 4199,
+          "2": 2794,
+          "1": 206,
+          "0": 1
+        },
+        "damage_increases": [
+          11,
+          18
+        ],
+        "rematches": [
+          3459
+        ],
+        "losses": 4,
+        "walkoffs": 3,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261221,
+        "stocks_histogram": {
+          "3": 5844,
+          "2": 574,
+          "1": 781,
+          "0": 1
+        },
+        "damage_increases": [
+          8,
+          12
+        ],
+        "rematches": [
+          2532
+        ],
+        "losses": 4,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          2
+        ]
+      },
+      {
+        "seed": 20261222,
+        "stocks_histogram": {
+          "3": 3987,
+          "2": 2174,
+          "1": 1039
+        },
+        "damage_increases": [
+          9,
+          6
+        ],
+        "rematches": [],
+        "losses": 3,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          2,
+          1
+        ]
+      },
+      {
+        "seed": 20261223,
+        "stocks_histogram": {
+          "3": 2413,
+          "2": 2419,
+          "1": 2367,
+          "0": 1
+        },
+        "damage_increases": [
+          10,
+          11
+        ],
+        "rematches": [
+          3558
+        ],
+        "losses": 5,
+        "walkoffs": 3,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261224,
+        "stocks_histogram": {
+          "3": 2416,
+          "2": 4381,
+          "1": 402,
+          "0": 1
+        },
+        "damage_increases": [
+          11,
+          5
+        ],
+        "rematches": [
+          3033
+        ],
+        "losses": 4,
+        "walkoffs": 3,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261225,
+        "stocks_histogram": {
+          "3": 2355,
+          "2": 3242,
+          "1": 1603
+        },
+        "damage_increases": [
+          8,
+          7
+        ],
+        "rematches": [],
+        "losses": 3,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          1,
+          2
+        ]
+      },
+      {
+        "seed": 20261226,
+        "stocks_histogram": {
+          "3": 3833,
+          "2": 1404,
+          "1": 1963
+        },
+        "damage_increases": [
+          10,
+          15
+        ],
+        "rematches": [],
+        "losses": 4,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 20261227,
+        "stocks_histogram": {
+          "3": 2502,
+          "2": 2709,
+          "1": 1988,
+          "0": 1
+        },
+        "damage_increases": [
+          8,
+          16
+        ],
+        "rematches": [
+          2507
+        ],
+        "losses": 6,
+        "walkoffs": 4,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          2
+        ]
+      },
+      {
+        "seed": 20261228,
+        "stocks_histogram": {
+          "3": 1742,
+          "2": 2776,
+          "1": 2681,
+          "0": 1
+        },
+        "damage_increases": [
+          5,
+          14
+        ],
+        "rematches": [
+          2506
+        ],
+        "losses": 7,
+        "walkoffs": 6,
+        "replayed_rows": 0,
+        "final_stocks": [
+          2,
+          2
+        ]
+      },
+      {
+        "seed": 20261229,
+        "stocks_histogram": {
+          "3": 2203,
+          "2": 3223,
+          "1": 1773,
+          "0": 1
+        },
+        "damage_increases": [
+          9,
+          11
+        ],
+        "rematches": [
+          3169
+        ],
+        "losses": 5,
+        "walkoffs": 3,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261230,
+        "stocks_histogram": {
+          "3": 4799,
+          "2": 1411,
+          "1": 990
+        },
+        "damage_increases": [
+          5,
+          12
+        ],
+        "rematches": [],
+        "losses": 2,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          1
+        ]
+      },
+      {
+        "seed": 20261231,
+        "stocks_histogram": {
+          "3": 1498,
+          "2": 3776,
+          "1": 1926
+        },
+        "damage_increases": [
+          11,
+          14
+        ],
+        "rematches": [],
+        "losses": 4,
+        "walkoffs": 3,
+        "replayed_rows": 0,
+        "final_stocks": [
+          1,
+          1
+        ]
+      },
+      {
+        "seed": 20261232,
+        "stocks_histogram": {
+          "3": 2306,
+          "2": 3707,
+          "1": 1185,
+          "0": 2
+        },
+        "damage_increases": [
+          11,
+          14
+        ],
+        "rematches": [
+          1388,
+          3522
+        ],
+        "losses": 8,
+        "walkoffs": 7,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261233,
+        "stocks_histogram": {
+          "3": 3023,
+          "2": 2542,
+          "1": 1634,
+          "0": 1
+        },
+        "damage_increases": [
+          8,
+          21
+        ],
+        "rematches": [
+          3443
+        ],
+        "losses": 4,
+        "walkoffs": 2,
+        "replayed_rows": 0,
+        "final_stocks": [
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  "fixed": {
+    "stock_values": {
+      "3": 151200
+    },
+    "observations": 151200,
+    "rematches": 0,
+    "damage_increases": [
+      31,
+      14
+    ],
+    "losses": 0,
+    "walkoffs": 0,
+    "replay_rows": 75600,
+    "seeds": [
+      {
+        "seed": 20261213,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          4,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261214,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          2,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261215,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          3,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261216,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          3
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261217,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          1
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261218,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261219,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          3,
+          1
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261220,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261221,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          3,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261222,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          1,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261223,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          2,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261224,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261225,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          4,
+          1
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261226,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          3
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261227,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          1,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261228,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261229,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          2,
+          5
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261230,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          1,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261231,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          3,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261232,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          2,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      },
+      {
+        "seed": 20261233,
+        "stocks_histogram": {
+          "3": 7200
+        },
+        "damage_increases": [
+          0,
+          0
+        ],
+        "rematches": [],
+        "losses": 0,
+        "walkoffs": 0,
+        "replayed_rows": 3600,
+        "final_stocks": [
+          3,
+          3
+        ]
+      }
+    ]
+  }
+}

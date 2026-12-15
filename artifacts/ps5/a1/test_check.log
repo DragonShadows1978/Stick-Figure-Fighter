@@ -1,0 +1,31 @@
+baseline 137 Counter({'pass': 128, 'RuntimeError: Cannot open display: :99': 9})
+final/accepted 213 Counter({'pass': 204, 'RuntimeError: Cannot open display: :99': 9})
+iteration4_a1 213 Counter({'pass': 204, 'RuntimeError: Cannot open display: :99': 9})
+Lead passed and retained 126 126
+Local BASE retained 128 P1 retained 76 r1 delivery matched 213
+Timing exceptions used 0
+FAILED test_effects_comprehensive.py::test_projectile_rendering - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_hit_effects - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_shield_visualization - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_dodge_afterimages - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_counter_reflector - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_super_armor - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_knockback_trails - RuntimeError: Cannot open display: :99
+FAILED test_effects_comprehensive.py::test_landing_dust - RuntimeError: Cannot open display: :99
+FAILED test_visual_effects.py::test_visual_effects - RuntimeError: Cannot open display: :99
+Parse identity with comments removed audit_a1.py
+Parse identity with comments removed common.py
+Parse identity with comments removed floor_audit.py
+Parse identity with comments removed match.py
+Parse identity with comments removed moves.py
+Parse identity with comments removed prefix.py
+Parse identity with comments removed readings.py
+Parse identity with comments removed receipt_audit.py
+Parse identity with comments removed saved_a1.py
+Parse identity with comments removed step_cost.py
+Parse identity with comments removed trace_writer.py
+Parse identity with comments removed train_a1.py
+Parse identity with comments removed verify_stop.py
+Parse identity with comments removed vs_random.py
+Parse identity with comments removed common.py
+Parse identity with comments removed vs_random.py

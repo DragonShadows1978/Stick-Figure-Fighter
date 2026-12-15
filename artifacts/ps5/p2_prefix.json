@@ -1,0 +1,1188 @@
+{
+  "reference": "reference",
+  "fixed": "final",
+  "equal_starts": 42,
+  "passed": 21,
+  "total": 21,
+  "seeds": [
+    {
+      "seed": 20261213,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "595b9481aedb0ee256c7febd865dbb71117ea577fac904203b67b846e328dfef",
+        "after": "b95964350b0de99bfffc843ac07f01a443300efd2c22624f33735c0588b1f01a",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "084138ec99750a9a2cc392c132120f2dc2d8f5ee35260018195b370776993d2c",
+      "reference_sha256": "71103521b6c6d59a82fa579bea2bee5687933696932eee3180cda0d209fd2c21",
+      "final_sha256": "75b947dfdce51c5945d7f8878ce3e96e9cbaa331d7a549534a04c630046e653f",
+      "passed": true
+    },
+    {
+      "seed": 20261214,
+      "t_star": 3,
+      "carry": {
+        "tick": 3,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 3,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -4.0,
+        "vx": 4.0
+      },
+      "required_equal": 2,
+      "first_difference": 3,
+      "divergence": {
+        "tick": 3,
+        "before": "d6bd675750bfe16bc0ff892382dd3947ac802de6fbe12ff7144a439c141f6806",
+        "after": "d78ca827207b98fbf6c30193e3ea8f737e86f4b9db067fe15fe247722257440a",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": -3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 2,
+      "rows": 3600,
+      "equal_prefix": 2,
+      "equal_prefix_sha256": "31df3ca00a6f9bcc7dedae48fe0c79d6663e4b8a92d09f582bf154e3c3712b5e",
+      "reference_sha256": "488f055e881e6459b7477217329b6413cd05fd71c6d704eb3792fb80eb88ea78",
+      "final_sha256": "685ab287d16c698e533d39767764a98517acadd1130a74b2fd9e53ea2cd22e78",
+      "passed": true
+    },
+    {
+      "seed": 20261215,
+      "t_star": 3,
+      "carry": {
+        "tick": 3,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 2,
+      "first_difference": 3,
+      "divergence": {
+        "tick": 3,
+        "before": "bad013e98e4f3ecc97310afc7723ea5daf3506af8b4207cce0e3094dee922f0c",
+        "after": "d7493e0d22592e4ac16582f7f2b2bbf4c22dea2ebcfb09315f62472923d631d3",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 2,
+      "rows": 3600,
+      "equal_prefix": 2,
+      "equal_prefix_sha256": "3e8260c834b17cb744299dd44ab376e2b158321fb5161ad3fde0f74c5dce6966",
+      "reference_sha256": "53facff3e225aafc93f81c3c89ba8fdf6188579a05799cc7b859986ce14a75ff",
+      "final_sha256": "fc318f6e1e2df6c43f8dbae57781b3e011cf141300c249cc8e15690123fe458b",
+      "passed": true
+    },
+    {
+      "seed": 20261216,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -4.0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "434a8e5d002a02283ce96224d4fc4b72c6bd6c94b5f895548d7d557becf3c267",
+        "after": "4cea5c0175178b9e70f4ca87b8fe9bade696b57ffebf178f525a49623ae37d53",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": -3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "fcbdff2492f0ce09d0af845cd7fee27b22b0f8451c28d682372d0afc6c59cd03",
+      "reference_sha256": "cdf01f4cae486ae94f6c88751000afe4dc434edf8161004d844cb9acc4ee5156",
+      "final_sha256": "4da31b18809073e25c31ed158865e3314ecdb25de75bbd10ac2f753d3554f1c3",
+      "passed": true
+    },
+    {
+      "seed": 20261217,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "8aa2826c8f7033851e8c6bd4c107e3ae99d6587259c66d4b301bce4a765b3872",
+        "after": "d8c8e83c7d98f699d9e6d2d020dc14f05faed5cdb28919eecb841b6554bad3f8",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "f65f997ee4d3568cfa84c5a8c6bdb555b53801a019c8f1e1ebd9ee0065041d5c",
+      "reference_sha256": "8ac5c7acf681847a27415ea2b79c1b71f7005ee034148c65a38302c2e02b96e1",
+      "final_sha256": "f061aa1ce8db58de459bb97c64064d7b018aa3aed5c7abb4f83992d0342a9a65",
+      "passed": true
+    },
+    {
+      "seed": 20261218,
+      "t_star": 6,
+      "carry": {
+        "tick": 6,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": 3.4,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 6,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": 3.4,
+        "vx": 4.0
+      },
+      "required_equal": 5,
+      "first_difference": 6,
+      "divergence": {
+        "tick": 6,
+        "before": "367087d7db3c540d2e1002c22178c3b3c670493e561bbeb8dca35e60c6cca499",
+        "after": "d1e1cc690b4110a9c3c141611b3a3f192cbdfc0bbdf0e856d1c992f39173fd3c",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 2.8899999999999997
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 5,
+      "rows": 3600,
+      "equal_prefix": 5,
+      "equal_prefix_sha256": "4a155456dfa8b04e40df9fbec7b1afb67c545b6b4b2a9e7048d43493a0dfd3af",
+      "reference_sha256": "894506e2d5126a1e0ea9fea6c1c704475896e7316105cb213823dae96fa5c2a2",
+      "final_sha256": "4a0d91b5e35df5dbcf126948fe38d5cee148a2cec9238e97b6595e1f15a86f70",
+      "passed": true
+    },
+    {
+      "seed": 20261219,
+      "t_star": 29,
+      "carry": {
+        "tick": 29,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": -2.8,
+        "vx": -2.8
+      },
+      "first_nonzero_attack": {
+        "tick": 28,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": -2.8
+      },
+      "required_equal": 28,
+      "first_difference": 29,
+      "divergence": {
+        "tick": 29,
+        "before": "1889885b628d529857fd9a3f9a159cc2105ef3b4a68c79948b5149eb5f6f9402",
+        "after": "e30960a47b8577f2bff6d123b82e34d7bde5eb2ce92a153f3041af18c1a56bd9",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -2.8,
+            "vx_after": -2.38
+          }
+        ]
+      },
+      "equal_rows": 28,
+      "rows": 3600,
+      "equal_prefix": 28,
+      "equal_prefix_sha256": "ac377ba9e9ded846e5c008e6350d7946d1e81811249bcaf1cf04a2a9591cc363",
+      "reference_sha256": "8928d4f4b6f9264778be7a847fb80f62b378dd4f0c38e7e3982ebac105b5cc70",
+      "final_sha256": "8f42353874301e8ef25053fcac81d3035c408c49b5ac1131e5699eed6aacfa28",
+      "passed": true
+    },
+    {
+      "seed": 20261220,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 2.8,
+        "vx": 2.8
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 2.8
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "c592a01db8abe33e32cf0a3d528b6145ab1afcb1384a9867db2c314ca6322456",
+        "after": "3e40716a80da2ef7725f92a00c88d9316ede03fd2030c794267d1d8df42f777e",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 2.8,
+            "vx_after": 2.38
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "ea691ac47ec90c867c8165cbfacbfce9b39ea476a07fb22e8cf91b32a822e61a",
+      "reference_sha256": "6a47964f108dcc708289bfb9f4ffb9b2ea7d0165e5948b69f1b5849863b6904a",
+      "final_sha256": "2cdde95d342ab3e16d9f3fd9aee36c87fb6b9105a443e0dda56968f1c41bfb99",
+      "passed": true
+    },
+    {
+      "seed": 20261221,
+      "t_star": 21,
+      "carry": {
+        "tick": 21,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -3.4,
+        "vx": -4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 21,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -3.4,
+        "vx": -4.0
+      },
+      "required_equal": 20,
+      "first_difference": 21,
+      "divergence": {
+        "tick": 21,
+        "before": "bcb1c19510ff6bb3617ce4dbc7d16f5b144109e72769e561484da94f2006a2b4",
+        "after": "97e8d09c4a618e151e7826ab2a3477dcf5a829bf40d5613ed88a97fd1444af63",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -4.0,
+            "vx_after": -2.8899999999999997
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 20,
+      "rows": 3600,
+      "equal_prefix": 20,
+      "equal_prefix_sha256": "bfff1dc8e14599de12c1da7b0f1378bb1bd5935e92c15c1003a19eb4b258300b",
+      "reference_sha256": "6da62d98d8ddfba7853dc98253fe515f28b9e1c67766b8813e3891b6b088136d",
+      "final_sha256": "d59f030b826117d086e7030c6b3ac5407601cd495d5e553ad2f872db2ba08966",
+      "passed": true
+    },
+    {
+      "seed": 20261222,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": -2.8,
+        "vx": -2.8
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": -2.8
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "498b873c227770a907e8af068336551ef7f7e605ae94e0f7832b215582c2a6de",
+        "after": "df8e5166d8ab2332234b397b969c0b569b539244c286460251821615f5de62a4",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -2.8,
+            "vx_after": -2.38
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "7bb40c03bdcf118e3c6dcab8b8b42a056dcc7c3259017f97660ed855b889ecdc",
+      "reference_sha256": "c1f7d6fa7d6c85d9430d7b0ba738f408a9d16c6d15cdac16839e1c04232029d7",
+      "final_sha256": "2be9ed447066615147b0c34a7fbd8ad8219065ed37376cdb1f7f612073f279bc",
+      "passed": true
+    },
+    {
+      "seed": 20261223,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": -2.8,
+        "vx": -2.8
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": -2.8
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "3cf015ba45153c4b3fdbef8651f0d7064db278d3d30587c54a17a6cf519b88fb",
+        "after": "82a0290dc7f4ed59b805545761a772ab8ace97903c8c2a5a075cf0f0b6f7806e",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -2.8,
+            "vx_after": -2.38
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "82d36c4c1e8bfcfa82e98e1dca19e5c6503a134c12633d5fcd65d08bbea17aef",
+      "reference_sha256": "5319cfa9781b0c25021aeed03c7450196c31f2d63e88ab2b2024903ffaa13a20",
+      "final_sha256": "63cd64bc618b4e54320a3f1be07ace67f4878e9522f326d542328968c589e587",
+      "passed": true
+    },
+    {
+      "seed": 20261224,
+      "t_star": 3,
+      "carry": {
+        "tick": 3,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": 3.4,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 3,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": 3.4,
+        "vx": 4.0
+      },
+      "required_equal": 2,
+      "first_difference": 3,
+      "divergence": {
+        "tick": 3,
+        "before": "d06a48124ad899786f2fe4819e3024b5f9e918c476a6d5f9bf0164a68777f1e6",
+        "after": "e060348462f880fd0727dbb37ae9329dabef667266bb13590bf49b9edcfd97a4",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 2.8899999999999997
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 2,
+      "rows": 3600,
+      "equal_prefix": 2,
+      "equal_prefix_sha256": "422758de0ac3dc1a075d979c6556667c748a70dfb476aa5d2ec17e0bf37a780a",
+      "reference_sha256": "6416c214e1809541e73a36ab972fc87aff25f2ea1c6dbb905c34b6d2f184dac3",
+      "final_sha256": "5d8cab4a9f9e0aae94c7e736d01d46178bfd89aeb1b02a4acb5f44ef29bea3ce",
+      "passed": true
+    },
+    {
+      "seed": 20261225,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 1,
+        "move": "AttackType.DOWN_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -2.8,
+        "vx": -2.38
+      },
+      "first_nonzero_attack": {
+        "tick": 2,
+        "player": 1,
+        "move": "AttackType.DOWN_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -2.8,
+        "vx": -2.38
+      },
+      "required_equal": 1,
+      "first_difference": 3,
+      "divergence": {
+        "tick": 3,
+        "before": "128edaf328f15ba336610cd61532fdda3eebe9f30d977c653e982a7c07749057",
+        "after": "8b8a17fa38cead7196b92b33b0a9d200be1a2e2097f1c33294b5c33708301d49",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [],
+            "vx_before": 3.4,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -2.38,
+            "vx_after": -2.0229999999999997
+          }
+        ]
+      },
+      "equal_rows": 2,
+      "rows": 3600,
+      "equal_prefix": 2,
+      "equal_prefix_sha256": "04276ae65bd671a53b007fce6829cac832d279d05cc7895da352968616749861",
+      "reference_sha256": "d71435b7e22f45c0482674b8dadab6e38fb9c0c1dfd13c758f4de4d2009ddadf",
+      "final_sha256": "d39a2ae18dfc2169b10fcc57b9577a3890a437d01e2e3fe7e47bf22c582bf072",
+      "passed": true
+    },
+    {
+      "seed": 20261226,
+      "t_star": 17,
+      "carry": {
+        "tick": 17,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 16,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 16,
+      "first_difference": 17,
+      "divergence": {
+        "tick": 17,
+        "before": "baf9efea260d84b567c7489956c339e8f2fa6300bfba586f4dbaa25b1fb77a47",
+        "after": "61fb3c284f7c4c4104a26529f89cb91d43e854ca7b9d77fec6c98a2ba1dee462",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 16,
+      "rows": 3600,
+      "equal_prefix": 16,
+      "equal_prefix_sha256": "b4be564b550dff7229cf9e046c67c381aa00cd53900788b7b22d39debc1d8059",
+      "reference_sha256": "6eacac19a1ce3c4461e9cecfcdfa9350d27b5eec81caa72cc482e87c9969e0d8",
+      "final_sha256": "5601aadee26ff36bdf3f13790afa23923c23eca8d0c321835afcd060764b1cbc",
+      "passed": true
+    },
+    {
+      "seed": 20261227,
+      "t_star": 23,
+      "carry": {
+        "tick": 23,
+        "player": 0,
+        "move": "AttackType.UP_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": 3.4,
+        "vx": 2.8899999999999997
+      },
+      "first_nonzero_attack": {
+        "tick": 23,
+        "player": 0,
+        "move": "AttackType.UP_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": 3.4,
+        "vx": 2.8899999999999997
+      },
+      "required_equal": 22,
+      "first_difference": 24,
+      "divergence": {
+        "tick": 24,
+        "before": "c99910d4b1b8ef3944394bb0867a0fc9c942fa5a8a83b51d562b2863c3014675",
+        "after": "4ba46ec9d222d10b948b0a6a3d1edc39d40a2e49068748e91315f44ff737c88e",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 2.8899999999999997,
+            "vx_after": 2.4564999999999997
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 23,
+      "rows": 3600,
+      "equal_prefix": 23,
+      "equal_prefix_sha256": "94700143132b632a4fb3187decb900b627c23a13e3ddf4de468c60aa7fe06016",
+      "reference_sha256": "e6f68a64d1a524425d5ceaf5cc6f1928b0487d5603563159ecb9e9c0d5aff19a",
+      "final_sha256": "fc4f30b8e527fa189334293a633451cf84a5fa337b0fe6f201813a680ca38392",
+      "passed": true
+    },
+    {
+      "seed": 20261228,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.WALKING",
+        "previous_vx": -4.0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "c64339a2716ae757a13c6e24d981c83a8b2950605ab6b3897df2d1514008979f",
+        "after": "e651d1cb573b2d8b2f487c8e52ade05fb87cf398e893b410ac0eef6c08e4b6d4",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": -3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "2f46a1606634a48ede0fd361029f5772ab91bbc65ac01dd8f8833b4f7d3e92e1",
+      "reference_sha256": "f40f74545be65ff332ebb8e99a85125278ad7782ace6404951a253b8a5ece8fe",
+      "final_sha256": "28e01a456a92e6e59f1c1429a0c9208321ca63b78a3a6bc3f6533725af9bff6c",
+      "passed": true
+    },
+    {
+      "seed": 20261229,
+      "t_star": 21,
+      "carry": {
+        "tick": 21,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 20,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 20,
+      "first_difference": 21,
+      "divergence": {
+        "tick": 21,
+        "before": "2ac4a1116f3f533ab7000bf678a43b9852266e165946fd19ea5122347a955f68",
+        "after": "75aafdad37b284b39a9b6644c2952055e3a1380932967c450640deff0450d4af",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 20,
+      "rows": 3600,
+      "equal_prefix": 20,
+      "equal_prefix_sha256": "2ece9ff6dc88870f6e77a96573069bcdf41b7367b6da1ca04a8cc1c910f6c5ae",
+      "reference_sha256": "879dec5007214986d48efa2ffcd57eed347c2656ec4bddb5d2411cfe28bfd3d5",
+      "final_sha256": "b9c4b7b62b69a596dec74610fbb1d2a5aa9363bf1dc083932d62419486cac5ed",
+      "passed": true
+    },
+    {
+      "seed": 20261230,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "0f4cd9a44b3ad34751fbce2551a16210ff6c8693e9844d000277b91618b8d1a6",
+        "after": "d12f485ad6422a78b26a15f8d84cd0ffed988a19f5fcef1178c88547eae3902a",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "831dc8403a62142cf0e927535eb98991111fe5ec9b1a7b00d858e2cb06e26040",
+      "reference_sha256": "f10518463f173175249ee8b8e76cad0725a39ab0692765cae8628ce5ad945e15",
+      "final_sha256": "8ca6b01d9c60f3d7e4608149e5ac3f2ec23421151e2d7dd57450bef9752f3e16",
+      "passed": true
+    },
+    {
+      "seed": 20261231,
+      "t_star": 29,
+      "carry": {
+        "tick": 29,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": -2.8,
+        "vx": -2.8
+      },
+      "first_nonzero_attack": {
+        "tick": 28,
+        "player": 1,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": -2.8
+      },
+      "required_equal": 28,
+      "first_difference": 29,
+      "divergence": {
+        "tick": 29,
+        "before": "c4b06c6fc2b2c9d22c04f44c7129d5150ab18682deba3e9ff871740cb768511f",
+        "after": "67715f233965f93f87375ed35486d749648890b50a982edf80ae0281d5092b05",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [],
+            "vx_before": 0,
+            "vx_after": 0
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -2.8,
+            "vx_after": -2.38
+          }
+        ]
+      },
+      "equal_rows": 28,
+      "rows": 3600,
+      "equal_prefix": 28,
+      "equal_prefix_sha256": "d42fc85c07fe1860e3ddce71e1049d3251294e1e5d0be8568b0836704eca9f3b",
+      "reference_sha256": "122b1023e96678b05d0b145324a803fbd27cc3e0a7ec325e8bfaede948e30810",
+      "final_sha256": "72d6d5ea21bc7969dfa49e7d68c0a0d78e25de5abc83b41261f614467308b161",
+      "passed": true
+    },
+    {
+      "seed": 20261232,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "eda374c20110db6316fbe74104be4659c4782e315b059b31597c5ec68fa1a89a",
+        "after": "6852cf1fd17975d2a02d394e062ab47ef96f6e14def55c024602810f6732e86d",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": -2.8,
+            "vx_after": -2.38
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "55d7f9750a98f6177740a6ad924906c1b18c0cecb7b1a537d358c093e71586bb",
+      "reference_sha256": "11784b3775a0e324092fb1abd02d9911ac1c8cb52d474d972eb5866011f07530",
+      "final_sha256": "657bc94601c24caa668df2029808677e306037d6e024fad3b7b75181d40db074",
+      "passed": true
+    },
+    {
+      "seed": 20261233,
+      "t_star": 2,
+      "carry": {
+        "tick": 2,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 1,
+        "previous_state": "FighterState.ATTACKING",
+        "previous_vx": 4.0,
+        "vx": 4.0
+      },
+      "first_nonzero_attack": {
+        "tick": 1,
+        "player": 0,
+        "move": "AttackType.FORWARD_TILT",
+        "frame": 0,
+        "previous_state": "FighterState.IDLE",
+        "previous_vx": 0,
+        "vx": 4.0
+      },
+      "required_equal": 1,
+      "first_difference": 2,
+      "divergence": {
+        "tick": 2,
+        "before": "aa407bd0cb75cd78b7d816d9fbc40600a61e50662a367447e119eaa02c7f58b4",
+        "after": "b9c6248f0214f0ddf4a6d937a84eb39ebae906aa1ff6e86c82b5d66c628d3f75",
+        "top_level": [
+          "fighters"
+        ],
+        "players": [
+          {
+            "player": 0,
+            "fields": [
+              "position",
+              "velocity"
+            ],
+            "vx_before": 4.0,
+            "vx_after": 3.4
+          },
+          {
+            "player": 1,
+            "fields": [],
+            "vx_before": -2.8,
+            "vx_after": -2.8
+          }
+        ]
+      },
+      "equal_rows": 1,
+      "rows": 3600,
+      "equal_prefix": 1,
+      "equal_prefix_sha256": "6489ed71e7f918d30c734e87e2a6f64cd3aedb6c09fe94659b3d3dd31d7cbf10",
+      "reference_sha256": "36fd44eb6350965ceb63fbafbeaa9f4bbf1cb090462338bb481c6dab1dbcbc27",
+      "final_sha256": "4923130a029c32a464b177f65f07a806c5d5ef339e962eccb7635f0673cf6d7a",
+      "passed": true
+    }
+  ]
+}

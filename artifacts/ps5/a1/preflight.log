@@ -1,0 +1,28 @@
+Mon Dec 14 22:12:07 UTC 2026
+verified artifacts/ps5/lead/ruling.sha256 (1 entries)
+verified artifacts/ps5/lead/plan.sha256 (1 entries)
+verified artifacts/ps5/a1/registration.sha256 (29 entries)
+verified artifacts/ps5/registration.sha256 (10 entries)
+verified artifacts/ps5/BASELINE.sha256 (48 entries)
+verified artifacts/ps5/DELIVERY.sha256 (195 entries)
+verified artifacts/ps5/baseline/inputs.sha256 (122 entries)
+verified artifacts/ps5/baseline/instruments.sha256 (9 entries)
+verified artifacts/ps5/final/accepted/sources.sha256 (2 entries)
+3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] 9.0.2 2.4.2 2.11.0+cu130
+torch 4 cpu DISPLAY :2
+docs/PLAN_PS5_RULING_T3.md ab8d482247516f6a387ff14fad50284614a40a098f2eb9bb35059ec35067526f
+docs/PLAN_PS5_WALK.md 8b0f1bcbb450471668c405064dcf93b1f544ed322657773879d9187e9aebace9
+60 other original Python sources retained
+{'stock_values': {'3': 151200}, 'observations': 151200, 'rematches': 0, 'damage_increases': [31, 14], 'losses': 0, 'walkoffs': 0, 'replay_rows': 75600}
+baseline P1 24 104
+baseline GLIDE 0.9258221768816525 walk/run 0.023031482899792916
+baseline scores {'RUSH': {'wins': 5, 'stocks_left': 59, 'losses': 61, 'stocks_taken': 45, 'walkoffs': 42}, 'ZONE': {'wins': 14, 'stocks_left': 75, 'losses': 45, 'stocks_taken': 61, 'walkoffs': 28}}
+final P1 104 104
+final GLIDE 0.8577452534742109 walk/run 0.13855009782170313
+final scores {'RUSH': {'wins': 0, 'stocks_left': 63, 'losses': 0, 'stocks_taken': 0, 'walkoffs': 0}, 'ZONE': {'wins': 0, 'stocks_left': 63, 'losses': 0, 'stocks_taken': 0, 'walkoffs': 0}}
+P2 21 required rows 156
+checkpoints/char_variety/flex_policy.npz 300677 [('fc1.weight', (256, 21)), ('fc1.bias', (256,)), ('fc2.weight', (256, 256)), ('fc2.bias', (256,)), ('policy_head.weight', (10, 256)), ('policy_head.bias', (10,)), ('value_head.weight', (1, 256)), ('value_head.bias', (1,))]
+checkpoints/char_variety/rush_policy.npz 300677 [('fc1.weight', (256, 21)), ('fc1.bias', (256,)), ('fc2.weight', (256, 256)), ('fc2.bias', (256,)), ('policy_head.weight', (10, 256)), ('policy_head.bias', (10,)), ('value_head.weight', (1, 256)), ('value_head.bias', (1,))]
+checkpoints/char_variety/zone_policy.npz 300677 [('fc1.weight', (256, 21)), ('fc1.bias', (256,)), ('fc2.weight', (256, 256)), ('fc2.bias', (256,)), ('policy_head.weight', (10, 256)), ('policy_head.bias', (10,)), ('value_head.weight', (1, 256)), ('value_head.bias', (1,))]
+New policy output absent before shipped T2.
+Mon Dec 14 22:12:27 UTC 2026

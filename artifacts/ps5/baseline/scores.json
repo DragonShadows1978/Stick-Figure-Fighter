@@ -1,0 +1,927 @@
+{
+  "completed": 19,
+  "unfinished": 21,
+  "ties": 0,
+  "players": {
+    "RUSH": {
+      "wins": 5,
+      "stocks_left": 59,
+      "losses": 61,
+      "stocks_taken": 45,
+      "walkoffs": 42
+    },
+    "ZONE": {
+      "wins": 14,
+      "stocks_left": 75,
+      "losses": 45,
+      "stocks_taken": 61,
+      "walkoffs": 28
+    }
+  },
+  "seeds": [
+    {
+      "seed": 20261213,
+      "players": {
+        "RUSH": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 7,
+          "stocks_taken": 4,
+          "walkoffs": 4
+        },
+        "ZONE": {
+          "wins": 2,
+          "stocks_left": 8,
+          "losses": 4,
+          "stocks_taken": 7,
+          "walkoffs": 2
+        }
+      },
+      "completed": 3,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 1165,
+          "over": true,
+          "winner": 0,
+          "stocks": [
+            2,
+            0
+          ]
+        },
+        {
+          "first": 1166,
+          "last": 2036,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 2037,
+          "last": 3236,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            3
+          ]
+        },
+        {
+          "first": 3237,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261214,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 3,
+          "walkoffs": 3
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 3,
+          "walkoffs": 2
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3114,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "first": 3115,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261215,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 5,
+          "stocks_taken": 1,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 5,
+          "walkoffs": 0
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 1986,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 1987,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261216,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 2,
+          "losses": 4,
+          "stocks_taken": 1,
+          "walkoffs": 4
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 4,
+          "walkoffs": 0
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 2951,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 2952,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261217,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 2,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 4,
+          "losses": 2,
+          "stocks_taken": 3,
+          "walkoffs": 0
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3170,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "first": 3171,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261218,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 1,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 3,
+          "walkoffs": 1
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3520,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 3521,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261219,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 5,
+          "stocks_taken": 1,
+          "walkoffs": 3
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 5,
+          "walkoffs": 1
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3170,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 3171,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261220,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 1,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 3,
+          "walkoffs": 1
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3459,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 3460,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261221,
+      "players": {
+        "RUSH": {
+          "wins": 1,
+          "stocks_left": 6,
+          "losses": 0,
+          "stocks_taken": 4,
+          "walkoffs": 0
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 2,
+          "losses": 4,
+          "stocks_taken": 0,
+          "walkoffs": 2
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 2532,
+          "over": true,
+          "winner": 0,
+          "stocks": [
+            3,
+            0
+          ]
+        },
+        {
+          "first": 2533,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261222,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 2,
+          "losses": 1,
+          "stocks_taken": 2,
+          "walkoffs": 0
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 1,
+          "walkoffs": 2
+        }
+      },
+      "completed": 0,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261223,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 2,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 4,
+          "losses": 2,
+          "stocks_taken": 3,
+          "walkoffs": 1
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3558,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "first": 3559,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261224,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 1,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 3,
+          "walkoffs": 1
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3033,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 3034,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261225,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 1,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 2,
+          "losses": 1,
+          "stocks_taken": 2,
+          "walkoffs": 0
+        }
+      },
+      "completed": 0,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261226,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 2,
+          "walkoffs": 0
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 2,
+          "walkoffs": 2
+        }
+      },
+      "completed": 0,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261227,
+      "players": {
+        "RUSH": {
+          "wins": 1,
+          "stocks_left": 4,
+          "losses": 2,
+          "stocks_taken": 4,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 2,
+          "losses": 4,
+          "stocks_taken": 2,
+          "walkoffs": 2
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 2507,
+          "over": true,
+          "winner": 0,
+          "stocks": [
+            1,
+            0
+          ]
+        },
+        {
+          "first": 2508,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261228,
+      "players": {
+        "RUSH": {
+          "wins": 1,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 4,
+          "walkoffs": 3
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 2,
+          "losses": 4,
+          "stocks_taken": 3,
+          "walkoffs": 3
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 2506,
+          "over": true,
+          "winner": 0,
+          "stocks": [
+            1,
+            0
+          ]
+        },
+        {
+          "first": 2507,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261229,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 2,
+          "walkoffs": 1
+        },
+        "ZONE": {
+          "wins": 1,
+          "stocks_left": 4,
+          "losses": 2,
+          "stocks_taken": 3,
+          "walkoffs": 2
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3169,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            1
+          ]
+        },
+        {
+          "first": 3170,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261230,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 0,
+          "stocks_taken": 2,
+          "walkoffs": 0
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 0,
+          "walkoffs": 2
+        }
+      },
+      "completed": 0,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261231,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 2,
+          "walkoffs": 2
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 1,
+          "losses": 2,
+          "stocks_taken": 2,
+          "walkoffs": 1
+        }
+      },
+      "completed": 0,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261232,
+      "players": {
+        "RUSH": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 6,
+          "stocks_taken": 2,
+          "walkoffs": 5
+        },
+        "ZONE": {
+          "wins": 2,
+          "stocks_left": 7,
+          "losses": 2,
+          "stocks_taken": 6,
+          "walkoffs": 2
+        }
+      },
+      "completed": 2,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 1388,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 1389,
+          "last": 3522,
+          "over": true,
+          "winner": 1,
+          "stocks": [
+            0,
+            2
+          ]
+        },
+        {
+          "first": 3523,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 20261233,
+      "players": {
+        "RUSH": {
+          "wins": 1,
+          "stocks_left": 5,
+          "losses": 1,
+          "stocks_taken": 3,
+          "walkoffs": 1
+        },
+        "ZONE": {
+          "wins": 0,
+          "stocks_left": 3,
+          "losses": 3,
+          "stocks_taken": 1,
+          "walkoffs": 1
+        }
+      },
+      "completed": 1,
+      "unfinished": 1,
+      "ties": 0,
+      "bouts": [
+        {
+          "first": 1,
+          "last": 3443,
+          "over": true,
+          "winner": 0,
+          "stocks": [
+            2,
+            0
+          ]
+        },
+        {
+          "first": 3444,
+          "last": 3600,
+          "over": false,
+          "winner": null,
+          "stocks": [
+            3,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

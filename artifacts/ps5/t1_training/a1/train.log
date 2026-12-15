@@ -1,0 +1,116 @@
+{"mode": "train", "start_utc": "2026-12-14T22:30:28.688226+00:00", "command": "python3 -u artifacts/ps5/tools/train_a1.py train", "inputs": {"artifacts/ps5/tools/train_a1.py": "800d068b8f0a301dde3a3b40ed59aa8206193337166428accdf2f5331430b8ce", "artifacts/ps5/t2_shipped_fixed.json": "851ee00b174616fd7adacefbcf6fa044771613c84ea69896ea2cd301479c76c0", "artifacts/ps5/a1/REGISTRATION.md": "0eebe7ffc6732cdf3b78ece8bb0bf37fffa0f4053416da7dfe1b8be3a79bbe94", "artifacts/ps5/REGISTRATION.md": "516233f529d564b3ea7a1fc68063c42bd999c969b751c9b7dddcf84ae5280b83", "train_character_variety.py": "2b1916ffab5ad5b33cabe4c398f1c9e43548c7179c6e342fe3b942290a9f3b7b", "game_engine.py": "37cac567fdfa6a1dda9a02d0c92ada075549b663c2c1530e5aadb7ab10f2fcf2", "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20", "policy.py": "5cb15413798ec702b264e5fe41dacfd38948cfbf4c28a40b037bd845a0e11783", "trainer.py": "eb4359503b1d693f063469e9ac371bcad4cfd0a1d9a7fc309c808276148fcc13", "experience.py": "1c6732e4ab22d90b4383549553d09760d1f0e7d916a70b4f3d5fa6232ad7229d", "evaluate.py": "dccfc7bb030f25dff83d3e183d8c6ea8c28cf6b352cf152e89eb395522c6b97a", "tensor_gpu.py": "7dae1046bf1b66ee517d8afc7d9bf3e8757f74fa36f3082aeac027a17f705beb"}, "seeds": {"FLEX": 2026121401, "RUSH": 2026121402, "ZONE": 2026121403, "GRAB": 2026121404}, "config": {"clip_ratio": 0.2, "gamma": 0.99, "gae_lambda": 0.95, "entropy_coef": 0.01, "value_coef": 0.5, "max_grad_norm": 0.5, "learning_rate": 0.0003, "batch_size": 64, "epochs_per_update": 4, "steps_per_rollout": 2048, "games_per_iteration": 10}, "device": "cpu", "omp_num_threads": 4, "torch_threads": 4, "torch_version": "2.11.0+cu130", "opponent": "evaluate.RandomPolicy", "opponent_character": "FLEX", "stage": "battlefield", "stocks": 3, "max_frames": 10800, "rng": "Python, NumPy, CPU torch continuous per character"}
+
+--- Training FLEX ---
+FLEX game 10 update 1 steps 107972 elapsed 57.51194895431399
+FLEX game 20 update 2 steps 214382 elapsed 130.86098153702915
+FLEX game 30 update 3 steps 294215 elapsed 177.63354859221727
+FLEX game 40 update 4 steps 375338 elapsed 278.9347346527502
+FLEX game 50 update 5 steps 469352 elapsed 329.965215459466
+FLEX game 60 update 6 steps 571601 elapsed 389.7842967752367
+FLEX game 70 update 7 steps 672442 elapsed 443.05231049098074
+FLEX game 80 update 8 steps 776042 elapsed 503.19766419474036
+FLEX game 90 update 9 steps 884042 elapsed 561.5613521346822
+FLEX game 100 update 10 steps 988408 elapsed 628.8051911853254
+  FLEX: 100/400 games, WR=18.0%
+FLEX game 110 update 11 steps 1096408 elapsed 679.9815006637946
+FLEX game 120 update 12 steps 1204408 elapsed 725.0653432821855
+FLEX game 130 update 13 steps 1260328 elapsed 757.7725256253034
+FLEX game 140 update 14 steps 1311220 elapsed 781.3050335962325
+FLEX game 150 update 15 steps 1386658 elapsed 817.1246773656458
+FLEX game 160 update 16 steps 1494658 elapsed 869.5059696482494
+FLEX game 170 update 17 steps 1602658 elapsed 931.6619454091415
+FLEX game 180 update 18 steps 1708043 elapsed 990.3267478058115
+FLEX game 190 update 19 steps 1816043 elapsed 1047.3033591601998
+FLEX game 200 update 20 steps 1924043 elapsed 1111.838981761597
+  FLEX: 200/400 games, WR=9.5%
+FLEX game 210 update 21 steps 2031050 elapsed 1163.5483600068837
+FLEX game 220 update 22 steps 2139050 elapsed 1224.1320773847401
+FLEX game 230 update 23 steps 2247050 elapsed 1276.1427517058328
+FLEX game 240 update 24 steps 2355050 elapsed 1350.1186806065962
+FLEX game 250 update 25 steps 2463050 elapsed 1401.3900895556435
+FLEX game 260 update 26 steps 2571050 elapsed 1442.8735387455672
+FLEX game 270 update 27 steps 2677110 elapsed 1502.0525992522016
+FLEX game 280 update 28 steps 2785110 elapsed 1562.6298229210079
+FLEX game 290 update 29 steps 2890573 elapsed 1612.7803037809208
+FLEX game 300 update 30 steps 2998573 elapsed 1673.3375276010484
+  FLEX: 300/400 games, WR=7.3%
+FLEX game 310 update 31 steps 3106573 elapsed 1724.506499921903
+FLEX game 320 update 32 steps 3213584 elapsed 1772.7620469620451
+FLEX game 330 update 33 steps 3321584 elapsed 1827.0618338920176
+FLEX game 340 update 34 steps 3427660 elapsed 1887.2843121951446
+FLEX game 350 update 35 steps 3535660 elapsed 1946.1039656065404
+FLEX game 360 update 36 steps 3643660 elapsed 2035.2365642730147
+FLEX game 370 update 37 steps 3747490 elapsed 2243.4885051567107
+FLEX game 380 update 38 steps 3855490 elapsed 2430.936633013189
+FLEX game 390 update 39 steps 3963490 elapsed 2635.686916632578
+FLEX game 400 update 40 steps 4071490 elapsed 2930.8387515731156
+  FLEX: 400/400 games, WR=6.2%
+{"character": "FLEX", "seed": 2026121401, "games": 400, "wins": 25, "updates": 40, "frames": 4071490, "batch_wall_seconds": 2930.8387515731156, "wall_seconds": 2934.185735397972, "win_rate": 0.0625, "path": "checkpoints/char_variety_ps5/flex_policy.npz", "sha256": "96cf7032e4332df9136a19e5ad071736ee5b9ce1b0fb8e35ebed5e1b6f9091cb", "tensors_checked": 8}
+
+--- Training RUSH ---
+RUSH game 10 update 1 steps 98117 elapsed 183.52787534706295
+RUSH game 20 update 2 steps 204431 elapsed 291.07687134388834
+RUSH game 30 update 3 steps 304202 elapsed 473.7679715985432
+RUSH game 40 update 4 steps 402718 elapsed 701.109989663586
+RUSH game 50 update 5 steps 506179 elapsed 892.1432599155232
+RUSH game 60 update 6 steps 607212 elapsed 1042.823401573114
+RUSH game 70 update 7 steps 710115 elapsed 1182.2037994554266
+RUSH game 80 update 8 steps 818115 elapsed 1342.3812472624704
+RUSH game 90 update 9 steps 926115 elapsed 1474.7580221714452
+RUSH game 100 update 10 steps 1033837 elapsed 1592.0237240660936
+  RUSH: 100/400 games, WR=12.0%
+RUSH game 110 update 11 steps 1141714 elapsed 1755.8052373314276
+RUSH game 120 update 12 steps 1249714 elapsed 1906.9752308418974
+RUSH game 130 update 13 steps 1357397 elapsed 2146.1736518051475
+RUSH game 140 update 14 steps 1465397 elapsed 2412.2853334993124
+RUSH game 150 update 15 steps 1573282 elapsed 2593.401003549807
+RUSH game 160 update 16 steps 1681282 elapsed 2758.5371954599395
+RUSH game 170 update 17 steps 1788277 elapsed 2924.7736853314564
+RUSH game 180 update 18 steps 1896277 elapsed 3032.4032659828663
+RUSH game 190 update 19 steps 2002651 elapsed 3146.6470908755437
+RUSH game 200 update 20 steps 2104367 elapsed 3301.1331601487473
+  RUSH: 200/400 games, WR=8.0%
+RUSH game 210 update 21 steps 2207837 elapsed 3439.3116536028683
+RUSH game 220 update 22 steps 2315837 elapsed 3607.318519369699
+RUSH game 230 update 23 steps 2423837 elapsed 3754.418508769013
+RUSH game 240 update 24 steps 2531577 elapsed 3948.1119625065476
+RUSH game 250 update 25 steps 2639577 elapsed 4126.828679414466
+RUSH game 260 update 26 steps 2745420 elapsed 4202.300706930459
+RUSH game 270 update 27 steps 2853420 elapsed 4327.814869389869
+RUSH game 280 update 28 steps 2961420 elapsed 4421.884308853187
+RUSH game 290 update 29 steps 3067633 elapsed 4517.816549472511
+RUSH game 300 update 30 steps 3173893 elapsed 4639.140381967649
+  RUSH: 300/400 games, WR=6.3%
+RUSH game 310 update 31 steps 3281893 elapsed 4821.8837104495615
+RUSH game 320 update 32 steps 3389893 elapsed 4928.241270840168
+RUSH game 330 update 33 steps 3497893 elapsed 5048.37889450416
+RUSH game 340 update 34 steps 3605893 elapsed 5106.04148297105
+RUSH game 350 update 35 steps 3713893 elapsed 5182.1188641786575
+RUSH game 360 update 36 steps 3818011 elapsed 5266.558703627437
+RUSH game 370 update 37 steps 3926011 elapsed 5410.366963758133
+RUSH game 380 update 38 steps 4031602 elapsed 5491.412523115054
+RUSH game 390 update 39 steps 4137171 elapsed 5578.113171496429
+RUSH game 400 update 40 steps 4234851 elapsed 5632.220055563375
+  RUSH: 400/400 games, WR=6.0%
+{"character": "RUSH", "seed": 2026121402, "games": 400, "wins": 24, "updates": 40, "frames": 4234851, "batch_wall_seconds": 5632.220055563375, "wall_seconds": 5633.71796078328, "win_rate": 0.06, "path": "checkpoints/char_variety_ps5/rush_policy.npz", "sha256": "e11ae83c06a15815e806b4ed7f1f97301ceee211d8dc792b1efea8a38f377c38", "tensors_checked": 8}
+
+--- Training ZONE ---
+ZONE game 10 update 1 steps 105472 elapsed 80.23562977835536
+ZONE game 20 update 2 steps 213472 elapsed 185.70361485611647
+ZONE game 30 update 3 steps 314441 elapsed 256.38169903401285
+ZONE game 40 update 4 steps 408089 elapsed 355.92766091041267
+ZONE game 50 update 5 steps 507246 elapsed 463.85441286023706
+ZONE game 60 update 6 steps 612208 elapsed 563.7964808894321
+ZONE game 70 update 7 steps 720084 elapsed 727.7649072343484
+ZONE game 80 update 8 steps 828084 elapsed 852.2432097624987
+ZONE game 90 update 9 steps 931599 elapsed 940.4537856392562
+ZONE game 100 update 10 steps 1037081 elapsed 1038.2120611965656
+  ZONE: 100/400 games, WR=10.0%
+ZONE game 110 update 11 steps 1145081 elapsed 1203.8591343592852
+ZONE game 120 update 12 steps 1248027 elapsed 1299.49501961004
+ZONE game 130 update 13 steps 1354250 elapsed 1475.2923185350373
+ZONE game 140 update 14 steps 1462250 elapsed 1628.2552326414734
+ZONE game 150 update 15 steps 1568785 elapsed 1800.864502481185
+ZONE game 160 update 16 steps 1676785 elapsed 1951.6101957093924
+ZONE game 170 update 17 steps 1784785 elapsed 2077.1215071855113
+ZONE game 180 update 18 steps 1890972 elapsed 2192.3208583211526
