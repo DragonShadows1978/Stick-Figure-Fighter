@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "P1_RUSH": {
+      "checked": 2783,
+      "max_err": 4.3410032600678304e-13,
+      "over": 0,
+      "first": []
+    },
+    "P2_ZONE": {
+      "checked": 2907,
+      "max_err": 6.430804311694326e-13,
+      "over": 0,
+      "first": []
+    }
+  },
+  "final": {
+    "P1_RUSH": {
+      "checked": 2783,
+      "max_err": 4.3410032600678304e-13,
+      "over": 0,
+      "first": []
+    },
+    "P2_ZONE": {
+      "checked": 2907,
+      "max_err": 6.430804311694326e-13,
+      "over": 0,
+      "first": []
+    }
+  },
+  "tolerance_rig_units": 0.01
+}

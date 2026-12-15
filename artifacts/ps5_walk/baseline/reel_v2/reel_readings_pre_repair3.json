@@ -1,0 +1,810 @@
+{
+  "w3": {
+    "RUSH": {
+      "walk": {
+        "bob_px": 11.09682127782564,
+        "stance_knee_range_deg": 53.994346215036444,
+        "arm_leg_phase_deg": 194.375628607007,
+        "lean_deg": 12.990050488191287,
+        "speed_px": 3.9375939817314975,
+        "steps": 9,
+        "frames": 100
+      },
+      "run": {
+        "bob_px": 9.933708811078816,
+        "stance_knee_range_deg": 46.50885695127619,
+        "arm_leg_phase_deg": 193.95110524139739,
+        "lean_deg": 13.00533457340402,
+        "speed_px": 8.132500492625816,
+        "steps": 9,
+        "frames": 45
+      },
+      "lean_vs_accel": {
+        "samples": 631,
+        "slope_deg_per_px_tick2": -0.03376711794032311,
+        "pearson_r": -0.023636748937154502,
+        "lean_accel_deg": 11.80651072888936,
+        "lean_decel_deg": 11.47900190612886,
+        "lean_steady_deg": 5.5028283254822705
+      }
+    },
+    "ZONE": {
+      "walk": {
+        "bob_px": 9.693970901921205,
+        "stance_knee_range_deg": 51.21228635136771,
+        "arm_leg_phase_deg": 195.854303884111,
+        "lean_deg": 13.012586257883559,
+        "speed_px": 3.0734725306836292,
+        "steps": 4,
+        "frames": 100
+      },
+      "run": {
+        "bob_px": 13.128981280323615,
+        "stance_knee_range_deg": 61.30349769028537,
+        "arm_leg_phase_deg": 194.7564124902545,
+        "lean_deg": 13.010103124463644,
+        "speed_px": 5.821434589938758,
+        "steps": 6,
+        "frames": 45
+      },
+      "lean_vs_accel": {
+        "samples": 625,
+        "slope_deg_per_px_tick2": -0.0914584133230694,
+        "pearson_r": -0.04403668923516734,
+        "lean_accel_deg": 11.263350205957972,
+        "lean_decel_deg": 11.133460494246059,
+        "lean_steady_deg": 6.913391707580611
+      }
+    },
+    "GRAB": {
+      "walk": {
+        "bob_px": 11.620122216355284,
+        "stance_knee_range_deg": 55.50345272200718,
+        "arm_leg_phase_deg": 193.28295669474105,
+        "lean_deg": 13.073249118175346,
+        "speed_px": 1.9738185732143205,
+        "steps": 3,
+        "frames": 100
+      },
+      "run": {
+        "bob_px": 13.136973998862828,
+        "stance_knee_range_deg": 58.28209630916739,
+        "arm_leg_phase_deg": 194.31302154942338,
+        "lean_deg": 13.052918043583285,
+        "speed_px": 4.537718589098443,
+        "steps": 4,
+        "frames": 45
+      },
+      "lean_vs_accel": {
+        "samples": 618,
+        "slope_deg_per_px_tick2": -0.17218973119972333,
+        "pearson_r": -0.06747836018570484,
+        "lean_accel_deg": 10.797330752015911,
+        "lean_decel_deg": 11.523237285504237,
+        "lean_steady_deg": 7.153210287941933
+      }
+    },
+    "FLEX": {
+      "walk": {
+        "bob_px": 11.703667912147097,
+        "stance_knee_range_deg": 56.13634078377517,
+        "arm_leg_phase_deg": 193.91293820933893,
+        "lean_deg": 12.989112779741768,
+        "speed_px": 3.0950090224251925,
+        "steps": 7,
+        "frames": 100
+      },
+      "run": {
+        "bob_px": 12.747238554718763,
+        "stance_knee_range_deg": 57.52566228459675,
+        "arm_leg_phase_deg": 194.2832749737443,
+        "lean_deg": 12.980816859191055,
+        "speed_px": 6.092876548230819,
+        "steps": 6,
+        "frames": 45
+      },
+      "lean_vs_accel": {
+        "samples": 625,
+        "slope_deg_per_px_tick2": -0.08058375716840684,
+        "pearson_r": -0.040648890142424086,
+        "lean_accel_deg": 11.3264028493144,
+        "lean_decel_deg": 11.20313017241911,
+        "lean_steady_deg": 6.441380074710522
+      }
+    }
+  },
+  "w4": {
+    "RUSH": [
+      {
+        "kind": "start",
+        "tick": 46,
+        "label": "start_walk_right",
+        "first_lift": 47,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 4.0,
+        "lean_change_deg": 0.2287256501300162,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 158,
+        "label": "stop",
+        "final_plant": 166,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 181,
+        "label": "turn_walk_left",
+        "first_lift": 182,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": -2.69290657369163,
+        "lean_change_deg": -0.21493372539539785,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 181,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 273,
+        "label": "stop",
+        "final_plant": 268,
+        "plant_offset": -5,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 291,
+        "label": "walk_right",
+        "first_lift": 296,
+        "frames_before_lift": 5,
+        "feet_down": false,
+        "pelvis_shift_px": 8.0,
+        "lean_change_deg": -5.842388430231467,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 291,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 331,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 393,
+        "label": "stop",
+        "final_plant": 368,
+        "plant_offset": -25,
+        "passed": false
+      },
+      {
+        "kind": "start",
+        "tick": 411,
+        "label": "run_right",
+        "first_lift": 422,
+        "frames_before_lift": 11,
+        "feet_down": false,
+        "pelvis_shift_px": 71.49714499169585,
+        "lean_change_deg": -12.973908353729247,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 411,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 497,
+        "label": "stop_from_run",
+        "final_plant": 502,
+        "plant_offset": 5,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 516,
+        "label": "turn_walk_left",
+        "first_lift": 517,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 2.490948810005193,
+        "lean_change_deg": -0.2478933644433094,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 516,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 596,
+        "label": "out_of_tilt",
+        "final_plant": 586,
+        "plant_offset": -10,
+        "passed": true
+      }
+    ],
+    "ZONE": [
+      {
+        "kind": "start",
+        "tick": 702,
+        "label": "start_walk_right",
+        "first_lift": 703,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 2.8000000000000114,
+        "lean_change_deg": 0.2303575594557477,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 812,
+        "label": "stop",
+        "final_plant": 822,
+        "plant_offset": 10,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 837,
+        "label": "turn_walk_left",
+        "first_lift": 838,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": -2.7741172491604402,
+        "lean_change_deg": -0.19895944745464159,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 837,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 927,
+        "label": "stop",
+        "final_plant": 930,
+        "plant_offset": 3,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 947,
+        "label": "walk_right",
+        "first_lift": 969,
+        "frames_before_lift": 22,
+        "feet_down": false,
+        "pelvis_shift_px": 46.497869774897424,
+        "lean_change_deg": -12.98468800751835,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 947,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 987,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1047,
+        "label": "stop",
+        "final_plant": 1028,
+        "plant_offset": -19,
+        "passed": false
+      },
+      {
+        "kind": "start",
+        "tick": 1067,
+        "label": "run_right",
+        "first_lift": 1074,
+        "frames_before_lift": 7,
+        "feet_down": false,
+        "pelvis_shift_px": 25.44352024355271,
+        "lean_change_deg": -12.721629609719892,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1067,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1151,
+        "label": "stop_from_run",
+        "final_plant": 1157,
+        "plant_offset": 6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1172,
+        "label": "turn_walk_left",
+        "first_lift": 1173,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 2.7999999999999545,
+        "lean_change_deg": -0.26654177529600975,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1172,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1256,
+        "label": "out_of_tilt",
+        "final_plant": 1241,
+        "plant_offset": -15,
+        "passed": false
+      }
+    ],
+    "GRAB": [
+      {
+        "kind": "start",
+        "tick": 1358,
+        "label": "start_walk_right",
+        "first_lift": 1359,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 2.1999999999999886,
+        "lean_change_deg": 0.23095752611969556,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1467,
+        "label": "stop",
+        "final_plant": 1478,
+        "plant_offset": 11,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1493,
+        "label": "turn_walk_left",
+        "first_lift": 1494,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": -2.3890646904727078,
+        "lean_change_deg": -0.22502178219933414,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1493,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1582,
+        "label": "stop",
+        "final_plant": 1555,
+        "plant_offset": -27,
+        "passed": false
+      },
+      {
+        "kind": "start",
+        "tick": 1603,
+        "label": "walk_right",
+        "first_lift": 1613,
+        "frames_before_lift": 10,
+        "feet_down": false,
+        "pelvis_shift_px": 11.602715967695985,
+        "lean_change_deg": -12.905066250989995,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1603,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1643,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1702,
+        "label": "stop",
+        "final_plant": 1695,
+        "plant_offset": -7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1723,
+        "label": "run_right",
+        "first_lift": 1734,
+        "frames_before_lift": 11,
+        "feet_down": false,
+        "pelvis_shift_px": 41.306806806031716,
+        "lean_change_deg": -12.901925811847557,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1723,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1806,
+        "label": "stop_from_run",
+        "final_plant": 1812,
+        "plant_offset": 6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1828,
+        "label": "turn_walk_left",
+        "first_lift": 1829,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 2.2000000000000455,
+        "lean_change_deg": -0.2726885574041243,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 1828,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 1918,
+        "label": "out_of_tilt",
+        "final_plant": 1901,
+        "plant_offset": -17,
+        "passed": false
+      }
+    ],
+    "FLEX": [
+      {
+        "kind": "start",
+        "tick": 2014,
+        "label": "start_walk_right",
+        "first_lift": 2015,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 3.0,
+        "lean_change_deg": 0.230125572345741,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 2124,
+        "label": "stop",
+        "final_plant": 2134,
+        "plant_offset": 10,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2149,
+        "label": "turn_walk_left",
+        "first_lift": 2150,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": -2.3676152514012756,
+        "lean_change_deg": -0.2252834065204228,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 2149,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 2239,
+        "label": "stop",
+        "final_plant": 2217,
+        "plant_offset": -22,
+        "passed": false
+      },
+      {
+        "kind": "start",
+        "tick": 2259,
+        "label": "walk_right",
+        "first_lift": 2268,
+        "frames_before_lift": 9,
+        "feet_down": false,
+        "pelvis_shift_px": 16.513400121820098,
+        "lean_change_deg": -13.009309377980205,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 2259,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 2299,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 2359,
+        "label": "stop",
+        "final_plant": 2362,
+        "plant_offset": 3,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2379,
+        "label": "run_right",
+        "first_lift": 2389,
+        "frames_before_lift": 10,
+        "feet_down": false,
+        "pelvis_shift_px": 54.35981108401512,
+        "lean_change_deg": -12.813526204696634,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 2379,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 2464,
+        "label": "stop_from_run",
+        "final_plant": 2470,
+        "plant_offset": 6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2484,
+        "label": "turn_walk_left",
+        "first_lift": 2485,
+        "frames_before_lift": 1,
+        "feet_down": true,
+        "pelvis_shift_px": 3.0,
+        "lean_change_deg": -0.24505105834935093,
+        "passed": false
+      },
+      {
+        "kind": "turn",
+        "tick": 2484,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": false,
+        "passed": false
+      },
+      {
+        "kind": "stop",
+        "tick": 2568,
+        "label": "out_of_tilt",
+        "final_plant": 2553,
+        "plant_offset": -15,
+        "passed": false
+      }
+    ]
+  },
+  "w2_reel": {
+    "RUSH": {
+      "contacts": 53,
+      "max_drift_px": 73.94926145017848,
+      "over_1px": 39,
+      "worst": {
+        "side": "r",
+        "start_tick": 132,
+        "frames": 54,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 73.94926145017848
+      },
+      "travel_px": 1880.0448001195386,
+      "planted_travel_px": 1664.8035767852411,
+      "planted_share": 0.8855127158030427,
+      "unplanted_by_state": {
+        "IDLE": 1.008969415478532,
+        "WALKING": 118.45490915172235,
+        "RUNNING": 95.77734476709611
+      },
+      "travel_by_state": {
+        "IDLE": 89.44896298171517,
+        "WALKING": 1221.904226347915,
+        "RUNNING": 471.6679862206414,
+        "ATTACKING": 97.02362456926767
+      },
+      "teleports_skipped": 0
+    },
+    "ZONE": {
+      "contacts": 41,
+      "max_drift_px": 59.339147607025964,
+      "over_1px": 36,
+      "worst": {
+        "side": "r",
+        "start_tick": 1131,
+        "frames": 54,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 59.339147607025964
+      },
+      "travel_px": 1367.1286920916014,
+      "planted_travel_px": 1310.8125079752867,
+      "planted_share": 0.9588069620350406,
+      "unplanted_by_state": {
+        "IDLE": 2.0537131812729967,
+        "WALKING": 37.64600000000007,
+        "RUNNING": 11.0,
+        "ATTACKING": 5.616470935042003
+      },
+      "travel_by_state": {
+        "IDLE": 110.24927679762948,
+        "WALKING": 828.924526979326,
+        "RUNNING": 336.14312195730537,
+        "ATTACKING": 91.81176635734221
+      },
+      "teleports_skipped": 0
+    },
+    "GRAB": {
+      "contacts": 34,
+      "max_drift_px": 73.57745186793979,
+      "over_1px": 27,
+      "worst": {
+        "side": "r",
+        "start_tick": 1555,
+        "frames": 58,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 73.57745186793979
+      },
+      "travel_px": 1155.1786509600122,
+      "planted_travel_px": 1088.9838475850122,
+      "planted_share": 0.9426973452807592,
+      "unplanted_by_state": {
+        "WALKING": 23.952303375000042,
+        "RUNNING": 36.0,
+        "ATTACKING": 6.24249999999995
+      },
+      "travel_by_state": {
+        "IDLE": 91.83085710864037,
+        "WALKING": 678.2672955835216,
+        "RUNNING": 280.58049826784935,
+        "ATTACKING": 104.49999999999955
+      },
+      "teleports_skipped": 0
+    },
+    "FLEX": {
+      "contacts": 43,
+      "max_drift_px": 58.86315737325304,
+      "over_1px": 34,
+      "worst": {
+        "side": "l",
+        "start_tick": 2515,
+        "frames": 13,
+        "states": [
+          "ATTACKING",
+          "WALKING"
+        ],
+        "drift": 58.86315737325304
+      },
+      "travel_px": 1476.066651447896,
+      "planted_travel_px": 1289.8038447777687,
+      "planted_share": 0.8738113848128611,
+      "unplanted_by_state": {
+        "WALKING": 90.26280667012765,
+        "RUNNING": 96.0
+      },
+      "travel_by_state": {
+        "IDLE": 116.87611697815254,
+        "WALKING": 901.1121562049475,
+        "RUNNING": 356.91583362120707,
+        "ATTACKING": 101.16254464358906
+      },
+      "teleports_skipped": 0
+    }
+  },
+  "w1_reel": {
+    "RUSH": {
+      "violations": 0,
+      "min_knee": 0.9731478935146388,
+      "min_elbow": 5.283127600440528
+    },
+    "ZONE": {
+      "violations": 0,
+      "min_knee": 1.750246167025524,
+      "min_elbow": 5.3719375566512895
+    },
+    "GRAB": {
+      "violations": 0,
+      "min_knee": 1.0350167795922713,
+      "min_elbow": 5.610005963883693
+    },
+    "FLEX": {
+      "violations": 0,
+      "min_knee": 0.9337148372487356,
+      "min_elbow": 5.449192703791558
+    }
+  }
+}

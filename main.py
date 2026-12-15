@@ -85,7 +85,7 @@ class StickFighterGame:
                  p1_character: Optional[str] = None,
                  p2_character: Optional[str] = None,
                  training_mode: bool = False,
-                 use_sprites: Optional[bool] = None):
+                 use_sprites: Optional[bool] = None, pose_source: str = 'gait'):
         """Initialize the game."""
         self.display_name = display_name
         self.headless = headless
@@ -102,6 +102,7 @@ class StickFighterGame:
                 display_name=display_name,
                 title="Stick Figure Fighter",
                 use_sprites=use_sprites,
+                pose_source=pose_source,
             )
 
         self.input_manager = InputManager(display_name)
@@ -1710,6 +1711,8 @@ def main():
                      help='Use PS1 eight-frame sprites instead of the live rig')
     art.add_argument('--procedural', dest='use_sprites', action='store_false',
                      help='Use the procedural line renderer')
+    parser.add_argument('--ps3-animator', dest='pose_source', action='store_const', const='animator',
+                        default='gait', help="Pose the live rig with PS3's Animator instead of the PS5 gait")
 
     args = parser.parse_args()
 
@@ -1736,6 +1739,7 @@ def main():
         p2_character=args.p2,
         training_mode=args.training,
         use_sprites=args.use_sprites,
+        pose_source=args.pose_source,
     )
 
     try:

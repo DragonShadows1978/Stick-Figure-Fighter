@@ -1,0 +1,522 @@
+{
+  "definition": "see ITERATIONS.md section 0",
+  "source_baseline": "baseline/joints.jsonl",
+  "source_final": "final/joints.jsonl",
+  "baseline": {
+    "P1_RUSH": {
+      "contacts": 250,
+      "max_drift_px": 162.04212690169038,
+      "over_1px": 238,
+      "worst": {
+        "side": "l",
+        "start_tick": 1821,
+        "frames": 55,
+        "states": [
+          "ATTACKING",
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 162.04212690169038
+      },
+      "travel_px": 7593.040328853277,
+      "planted_travel_px": 7528.1213892473015,
+      "planted_share": 0.9914502048198947,
+      "unplanted_by_state": {
+        "ATTACKING": 64.91893960597969
+      },
+      "travel_by_state": {
+        "ATTACKING": 7055.808723068505,
+        "IDLE": 431.17860794248986,
+        "WALKING": 106.05299784229311
+      },
+      "teleports_skipped": 0
+    },
+    "P2_ZONE": {
+      "contacts": 200,
+      "max_drift_px": 121.79312269336702,
+      "over_1px": 193,
+      "worst": {
+        "side": "l",
+        "start_tick": 1326,
+        "frames": 78,
+        "states": [
+          "ATTACKING",
+          "IDLE"
+        ],
+        "drift": 121.79312269336702
+      },
+      "travel_px": 5582.192120307625,
+      "planted_travel_px": 5570.149843737649,
+      "planted_share": 0.9978427334082308,
+      "unplanted_by_state": {
+        "ATTACKING": 9.869823875929796,
+        "WALKING": 2.1724526940482747
+      },
+      "travel_by_state": {
+        "ATTACKING": 5257.990163414426,
+        "IDLE": 251.76235013750698,
+        "WALKING": 72.13779420709506,
+        "LANDING": 0.3018125485901919
+      },
+      "teleports_skipped": 0
+    }
+  },
+  "final": {
+    "P1_RUSH": {
+      "contacts": 243,
+      "max_drift_px": 0.0,
+      "over_1px": 0,
+      "worst": {
+        "side": "l",
+        "start_tick": 1,
+        "frames": 8,
+        "states": [
+          "ATTACKING"
+        ],
+        "drift": 0.0
+      },
+      "travel_px": 7693.749678775098,
+      "planted_travel_px": 7579.088074120359,
+      "planted_share": 0.9850967851253261,
+      "unplanted_by_state": {
+        "ATTACKING": 109.17290882577839,
+        "IDLE": 5.488695828959408
+      },
+      "travel_by_state": {
+        "ATTACKING": 7131.093522581475,
+        "IDLE": 435.12766794914126,
+        "WALKING": 127.52848824448688
+      },
+      "teleports_skipped": 0
+    },
+    "P2_ZONE": {
+      "contacts": 199,
+      "max_drift_px": 0.0,
+      "over_1px": 0,
+      "worst": {
+        "side": "l",
+        "start_tick": 1,
+        "frames": 70,
+        "states": [
+          "ATTACKING",
+          "IDLE"
+        ],
+        "drift": 0.0
+      },
+      "travel_px": 5657.008674581352,
+      "planted_travel_px": 5602.208114055046,
+      "planted_share": 0.990312802458207,
+      "unplanted_by_state": {
+        "ATTACKING": 53.55818565130818,
+        "IDLE": 1.2423748749999959
+      },
+      "travel_by_state": {
+        "ATTACKING": 5328.864246894545,
+        "IDLE": 252.37896124055328,
+        "WALKING": 75.40662992942919,
+        "LANDING": 0.3588365168355949
+      },
+      "teleports_skipped": 0
+    }
+  },
+  "natural_family_baseline": {
+    "P1_RUSH": {
+      "runs": 35,
+      "max_drift_px": 6.823763153891688,
+      "max_unblended_drift_px": 0.0,
+      "over_1px": 4,
+      "unblended_over_1px": 0
+    },
+    "P2_ZONE": {
+      "runs": 30,
+      "max_drift_px": 4.5270622746887605,
+      "max_unblended_drift_px": 0.0,
+      "over_1px": 1,
+      "unblended_over_1px": 0
+    }
+  },
+  "natural_family_final": {
+    "P1_RUSH": {
+      "runs": 40,
+      "max_drift_px": 0.0,
+      "max_unblended_drift_px": 0.0,
+      "over_1px": 0,
+      "unblended_over_1px": 0
+    },
+    "P2_ZONE": {
+      "runs": 35,
+      "max_drift_px": 0.0,
+      "max_unblended_drift_px": 0.0,
+      "over_1px": 0,
+      "unblended_over_1px": 0
+    }
+  },
+  "reel_final": {
+    "RUSH": {
+      "contacts": 56,
+      "max_drift_px": 0.0,
+      "over_1px": 0,
+      "worst": {
+        "side": "l",
+        "start_tick": 1,
+        "frames": 48,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 0.0
+      },
+      "travel_px": 1810.3963547859717,
+      "planted_travel_px": 1810.3963547859717,
+      "planted_share": 1.0,
+      "unplanted_by_state": {},
+      "travel_by_state": {
+        "IDLE": 26.031984354896622,
+        "WALKING": 1216.3605029309351,
+        "RUNNING": 479.99993532204553,
+        "ATTACKING": 88.00393217809301
+      },
+      "teleports_skipped": 0
+    },
+    "ZONE": {
+      "contacts": 46,
+      "max_drift_px": 0.0,
+      "over_1px": 0,
+      "worst": {
+        "side": "l",
+        "start_tick": 657,
+        "frames": 49,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 0.0
+      },
+      "travel_px": 1276.7423924016139,
+      "planted_travel_px": 1276.7423924016139,
+      "planted_share": 1.0,
+      "unplanted_by_state": {},
+      "travel_by_state": {
+        "IDLE": 18.051725202156547,
+        "WALKING": 850.28944222551,
+        "RUNNING": 329.99995977534104,
+        "ATTACKING": 78.4012651986061
+      },
+      "teleports_skipped": 0
+    },
+    "GRAB": {
+      "contacts": 44,
+      "max_drift_px": 0.0,
+      "over_1px": 0,
+      "worst": {
+        "side": "l",
+        "start_tick": 1313,
+        "frames": 49,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 0.0
+      },
+      "travel_px": 1028.6855429367956,
+      "planted_travel_px": 1028.6855429367956,
+      "planted_share": 1.0,
+      "unplanted_by_state": {},
+      "travel_by_state": {
+        "IDLE": 14.098219832836776,
+        "WALKING": 667.5868389396339,
+        "RUNNING": 269.9999773097737,
+        "ATTACKING": 77.00050685455136
+      },
+      "teleports_skipped": 0
+    },
+    "FLEX": {
+      "contacts": 49,
+      "max_drift_px": 0.0,
+      "over_1px": 0,
+      "worst": {
+        "side": "l",
+        "start_tick": 1969,
+        "frames": 49,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 0.0
+      },
+      "travel_px": 1375.579126835186,
+      "planted_travel_px": 1375.579126835186,
+      "planted_share": 1.0,
+      "unplanted_by_state": {},
+      "travel_by_state": {
+        "IDLE": 19.341136165202442,
+        "WALKING": 912.2365185562365,
+        "RUNNING": 359.9999538754209,
+        "ATTACKING": 84.00151823832823
+      },
+      "teleports_skipped": 0
+    }
+  },
+  "reel_baseline": {
+    "RUSH": {
+      "contacts": 53,
+      "max_drift_px": 73.94926145017848,
+      "over_1px": 39,
+      "worst": {
+        "side": "r",
+        "start_tick": 132,
+        "frames": 54,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 73.94926145017848
+      },
+      "travel_px": 1880.0448001195386,
+      "planted_travel_px": 1664.8035767852411,
+      "planted_share": 0.8855127158030427,
+      "unplanted_by_state": {
+        "IDLE": 1.008969415478532,
+        "WALKING": 118.45490915172235,
+        "RUNNING": 95.77734476709611
+      },
+      "travel_by_state": {
+        "IDLE": 89.44896298171517,
+        "WALKING": 1221.904226347915,
+        "RUNNING": 471.6679862206414,
+        "ATTACKING": 97.02362456926767
+      },
+      "teleports_skipped": 0
+    },
+    "ZONE": {
+      "contacts": 41,
+      "max_drift_px": 59.339147607025964,
+      "over_1px": 36,
+      "worst": {
+        "side": "r",
+        "start_tick": 1131,
+        "frames": 54,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 59.339147607025964
+      },
+      "travel_px": 1367.1286920916014,
+      "planted_travel_px": 1310.8125079752867,
+      "planted_share": 0.9588069620350406,
+      "unplanted_by_state": {
+        "IDLE": 2.0537131812729967,
+        "WALKING": 37.64600000000007,
+        "RUNNING": 11.0,
+        "ATTACKING": 5.616470935042003
+      },
+      "travel_by_state": {
+        "IDLE": 110.24927679762948,
+        "WALKING": 828.924526979326,
+        "RUNNING": 336.14312195730537,
+        "ATTACKING": 91.81176635734221
+      },
+      "teleports_skipped": 0
+    },
+    "GRAB": {
+      "contacts": 34,
+      "max_drift_px": 73.57745186793979,
+      "over_1px": 27,
+      "worst": {
+        "side": "r",
+        "start_tick": 1555,
+        "frames": 58,
+        "states": [
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 73.57745186793979
+      },
+      "travel_px": 1155.1786509600122,
+      "planted_travel_px": 1088.9838475850122,
+      "planted_share": 0.9426973452807592,
+      "unplanted_by_state": {
+        "WALKING": 23.952303375000042,
+        "RUNNING": 36.0,
+        "ATTACKING": 6.24249999999995
+      },
+      "travel_by_state": {
+        "IDLE": 91.83085710864037,
+        "WALKING": 678.2672955835216,
+        "RUNNING": 280.58049826784935,
+        "ATTACKING": 104.49999999999955
+      },
+      "teleports_skipped": 0
+    },
+    "FLEX": {
+      "contacts": 43,
+      "max_drift_px": 58.86315737325304,
+      "over_1px": 34,
+      "worst": {
+        "side": "l",
+        "start_tick": 2515,
+        "frames": 13,
+        "states": [
+          "ATTACKING",
+          "WALKING"
+        ],
+        "drift": 58.86315737325304
+      },
+      "travel_px": 1476.066651447896,
+      "planted_travel_px": 1289.8038447777687,
+      "planted_share": 0.8738113848128611,
+      "unplanted_by_state": {
+        "WALKING": 90.26280667012765,
+        "RUNNING": 96.0
+      },
+      "travel_by_state": {
+        "IDLE": 116.87611697815254,
+        "WALKING": 901.1121562049475,
+        "RUNNING": 356.91583362120707,
+        "ATTACKING": 101.16254464358906
+      },
+      "teleports_skipped": 0
+    }
+  },
+  "w1_baseline": {
+    "P1_RUSH": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 64,
+      "min_knee_deg": -4.0448979591837455,
+      "min_elbow_deg": 1.3465250392500314,
+      "first": [
+        {
+          "tick": 30,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 171,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 190,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 803,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -3.2470395565631596,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 804,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        }
+      ]
+    },
+    "P2_ZONE": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 62,
+      "min_knee_deg": -4.0448979591837455,
+      "min_elbow_deg": 5.183086738836535,
+      "first": [
+        {
+          "tick": 8,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 31,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 54,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 143,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.0448979591837455,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 173,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.0448979591837455,
+          "state": "ATTACKING",
+          "move": "kick"
+        }
+      ]
+    }
+  },
+  "w1_final": {
+    "P1_RUSH": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 0,
+      "min_knee_deg": 1.3387664079976225,
+      "min_elbow_deg": 0.814030501854639,
+      "first": []
+    },
+    "P2_ZONE": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 0,
+      "min_knee_deg": 0.9523260809138637,
+      "min_elbow_deg": 0.8103213088310137,
+      "first": []
+    }
+  },
+  "w1_reel_final": {
+    "RUSH": {
+      "violations": 0,
+      "min_knee": 4.01483498841763,
+      "min_elbow": 2.440963100188202
+    },
+    "ZONE": {
+      "violations": 0,
+      "min_knee": 4.014834988417631,
+      "min_elbow": 2.4374387604685843
+    },
+    "GRAB": {
+      "violations": 0,
+      "min_knee": 4.014834988417726,
+      "min_elbow": 2.4359328642430738
+    },
+    "FLEX": {
+      "violations": 0,
+      "min_knee": 4.014834988417421,
+      "min_elbow": 2.422997417806585
+    }
+  }
+}

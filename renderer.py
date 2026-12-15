@@ -778,7 +778,7 @@ class X11Renderer:
 
     def __init__(self, width: int = None, height: int = None,
                  display_name: str = None, title: str = "Stick Figure Fighter",
-                 use_sprites: Optional[bool] = None):
+                 use_sprites: Optional[bool] = None, pose_source: str = 'gait'):
         self.width = width or CONFIG.screen_width
         self.height = height or CONFIG.screen_height
 
@@ -853,7 +853,7 @@ class X11Renderer:
         self.sprite_system = SpriteSystem() if use_sprites is not False else None
         self.use_sprites = bool(self.sprite_system and self.sprite_system.enabled)
 
-        self.rig = FighterArt(self.sprite_system) if use_sprites is None else None
+        self.rig = FighterArt(self.sprite_system, pose_source) if use_sprites is None else None
 
         self.knockback_trails: dict = {}
 
