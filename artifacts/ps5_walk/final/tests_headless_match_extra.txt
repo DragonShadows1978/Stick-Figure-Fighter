@@ -1,0 +1,21 @@
+load average: 38.57, 34.02, 35.11
+  Simulated 1706 frames in 0.045s (37976 FPS)
+        print(f"\n  Simulated {frames_run} frames in {elapsed:.3f}s ({fps:.0f} FPS)")
+        # Should run at very high FPS
+>       assert fps > 50000, f"Should run at >50000 FPS headless, got {fps:.0f}"
+E       AssertionError: Should run at >50000 FPS headless, got 37976
+1 failed in 0.39s
+load average: 38.36, 34.05, 35.11
+  Simulated 2752 frames in 0.066s (41650 FPS)
+        print(f"\n  Simulated {frames_run} frames in {elapsed:.3f}s ({fps:.0f} FPS)")
+        # Should run at very high FPS
+>       assert fps > 50000, f"Should run at >50000 FPS headless, got {fps:.0f}"
+E       AssertionError: Should run at >50000 FPS headless, got 41650
+1 failed in 0.36s
+load average: 38.36, 34.05, 35.11
+  Simulated 3138 frames in 0.082s (38485 FPS)
+        print(f"\n  Simulated {frames_run} frames in {elapsed:.3f}s ({fps:.0f} FPS)")
+        # Should run at very high FPS
+>       assert fps > 50000, f"Should run at >50000 FPS headless, got {fps:.0f}"
+E       AssertionError: Should run at >50000 FPS headless, got 38485
+1 failed in 0.34s

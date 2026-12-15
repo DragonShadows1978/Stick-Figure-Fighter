@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 
 from fighter_animation import Animator, FEET, SOLE, STRIKE, project
+from fighter_gait import Gait
 from fighter_rig import HEAD_R
 from sprite_system import FX_COLORS, SCALE
 
@@ -205,8 +206,9 @@ class Figure:
 
 # Prior art — SFF PS1 X11Renderer (2026). PS3 owns one presentation history per fighter instance.
 class FighterArt:
-    def __init__(self, sprites):
+    def __init__(self, sprites, source='gait'):
         self.sprites = sprites
+        self.source = {'gait': Gait, 'animator': Animator}[source]
         self.inks = {key:_inks(sprites, key) for key in FX_COLORS}
         self.players = {}
         self.paused = False
@@ -214,7 +216,7 @@ class FighterArt:
     def sample(self, f, stage, freeze, ghost=False):
         actor = self.players.get(f.player_id)
         if actor is None or actor.fighter is not f:
-            actor = self.players[f.player_id] = Animator(f)
+            actor = self.players[f.player_id] = self.source(f)
         if (self.paused or ghost) and actor.frame is not None:
             return actor.frame
         return actor.advance(self.sprites, stage, freeze)
