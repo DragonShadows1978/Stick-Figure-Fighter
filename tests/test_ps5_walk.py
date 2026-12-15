@@ -170,7 +170,9 @@ def test_attack_from_a_walk_keeps_the_rig_above_the_pelvis_and_steps(sprites):
         checked += 1
     assert checked >= 10
     travel = attack[-1]['x'] - attack[0]['x']
-    assert travel > 40
+    from characters import CharacterType, get_character_stats
+    f = CONFIG.friction
+    assert 0 < travel <= get_character_stats(CharacterType.RUSH).walk_speed * f / (1 - f) + 1
     first = rows.index(attack[0])
     lifts = sum(1 for i in range(first + 1, first + len(attack)) for s in 'lr'
                 if touching(rows[i-1], s) and not touching(rows[i], s))
