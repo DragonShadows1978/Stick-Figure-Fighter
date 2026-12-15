@@ -1,0 +1,29 @@
+--- artifacts/ps5/a1/r1_tools/vs_random.py	2026-12-14 15:58:05.135573620 -0500
++++ artifacts/ps5/tools/vs_random.py	2026-12-14 20:42:15.900246506 -0500
+@@ -3,7 +3,7 @@
+ from pathlib import Path
+ from time import perf_counter
+ 
+-from common import CHARACTERS, ROOT, digest, folder, hashes, save, weight
++from common import CHARACTERS, DEFAULT_SHIPPED, ROOT, digest, folder, hashes, save, weight
+ from match import ge, seed_all, sources
+ import evaluate
+ import torch
+@@ -11,7 +11,8 @@
+ 
+ # Prior art — SFF evaluate_vs_random (2026) mirror and side rotation, SFF PolicyNetwork (2026).
+ # PS5 adds fixed paired seed streams and per-game scoring.
+-def evaluate_set(out, shipped=False):
++# Prior art — David's PS5 ruling (2026), A1 shares the match driver's delivered choice.
++def evaluate_set(out, shipped=DEFAULT_SHIPPED):
+     torch.set_num_threads(4)
+     assert evaluate.create_game is ge.create_game and evaluate.GameLoop is ge.GameLoop
+     assert Path(evaluate.__file__).resolve().parent == ROOT
+@@ -53,6 +54,6 @@
+ if __name__ == '__main__':
+     parser = argparse.ArgumentParser()
+     parser.add_argument('out')
+-    parser.add_argument('--shipped', action='store_true')
++    parser.add_argument('--shipped', action='store_true', default=DEFAULT_SHIPPED)
+     args = parser.parse_args()
+     evaluate_set(folder(args.out), args.shipped)

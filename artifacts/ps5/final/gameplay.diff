@@ -1,0 +1,97 @@
+--- 2ac8a88/game_engine.py
++++ PS5_PT/game_engine.py
+@@ -982,9 +982,23 @@
+ 
+         fighter.state_frame += 1
+ 
++    # Prior art — SFF _update_normal (2026) floor decay and cutoff, PS5 P1 (2026) attack carry.
++    @staticmethod
++    def _ground_speed(vx: float) -> float:
++        vx *= CONFIG.friction
++        return 0 if abs(vx) < 0.1 else vx
++
++    def _advance_attack(self, fighter: Fighter) -> Optional[AttackData]:
++        fighter.attack_frame += 1
++        attack = fighter.current_attack
++        if fighter.grounded and attack is not None and attack.attack_type != AttackType.SIDE_SPECIAL:
++            fighter.velocity.x = self._ground_speed(fighter.velocity.x)
++        return attack
++
+     def _update_normal(self, fighter: Fighter):
+         """Update fighter in normal (non-hitstun) state."""
+         inp = fighter.input
++        previous_vx = fighter.velocity.x
+ 
+         if inp.left and not inp.right:
+             if fighter.grounded:
+@@ -1006,13 +1020,10 @@
+                     fighter.stats.air_speed
+                 )
+             fighter.facing_right = True
+-        else:
+-            if fighter.grounded:
+-                fighter.velocity.x *= CONFIG.friction
+-                if abs(fighter.velocity.x) < 0.1:
+-                    fighter.velocity.x = 0
+-                    if fighter.state == FighterState.WALKING:
+-                        fighter.state = FighterState.IDLE
++        elif fighter.grounded:
++            fighter.velocity.x = self._ground_speed(previous_vx)
++            if fighter.velocity.x == 0 and fighter.state == FighterState.WALKING:
++                fighter.state = FighterState.IDLE
+ 
+         if inp.jump_pressed:
+             if fighter.grounded:
+@@ -1053,6 +1064,12 @@
+                 if fighter.air_dodge_available:
+                     self._start_dodge(fighter, DodgeType.AIR_DODGE)
+ 
++        if (fighter.grounded and previous_vx and inp.left != inp.right
++                and fighter.state in (FighterState.ATTACKING, FighterState.SPECIAL,
++                                      FighterState.COUNTER, FighterState.REFLECTING)
++                and fighter.current_attack.attack_type != AttackType.SIDE_SPECIAL):
++            fighter.velocity.x = self._ground_speed(previous_vx)
++
+     def _update_hitstun(self, fighter: Fighter):
+         """Update fighter in hitstun state."""
+ 
+@@ -1063,8 +1080,7 @@
+ 
+     def _update_attack(self, fighter: Fighter):
+         """Update fighter during attack animation."""
+-        fighter.attack_frame += 1
+-        attack = fighter.current_attack
++        attack = self._advance_attack(fighter)
+ 
+         if attack is None:
+             fighter.state = FighterState.IDLE if fighter.grounded else FighterState.FALLING
+@@ -1083,8 +1099,7 @@
+ 
+     def _update_special(self, fighter: Fighter):
+         """Update fighter during special move animation."""
+-        fighter.attack_frame += 1
+-        attack = fighter.current_attack
++        attack = self._advance_attack(fighter)
+ 
+         if attack is None:
+             fighter.state = FighterState.IDLE if fighter.grounded else FighterState.FALLING
+@@ -1151,8 +1166,7 @@
+ 
+     def _update_counter(self, fighter: Fighter):
+         """Update fighter during counter stance."""
+-        fighter.attack_frame += 1
+-        attack = fighter.current_attack
++        attack = self._advance_attack(fighter)
+ 
+         if attack is None:
+             fighter.counter_active = False
+@@ -1176,8 +1190,7 @@
+ 
+     def _update_reflector(self, fighter: Fighter):
+         """Update fighter during reflector active frames."""
+-        fighter.attack_frame += 1
+-        attack = fighter.current_attack
++        attack = self._advance_attack(fighter)
+ 
+         if attack is None:
+             fighter.reflector_active = False

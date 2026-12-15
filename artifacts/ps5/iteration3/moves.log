@@ -1,0 +1,105 @@
+RUSH JAB -1 input 47.59999999999968 -> 20.337220823966504 px PASS first failing frame None
+RUSH JAB 1 input 47.59999999999968 -> 20.337220823966504 px PASS first failing frame None
+RUSH FORWARD_TILT -1 input 88.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH FORWARD_TILT 1 input 88.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH UP_TILT -1 input 67.99999999999955 -> 21.788117295417578 px PASS first failing frame None
+RUSH UP_TILT 1 input 67.99999999999955 -> 21.788117295417578 px PASS first failing frame None
+RUSH DOWN_TILT -1 input 61.19999999999959 -> 21.450681377740693 px PASS first failing frame None
+RUSH DOWN_TILT 1 input 61.19999999999959 -> 21.450681377740693 px PASS first failing frame None
+RUSH FORWARD_SMASH -1 character attack state entry 160.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH FORWARD_SMASH 1 character attack state entry 160.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH UP_SMASH -1 character attack state entry 152.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH UP_SMASH 1 character attack state entry 152.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH DOWN_SMASH -1 character attack state entry 140.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH DOWN_SMASH 1 character attack state entry 140.0 -> 22.03191474593916 px PASS first failing frame None
+RUSH NEUTRAL_SPECIAL -1 input 152.99999999999898 -> 22.03191474593916 px PASS first failing frame None
+RUSH NEUTRAL_SPECIAL 1 input 152.99999999999898 -> 22.03191474593916 px PASS first failing frame None
+RUSH SIDE_SPECIAL -1 input 140.0 -> 140.0 px PASS first failing frame None
+RUSH SIDE_SPECIAL 1 input 140.0 -> 140.0 px PASS first failing frame None
+RUSH UP_SPECIAL -1 input 163.1999999999989 -> 22.03191474593916 px PASS first failing frame None
+RUSH UP_SPECIAL 1 input 163.1999999999989 -> 22.03191474593916 px PASS first failing frame None
+RUSH DOWN_SPECIAL -1 input 186.99999999999875 -> 22.03191474593916 px PASS first failing frame None
+RUSH DOWN_SPECIAL 1 input 186.99999999999875 -> 22.03191474593916 px PASS first failing frame None
+RUSH ROLL_FORWARD -1 input 189.59999999999934 -> 189.59999999999934 px PASS first failing frame None
+RUSH ROLL_FORWARD 1 input 189.59999999999934 -> 189.59999999999934 px PASS first failing frame None
+RUSH ROLL_BACKWARD -1 dodge state entry 191.0399999999994 -> 191.0399999999994 px PASS first failing frame None
+RUSH ROLL_BACKWARD 1 dodge state entry 191.03999999999934 -> 191.03999999999934 px PASS first failing frame None
+ZONE JAB -1 input 42.83999999999992 -> 15.015476964418554 px PASS first failing frame None
+ZONE JAB 1 input 42.83999999999992 -> 15.015476964418554 px PASS first failing frame None
+ZONE FORWARD_TILT -1 input 78.39999999999873 -> 15.251682106792373 px PASS first failing frame None
+ZONE FORWARD_TILT 1 input 78.39999999999873 -> 15.251682106792373 px PASS first failing frame None
+ZONE UP_TILT -1 input 61.87999999999988 -> 15.251682106792373 px PASS first failing frame None
+ZONE UP_TILT 1 input 61.87999999999988 -> 15.251682106792373 px PASS first failing frame None
+ZONE DOWN_TILT -1 input 52.3599999999999 -> 15.251682106792373 px PASS first failing frame None
+ZONE DOWN_TILT 1 input 52.3599999999999 -> 15.251682106792373 px PASS first failing frame None
+ZONE FORWARD_SMASH -1 character attack state entry 134.39999999999804 -> 15.251682106792373 px PASS first failing frame None
+ZONE FORWARD_SMASH 1 character attack state entry 134.39999999999782 -> 15.251682106792373 px PASS first failing frame None
+ZONE UP_SMASH -1 character attack state entry 117.59999999999809 -> 15.251682106792373 px PASS first failing frame None
+ZONE UP_SMASH 1 character attack state entry 117.59999999999809 -> 15.251682106792373 px PASS first failing frame None
+ZONE DOWN_SMASH -1 character attack state entry 106.39999999999827 -> 15.251682106792373 px PASS first failing frame None
+ZONE DOWN_SMASH 1 character attack state entry 106.39999999999827 -> 15.251682106792373 px PASS first failing frame None
+ZONE NEUTRAL_SPECIAL -1 input 90.43999999999983 -> 15.251682106792373 px PASS first failing frame None
+ZONE NEUTRAL_SPECIAL 1 input 90.43999999999983 -> 15.251682106792373 px PASS first failing frame None
+ZONE SIDE_SPECIAL -1 input 137.5 -> 137.5 px PASS first failing frame None
+ZONE SIDE_SPECIAL 1 input 137.5 -> 137.5 px PASS first failing frame None
+ZONE UP_SPECIAL -1 input 83.29999999999984 -> 15.251682106792373 px PASS first failing frame None
+ZONE UP_SPECIAL 1 input 83.29999999999984 -> 15.251682106792373 px PASS first failing frame None
+ZONE DOWN_SPECIAL -1 input 118.99999999999977 -> 15.251682106792373 px PASS first failing frame None
+ZONE DOWN_SPECIAL 1 input 118.99999999999977 -> 15.251682106792373 px PASS first failing frame None
+ZONE ROLL_FORWARD -1 input 130.3999999999993 -> 130.3999999999993 px PASS first failing frame None
+ZONE ROLL_FORWARD 1 input 130.3999999999993 -> 130.3999999999993 px PASS first failing frame None
+ZONE ROLL_BACKWARD -1 dodge state entry 131.33999999999935 -> 131.33999999999935 px PASS first failing frame None
+ZONE ROLL_BACKWARD 1 dodge state entry 131.33999999999935 -> 131.33999999999935 px PASS first failing frame None
+GRAB JAB -1 input 44.88000000000011 -> 11.898193544094056 px PASS first failing frame None
+GRAB JAB 1 input 44.88000000000011 -> 11.898193544094056 px PASS first failing frame None
+GRAB FORWARD_TILT -1 input 77.00000000000159 -> 11.898193544094056 px PASS first failing frame None
+GRAB FORWARD_TILT 1 input 77.00000000000159 -> 11.898193544094056 px PASS first failing frame None
+GRAB UP_TILT -1 input 59.840000000000146 -> 11.898193544094056 px PASS first failing frame None
+GRAB UP_TILT 1 input 59.840000000000146 -> 11.898193544094056 px PASS first failing frame None
+GRAB DOWN_TILT -1 input 56.100000000000136 -> 11.898193544094056 px PASS first failing frame None
+GRAB DOWN_TILT 1 input 56.100000000000136 -> 11.898193544094056 px PASS first failing frame None
+GRAB FORWARD_SMASH -1 character attack state entry 127.60000000000258 -> 11.898193544094056 px PASS first failing frame None
+GRAB FORWARD_SMASH 1 character attack state entry 127.60000000000264 -> 11.898193544094056 px PASS first failing frame None
+GRAB UP_SMASH -1 character attack state entry 114.40000000000236 -> 11.898193544094056 px PASS first failing frame None
+GRAB UP_SMASH 1 character attack state entry 114.40000000000236 -> 11.898193544094056 px PASS first failing frame None
+GRAB DOWN_SMASH -1 character attack state entry 105.60000000000218 -> 11.898193544094056 px PASS first failing frame None
+GRAB DOWN_SMASH 1 character attack state entry 105.60000000000218 -> 11.898193544094056 px PASS first failing frame None
+GRAB NEUTRAL_SPECIAL -1 input 102.85000000000025 -> 11.898193544094056 px PASS first failing frame None
+GRAB NEUTRAL_SPECIAL 1 input 102.85000000000025 -> 11.898193544094056 px PASS first failing frame None
+GRAB SIDE_SPECIAL -1 input 123.75 -> 123.75 px PASS first failing frame None
+GRAB SIDE_SPECIAL 1 input 123.75 -> 123.75 px PASS first failing frame None
+GRAB UP_SPECIAL -1 input 97.24000000000024 -> 11.898193544094056 px PASS first failing frame None
+GRAB UP_SPECIAL 1 input 97.24000000000024 -> 11.898193544094056 px PASS first failing frame None
+GRAB DOWN_SPECIAL -1 input 112.20000000000027 -> 11.898193544094056 px PASS first failing frame None
+GRAB DOWN_SPECIAL 1 input 112.20000000000027 -> 11.898193544094056 px PASS first failing frame None
+GRAB ROLL_FORWARD -1 input 106.6000000000007 -> 106.6000000000007 px PASS first failing frame None
+GRAB ROLL_FORWARD 1 input 106.6000000000007 -> 106.6000000000007 px PASS first failing frame None
+GRAB ROLL_BACKWARD -1 dodge state entry 107.4600000000006 -> 107.4600000000006 px PASS first failing frame None
+GRAB ROLL_BACKWARD 1 dodge state entry 107.4600000000006 -> 107.4600000000006 px PASS first failing frame None
+FLEX JAB -1 input 50.99999999999909 -> 16.341087971563297 px PASS first failing frame None
+FLEX JAB 1 input 50.99999999999909 -> 16.341087971563297 px PASS first failing frame None
+FLEX FORWARD_TILT -1 input 84.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX FORWARD_TILT 1 input 84.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX UP_TILT -1 input 66.29999999999882 -> 16.341087971563297 px PASS first failing frame None
+FLEX UP_TILT 1 input 66.29999999999882 -> 16.341087971563297 px PASS first failing frame None
+FLEX DOWN_TILT -1 input 61.19999999999891 -> 16.341087971563297 px PASS first failing frame None
+FLEX DOWN_TILT 1 input 61.19999999999891 -> 16.341087971563297 px PASS first failing frame None
+FLEX FORWARD_SMASH -1 character attack state entry 132.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX FORWARD_SMASH 1 character attack state entry 132.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX UP_SMASH -1 character attack state entry 120.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX UP_SMASH 1 character attack state entry 120.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX DOWN_SMASH -1 character attack state entry 114.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX DOWN_SMASH 1 character attack state entry 114.0 -> 16.341087971563297 px PASS first failing frame None
+FLEX NEUTRAL_SPECIAL -1 input 96.89999999999827 -> 16.341087971563297 px PASS first failing frame None
+FLEX NEUTRAL_SPECIAL 1 input 96.89999999999827 -> 16.341087971563297 px PASS first failing frame None
+FLEX SIDE_SPECIAL -1 input 120.0 -> 120.0 px PASS first failing frame None
+FLEX SIDE_SPECIAL 1 input 120.0 -> 120.0 px PASS first failing frame None
+FLEX UP_SPECIAL -1 input 114.74999999999795 -> 16.341087971563297 px PASS first failing frame None
+FLEX UP_SPECIAL 1 input 114.74999999999795 -> 16.341087971563297 px PASS first failing frame None
+FLEX DOWN_SPECIAL -1 input 81.59999999999854 -> 16.341087971563297 px PASS first failing frame None
+FLEX DOWN_SPECIAL 1 input 81.59999999999854 -> 16.341087971563297 px PASS first failing frame None
+FLEX ROLL_FORWARD -1 input 142.1999999999989 -> 142.1999999999989 px PASS first failing frame None
+FLEX ROLL_FORWARD 1 input 142.19999999999868 -> 142.19999999999868 px PASS first failing frame None
+FLEX ROLL_BACKWARD -1 dodge state entry 143.27999999999872 -> 143.27999999999872 px PASS first failing frame None
+FLEX ROLL_BACKWARD 1 dodge state entry 143.27999999999878 -> 143.27999999999878 px PASS first failing frame None
+P1 fixed {'total': 104, 'passed': 104, 'decay': 80, 'exceptions': 24, 'set_speed_rows': 856, 'equal_set_speed_rows': 856, 'samples': 3834, 'matching_samples': 3834}
