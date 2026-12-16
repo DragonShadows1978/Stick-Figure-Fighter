@@ -1,0 +1,14 @@
+{
+  "character": "RUSH",
+  "seed": 2026121402,
+  "games": 400,
+  "wins": 24,
+  "updates": 40,
+  "frames": 4234851,
+  "batch_wall_seconds": 5632.220055563375,
+  "wall_seconds": 5633.71796078328,
+  "win_rate": 0.06,
+  "path": "checkpoints/char_variety_ps5/rush_policy.npz",
+  "sha256": "e11ae83c06a15815e806b4ed7f1f97301ceee211d8dc792b1efea8a38f377c38",
+  "tensors_checked": 8
+}

@@ -1,0 +1,23 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+delivery {'sources': {'game_engine.py': '97c6c6ea96a6c5a8c87e100106aa5f7273e07e9245e9fbe6c43f7c92265144d4', 'characters.py': 'a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20'}, 'test_hash': 'ec1d09c7da09303c244bd2b48217f521180027f0d63992af127a3a22efb38b04', 'trace_file': '84ba4925f462c5b773058dd8a6572667181016e28c09aa9f7f85778d1d9998d1', 'initial_y': [510.0, 510.0], 'result': 'RED at tests/test_ps1.py:255', 'events': ['flash', 'knockback', 'projectile', 'spark']}
+0 x 797.2 y 510.0 vy 0 grounded True shield False WALKING None 0 0
+44 x 679.1734576250018 y 510.0 vy -1.5295371636027895 grounded False shield False HITSTUN None 0 0
+47 x 687.266679822577 y 505.83480506194917 vy -1.859025132253715 grounded False shield False FALLING None 0 0
+58 x 714.5999787492901 y 524.9855286071584 vy 4.740974867746285 grounded False shield False FALLING None 0 0
+59 x 716.4027600895986 y 530.3265034749046 vy 5.340974867746285 grounded False shield False FALLING None 0 0
+60 x 718.1154023628916 y 536.2674783426509 vy 5.940974867746284 grounded False shield False FALLING None 0 0
+61 x 719.74241252252 y 542.8084532103971 vy 6.540974867746284 grounded False shield False FALLING None 0 0
+62 x 721.2880721741669 y 510.0 vy 0 grounded True shield False LANDING None 0 0
+63 x 722.6018828780668 y 510.0 vy 0 grounded True shield True SHIELDING None 0 0
+64 x 723.9156935819667 y 510.0 vy 0 grounded True shield True SHIELDING None 0 0
+65 x 725.2295042858666 y 510.0 vy 0 grounded True shield True SHIELDING None 0 0
+66 x 726.5433149897665 y 510.0 vy 0 grounded True shield True SHIELDING None 0 0
+83 x 748.8780969560646 y 510.0 vy 0 grounded True shield True SHIELDING None 0 0
+84 x 750.1919076599645 y 510.0 vy 0 grounded True shield False IDLE None 0 0
+92 x 755.6081628271876 y 510.0 vy 0 grounded True shield False SPECIAL None 0 0

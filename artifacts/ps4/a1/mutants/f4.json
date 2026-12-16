@@ -1,0 +1,84 @@
+{
+  "seed": 20261213,
+  "t_star": 154,
+  "passed": false,
+  "v2": {
+    "t_star": 154,
+    "before": {
+      "ticks": 153,
+      "fighters": [
+        {
+          "edge": 0,
+          "episodes": 0,
+          "height": 0,
+          "height_span": []
+        },
+        {
+          "edge": 0,
+          "episodes": 0,
+          "height": 0,
+          "height_span": []
+        }
+      ],
+      "misses": 0,
+      "stdout": "artifacts/ps4/a1/mutants/20261213_before.txt",
+      "sha256": "144ff2265b5e522ccd15135632d8546a90f25e5547bd6a2c79a54d683cacb0a5"
+    },
+    "at": {
+      "ticks": 154,
+      "fighters": [
+        {
+          "edge": 0,
+          "episodes": 0,
+          "height": 0,
+          "height_span": []
+        },
+        {
+          "edge": 1,
+          "episodes": 1,
+          "height": 0,
+          "height_span": []
+        }
+      ],
+      "misses": 1,
+      "stdout": "artifacts/ps4/a1/mutants/20261213_at.txt",
+      "sha256": "9432aa424464765f5e50c0bc835312a7860a178701509be88f5c8bb135af07c1"
+    }
+  },
+  "first_unsupported": {
+    "tick": 154,
+    "index": 153,
+    "player": 1,
+    "reason": "edge",
+    "position": {
+      "x": 1067.3257858982556,
+      "y": 510.0
+    },
+    "state": "FighterState.ATTACKING"
+  },
+  "first_difference": 1,
+  "divergence": {
+    "tick": 1,
+    "before": "5c1c937da9a3618c7ef060940c766fc138b384e93ae89de755e0d3bd57f25d3f",
+    "after": "5660b07cca115032da002867e001d4a2d944e9f6c3d47ea6f80a15a6478d60db",
+    "changes": [
+      {
+        "player": 0,
+        "fields": []
+      },
+      {
+        "player": 1,
+        "fields": []
+      }
+    ],
+    "top_level": [
+      "frame"
+    ]
+  },
+  "equal_rows": 152,
+  "rows": 3600,
+  "equal_prefix": 0,
+  "equal_prefix_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reference_sha256": "3c303fc327f61bbc638b3f25f471c296caac62bd3124711ec24f2c731b070211",
+  "final_sha256": "408d6add1df189d9e96f5aac6eb12672f316224e87b2dbef1e306cc2f5d942da"
+}

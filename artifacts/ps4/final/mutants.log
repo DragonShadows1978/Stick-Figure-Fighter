@@ -1,0 +1,11 @@
+L41 F3 probe seed 20261213 misses 7 of 7200 first 1
+L41 F3 hurtbox seed 20261213 misses 1 of 7200 first 1
+L41 F4 probe seed 20261213 pass 0 of 1 first diff 1 t* 152
+L41 F4 hurtbox seed 20261213 pass 0 of 1 first diff 1 t* 154
+Traceback (most recent call last):
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2/artifacts/ps4/tools/prefix.py", line 148, in <module>
+    {'replay': replay, 'prefix': prefix}[sys.argv[1]](folder(sys.argv[2]), Path(sys.argv[3]).resolve())
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2/artifacts/ps4/tools/prefix.py", line 144, in replay
+    assert all(counts[rule]['misses'] == counts[rule]['first'] == 1 for rule in RULES)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

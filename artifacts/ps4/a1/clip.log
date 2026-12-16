@@ -1,0 +1,22 @@
+[AudioSystem] sounddevice not available - audio disabled
+Display offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+Encoder ['/usr/bin/ffmpeg', '-nostdin', '-hide_banner', '-loglevel', 'error', '-n', '-f', 'rawvideo', '-pixel_format', 'bgra', '-video_size', '1280x720', '-framerate', '60', '-i', 'pipe:0', '-an', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-threads', '4', '-preset', 'fast', '-crf', '14', '-g', '120', '-color_primaries', 'bt709', '-colorspace', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart', '/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2/artifacts/ps4/a1/clip_match.mp4']
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+F6 capture {'seed': 20261213, 'fighters': ('RUSH', 'ZONE'), 'weights': ['checkpoints/char_variety/rush_policy.npz', 'checkpoints/char_variety/zone_policy.npz'], 'stage': 'Battlefield', 'ticks': 3600, 'actions_sha256': 'c882c0dc24e5657075388577c055b637ecdb5486b183e376ed81068fb1f6d972', 'states': Counter({'ATTACKING': 6521, 'IDLE': 313, 'FALLING': 110, 'HITSTUN': 102, 'WALKING': 98, 'JUMPING': 52, 'LANDING': 4}), 'rematches_after': [1165, 2036, 3236], 'forced_start': False, 'sources': {'game_engine.py': '97c6c6ea96a6c5a8c87e100106aa5f7273e07e9245e9fbe6c43f7c92265144d4', 'characters.py': 'a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20'}, 'renderer': 'rig', 'transport': 'offscreen', 'frames': 3600, 'fps': 60, 'size': (1280, 720), 'matched_ticks': 3600, 'trace_file': '08805a68ed3a8827d1b6a61956dfd7e09a2f1b89cd390d0d5a158a776da30d6b', 'file_sha256': '58ca1249fab3db63783ba9a020400845e3b00f8c6321a5d03a0bb861dc8aaa18'}
+F6 verified h264 (1280, 720) 60/1 60.000000 s 3600 frames

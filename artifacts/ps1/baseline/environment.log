@@ -1,0 +1,7 @@
+Mon Dec 14 01:37:45 UTC 2026
+Python 3.12.3
+xdpyinfo:  unable to open display ":2".
+xdpyinfo exit=1
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'numpy'

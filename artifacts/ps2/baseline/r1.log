@@ -1,0 +1,14 @@
+[AudioSystem] sounddevice not available - audio disabled
+R1 idle 72 max 0.11818901321021578
+R1 stance 72 max 0.2626099199991671
+R1 run 72 max 7.948296417865572
+R1 jump 72 max 24.68839962315032
+R1 jab 72 max 8.551481456504478
+R1 hook 72 max 15.677603648031138
+R1 uppercut 72 max 63.01042409082169
+R1 kick 72 max 14.996781536708266
+R1 roundhouse 72 max 16.105404385786926
+R1 block 72 max 6.797531683458401
+R1 hit 72 max 20.490263521341337
+R1 ko 72 max 68.02701496517625
+R1 RED {'method': 'PS1 baked pose diagnostic (no port)', 'node': 'v24.21.0', 'moves': 12, 'samples_per_move': 72, 'joints': ('pelvis', 'shoulderMid', 'lShoulder', 'rShoulder', 'lHip', 'rHip', 'neckEnd', 'headCenter', 'lElbow', 'lWrist', 'rElbow', 'rWrist', 'lKnee', 'lAnkle', 'lToe', 'rKnee', 'rAnkle', 'rToe'), 'samples': 864, 'within': 108, 'max_joint_error': 68.02701496517625, 'tolerance': 0.01, 'units': 'rig', 'additional_draw_phases': 851, 'passed': False}

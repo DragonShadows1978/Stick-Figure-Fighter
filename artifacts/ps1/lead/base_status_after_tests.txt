@@ -1,0 +1,10 @@
+?? artifacts/ps1/
+?? docs/
+?? orders/
+!! __pycache__/
+!! artifacts/ps1/lead/base_quick_effects.log
+!! artifacts/ps1/lead/base_tests.log
+!! checkpoints/
+!! rde_data/
+!! replays/
+!! tests/

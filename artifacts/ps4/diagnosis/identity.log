@@ -1,0 +1,42 @@
+game_engine.py 2667a9da2a11312e2b7f0979a5f2abcd21fc6bd63cdbc12e63fcf8401af976fd -> 97c6c6ea96a6c5a8c87e100106aa5f7273e07e9245e9fbe6c43f7c92265144d4
+62 of 63 PS3 source/asset hashes identical, all except game_engine.py
+Provisioned paths checked 119
+base 95680e1e7b3e8d8060d109348e499d1e436cb71a7c70c291d7bf9d74651d10a5 115 steps plus initial
+unsupported grounded across 232 fighter observations incl. initial 134
+input index -1 p2 {'x': 800, 'y': 500} grounded True FighterState.IDLE None 0 shield False
+input index 44 p2 {'x': 679.1734576250018, 'y': 500} grounded False FighterState.HITSTUN None 0 shield False
+input index 61 p2 {'x': 719.74241252252, 'y': 532.8084532103971} grounded False FighterState.FALLING None 0 shield False
+input index 62 p2 {'x': 721.2880721741669, 'y': 539.9494280781435} grounded False FighterState.FALLING None 0 shield False
+input index 63 p2 {'x': 722.7564488432315, 'y': 510.0} grounded True FighterState.DODGING DodgeType.AIR_DODGE 18 shield True
+input index 65 p2 {'x': 725.6932021813607, 'y': 510.0} grounded True FighterState.DODGING DodgeType.AIR_DODGE 16 shield True
+input index 114 p2 {'x': 776.9598899961256, 'y': 510.0} grounded True FighterState.SPECIAL DodgeType.AIR_DODGE 0 shield False
+control 84ba4925f462c5b773058dd8a6572667181016e28c09aa9f7f85778d1d9998d1 115 steps plus initial
+unsupported grounded across 232 fighter observations incl. initial 0
+input index -1 p2 {'x': 800, 'y': 510.0} grounded True FighterState.IDLE None 0 shield False
+input index 44 p2 {'x': 679.1734576250018, 'y': 510.0} grounded False FighterState.HITSTUN None 0 shield False
+input index 61 p2 {'x': 719.74241252252, 'y': 542.8084532103971} grounded False FighterState.FALLING None 0 shield False
+input index 62 p2 {'x': 721.2880721741669, 'y': 510.0} grounded True FighterState.LANDING None 0 shield False
+input index 63 p2 {'x': 722.6018828780668, 'y': 510.0} grounded True FighterState.SHIELDING None 0 shield True
+input index 65 p2 {'x': 725.2295042858666, 'y': 510.0} grounded True FighterState.SHIELDING None 0 shield True
+input index 114 p2 {'x': 763.4841841343563, 'y': 510.0} grounded True FighterState.SPECIAL None 0 shield False
+delivery 84ba4925f462c5b773058dd8a6572667181016e28c09aa9f7f85778d1d9998d1 115 steps plus initial
+unsupported grounded across 232 fighter observations incl. initial 0
+input index -1 p2 {'x': 800, 'y': 510.0} grounded True FighterState.IDLE None 0 shield False
+input index 44 p2 {'x': 679.1734576250018, 'y': 510.0} grounded False FighterState.HITSTUN None 0 shield False
+input index 61 p2 {'x': 719.74241252252, 'y': 542.8084532103971} grounded False FighterState.FALLING None 0 shield False
+input index 62 p2 {'x': 721.2880721741669, 'y': 510.0} grounded True FighterState.LANDING None 0 shield False
+input index 63 p2 {'x': 722.6018828780668, 'y': 510.0} grounded True FighterState.SHIELDING None 0 shield True
+input index 65 p2 {'x': 725.2295042858666, 'y': 510.0} grounded True FighterState.SHIELDING None 0 shield True
+input index 114 p2 {'x': 763.4841841343563, 'y': 510.0} grounded True FighterState.SPECIAL None 0 shield False
+baseline {'probe': {'misses': 70625, 'edge': 39713, 'height': 30912, 'episodes': 431, 'air': 7176}, 'hurtbox': {'misses': 70269, 'edge': 39357, 'height': 30912, 'episodes': 425, 'air': 7176}}
+losses 14 walkoffs 2
+rematches 0
+per fighter losses [7, 7]
+per fighter walkoffs [2, 0]
+clip seed loss ticks [(558, 1, False), (649, 0, True)]
+final {'probe': {'misses': 136, 'edge': 136, 'height': 0, 'episodes': 101, 'air': 30483}, 'hurtbox': {'misses': 0, 'edge': 0, 'height': 0, 'episodes': 0, 'air': 30483}}
+losses 106 walkoffs 70
+rematches 19
+per fighter losses [61, 45]
+per fighter walkoffs [42, 28]
+clip seed loss ticks [(220, 1, False), (635, 1, True), (959, 0, False), (1165, 1, True), (1534, 0, True), (1715, 0, True), (1932, 1, False), (2036, 0, True), (2406, 0, False), (2829, 0, False), (3236, 0, True)]

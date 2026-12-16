@@ -1,0 +1,14 @@
+{
+  "default_paths": [
+    "checkpoints/char_variety_ps5/rush_policy.npz",
+    "checkpoints/char_variety_ps5/zone_policy.npz"
+  ],
+  "default_loaded": false,
+  "shipped_paths": [
+    "checkpoints/char_variety/rush_policy.npz",
+    "checkpoints/char_variety/zone_policy.npz"
+  ],
+  "shipped_flag": "--shipped",
+  "shipped_match_count": 21,
+  "reason": "PLAN_PS5_WALK.md lines 50-51 require strictly fewer than zero walk-offs on the fixed game."
+}

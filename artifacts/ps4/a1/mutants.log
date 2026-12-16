@@ -1,0 +1,7 @@
+f3 only tick 1 changed, remaining 3599 rows byte-identical dff05d3191533c28f673176938d33d4c01d2d772a92d423e4ca3d16cbb2cc74e
+f4 only tick 1 changed, remaining 3599 rows byte-identical e07f63bbfdcc3bea46aef471d1b22367d04e1cee02d2a7b58dc9e3ea2bc24cad
+fighter 0: grounded past an edge 1 ticks in 1 episodes; grounded off standing height 0 ticks
+fighter 1: grounded past an edge 0 ticks in 0 episodes; grounded off standing height 0 ticks
+ticks 3600
+L41 F3 probe v2 seed 20261213 misses 1 of 7200
+L41 F4 probe v2 seed 20261213 pass 0 of 1 first diff 1 t* 154

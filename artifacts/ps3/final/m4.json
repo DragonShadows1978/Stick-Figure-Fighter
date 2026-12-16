@@ -1,0 +1,17 @@
+{
+  "fighter_frames": 7200,
+  "max_tint": 0.25,
+  "max_weight": 0.25,
+  "max_opacity": 0.0,
+  "max_flash": 0.25,
+  "max_shake_px": 3.0,
+  "flash_over_quarter": 0,
+  "shake_over_3": 0,
+  "tinted_frames": 314,
+  "shaken_frames": 8,
+  "peak_weight": 1.0,
+  "peak_offset_px": 3.0,
+  "flash_peak_tick": 71,
+  "shake_peak_tick": 547,
+  "passed": true
+}

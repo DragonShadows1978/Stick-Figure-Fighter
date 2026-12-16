@@ -1,0 +1,29 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+G2 sheets ivy saved
+G2 sheets pyre saved
+G2 sheets rush saved
+G2 sheets zone saved
+G2 mapped pairs 32 nonblank mapped cells 512 all comparisons 704
+S3 84 consecutive motion frames
+Traceback (most recent call last):
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/artifacts/ps1/tools/visuals.py", line 253, in <module>
+    {'g2': g2, 'motion': motion, 'capture': capture}[task](out, display, game)
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/artifacts/ps1/tools/visuals.py", line 232, in capture
+    snapshot(folder, display, game, state, path)
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/artifacts/ps1/tools/visuals.py", line 184, in snapshot
+    game._on_render(state)
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/main.py", line 1446, in _on_render
+    self.renderer.render(state)
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/renderer.py", line 3154, in render
+    self.draw_invincibility_glow(fighter)  # Cycle 10: Dodge i-frame glow
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/renderer.py", line 1388, in draw_invincibility_glow
+    if not fighter.is_invincible:
+           ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Fighter' object has no attribute 'is_invincible'

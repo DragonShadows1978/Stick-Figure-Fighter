@@ -1,0 +1,52 @@
+{
+  "rule": "PS5_G W5 (gaitkit.w5): unblended attack frames, upper joints vs pose_at within 0.01 rig units",
+  "sources": {
+    "ps5g_match": "artifacts/ps5_walk/final/readings.json",
+    "merged_match": "proposed/match/readings.json",
+    "current_2ac8a88_match": "current/match/readings.json",
+    "ps5g_reel": "artifacts/ps5_walk/final/reel/reel_readings.json",
+    "merged_reel": "proposed/reel/reel_readings.json"
+  },
+  "ps5g": {
+    "P1_RUSH": {
+      "checked": 2783,
+      "max_err": 4.3410032600678304e-13,
+      "over": 0,
+      "first": []
+    },
+    "P2_ZONE": {
+      "checked": 2907,
+      "max_err": 6.430804311694326e-13,
+      "over": 0,
+      "first": []
+    }
+  },
+  "merged": {
+    "P1_RUSH": {
+      "checked": 2751,
+      "max_err": 1.0872755032200823e-12,
+      "over": 0,
+      "first": []
+    },
+    "P2_ZONE": {
+      "checked": 2969,
+      "max_err": 1.711305707505963e-13,
+      "over": 0,
+      "first": []
+    }
+  },
+  "current_2ac8a88": {
+    "P1_RUSH": {
+      "checked": 2783,
+      "max_err": 4.3410032600678304e-13,
+      "over": 0,
+      "first": []
+    },
+    "P2_ZONE": {
+      "checked": 2907,
+      "max_err": 6.430804311694326e-13,
+      "over": 0,
+      "first": []
+    }
+  }
+}

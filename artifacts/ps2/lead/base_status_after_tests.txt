@@ -1,0 +1,11 @@
+?? artifacts/ps2/
+!! artifacts/ps2/lead/base_tests.log
+!! checkpoints/
+!! rde_data/
+!! replays/
+!! tests/_diag_rsvg.py
+!! tests/test_adversarial_properties.py
+!! tests/test_cycle13_adversarial.py
+!! tests/test_cycle13_functional.py
+!! tests/test_cycle20_final.py
+!! tests/test_sprite_system.py

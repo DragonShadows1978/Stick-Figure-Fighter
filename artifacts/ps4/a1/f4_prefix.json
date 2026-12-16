@@ -1,0 +1,1817 @@
+{
+  "reference": "artifacts/ps4/reference",
+  "candidate": "artifacts/ps4/final",
+  "probe": "artifacts/ps4/lead/f3_probe_v2.py",
+  "equal_starts": 42,
+  "passed": 21,
+  "total": 21,
+  "equal_prefix_rows": 6963,
+  "seeds": [
+    {
+      "seed": 20261213,
+      "t_star": 154,
+      "passed": true,
+      "v2": {
+        "t_star": 154,
+        "before": {
+          "ticks": 153,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261213_before.txt",
+          "sha256": "144ff2265b5e522ccd15135632d8546a90f25e5547bd6a2c79a54d683cacb0a5"
+        },
+        "at": {
+          "ticks": 154,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261213_at.txt",
+          "sha256": "9432aa424464765f5e50c0bc835312a7860a178701509be88f5c8bb135af07c1"
+        }
+      },
+      "first_unsupported": {
+        "tick": 154,
+        "index": 153,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 1067.3257858982556,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 154,
+      "divergence": {
+        "tick": 154,
+        "before": "ba7163d8faecc529fae6a57f622eba60bdb984673c18c52f7763ea43b65b1aab",
+        "after": "5502e4feb5de105876d9cef3b0e7a61948aa430a1176dcdfff2ca38a7daf5918",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 153,
+      "rows": 3600,
+      "equal_prefix": 153,
+      "equal_prefix_sha256": "557adbe40c123a03efedcd63471aa700b9525bf8d8b78be2815b2626847b1a53",
+      "reference_sha256": "3c303fc327f61bbc638b3f25f471c296caac62bd3124711ec24f2c731b070211",
+      "final_sha256": "71103521b6c6d59a82fa579bea2bee5687933696932eee3180cda0d209fd2c21"
+    },
+    {
+      "seed": 20261214,
+      "t_star": 222,
+      "passed": true,
+      "v2": {
+        "t_star": 222,
+        "before": {
+          "ticks": 221,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261214_before.txt",
+          "sha256": "d97080d030c2db868ab3116c16b6719fa8d9b9007d30bb63551d79bf19bdb0a1"
+        },
+        "at": {
+          "ticks": 222,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261214_at.txt",
+          "sha256": "04aefa68e8c471fba78e3867dc7b89197763437cf7b790010f3b7b812807c9c7"
+        }
+      },
+      "first_unsupported": {
+        "tick": 222,
+        "index": 221,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 216.8032797563825,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 222,
+      "divergence": {
+        "tick": 222,
+        "before": "da9ac1bb0d52736d88b331c4021d1677a1d7b4d517aef19e1341f6f46cd2711f",
+        "after": "ed098200d88629475ace67d8dfa8608aaddd67c82d4230a0130fbe71a7114086",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 221,
+      "rows": 3600,
+      "equal_prefix": 221,
+      "equal_prefix_sha256": "a6b141067e6723338ffa91a0be48dd64ca64f7acc981524e26ebe89fd76b8504",
+      "reference_sha256": "edb61e5a9c723c24221109db0eed57531ea5aab744617d40dde527974c55cf16",
+      "final_sha256": "488f055e881e6459b7477217329b6413cd05fd71c6d704eb3792fb80eb88ea78"
+    },
+    {
+      "seed": 20261215,
+      "t_star": 212,
+      "passed": true,
+      "v2": {
+        "t_star": 212,
+        "before": {
+          "ticks": 211,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261215_before.txt",
+          "sha256": "8d464aeabaa8cd6ddaf2278fa50c8722ffe7c86b2d2f1454d6f2d22b04b0da9d"
+        },
+        "at": {
+          "ticks": 212,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261215_at.txt",
+          "sha256": "a3e4f45beb6003c43b9ad20143f3b96772362bbb5e8e1c107f30eb8d336dcea3"
+        }
+      },
+      "first_unsupported": {
+        "tick": 212,
+        "index": 211,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 1062.870898560562,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 212,
+      "divergence": {
+        "tick": 212,
+        "before": "57aa33f4a985350f6acf6c6a8a3ab42a426c777dc4cd860f39c913d38885daef",
+        "after": "1ca253981e50eb0c0835e7c8ddad4bb31bcf14af1fc8f356340ce1e5ff628a46",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 211,
+      "rows": 3600,
+      "equal_prefix": 211,
+      "equal_prefix_sha256": "000dc41b71eb01625d94c179b5f62877a90e08422a20782ff7fbe592d257e8f7",
+      "reference_sha256": "32e74e95849f994473cf6021b602eac67eb07ba2622e32f843ff6dc10e9dff5b",
+      "final_sha256": "53facff3e225aafc93f81c3c89ba8fdf6188579a05799cc7b859986ce14a75ff"
+    },
+    {
+      "seed": 20261216,
+      "t_star": 227,
+      "passed": true,
+      "v2": {
+        "t_star": 227,
+        "before": {
+          "ticks": 226,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261216_before.txt",
+          "sha256": "ab9257b4f432fb4097055a431fed1f43f11692780bddcfa45437dd79a533551c"
+        },
+        "at": {
+          "ticks": 227,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261216_at.txt",
+          "sha256": "8b9db8ab63d6b920af25967cd89e8e2936b516b47438168b7942a68184fa9307"
+        }
+      },
+      "first_unsupported": {
+        "tick": 227,
+        "index": 226,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 754.0893432403223,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 227,
+      "divergence": {
+        "tick": 227,
+        "before": "53bfaef2576fabca231f1f131a8ba6d0d0b75bf7363c26d2d1e51b36320a2912",
+        "after": "a8d7a6610d9e680f9f9f40d3da2a81a315d7fc2004056bf1f467d43d72d4b94c",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 226,
+      "rows": 3600,
+      "equal_prefix": 226,
+      "equal_prefix_sha256": "c8d15b7519e2443f2308945a162113768046bf50752c662bf92d0c4108050ddb",
+      "reference_sha256": "42d1e8693805967d94093dba2607d9b2dc017a98210ce3e054bb8bc536724c5c",
+      "final_sha256": "cdf01f4cae486ae94f6c88751000afe4dc434edf8161004d844cb9acc4ee5156"
+    },
+    {
+      "seed": 20261217,
+      "t_star": 542,
+      "passed": true,
+      "v2": {
+        "t_star": 542,
+        "before": {
+          "ticks": 541,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261217_before.txt",
+          "sha256": "64d00011cd2a63be2b4a451e5ef253137f4ef6689b7a42ceb2d0844b693bf74b"
+        },
+        "at": {
+          "ticks": 542,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261217_at.txt",
+          "sha256": "ceca3c5e5376624be729443a542d13c96430e6520e844bf4ecce890803affcea"
+        }
+      },
+      "first_unsupported": {
+        "tick": 542,
+        "index": 541,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 756.279797173592,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 542,
+      "divergence": {
+        "tick": 542,
+        "before": "943840e3cb118227a8e4972db554c207ef8acea10b557a897d0771b4bcf05a9f",
+        "after": "7021a919205b9ffab625dc7f31eaa37121cff08dcf0497d5558e36986f43e9a5",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 541,
+      "rows": 3600,
+      "equal_prefix": 541,
+      "equal_prefix_sha256": "a6fe6230e52caad134758d5bf287fb13aa770a874cf0e1bb37ec77d4c2ea3887",
+      "reference_sha256": "26f9b4481770bd62f9c6d772c4688dcb32d69c84e756ae0e53d4b14207a00662",
+      "final_sha256": "8ac5c7acf681847a27415ea2b79c1b71f7005ee034148c65a38302c2e02b96e1"
+    },
+    {
+      "seed": 20261218,
+      "t_star": 496,
+      "passed": true,
+      "v2": {
+        "t_star": 496,
+        "before": {
+          "ticks": 495,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261218_before.txt",
+          "sha256": "edba5f47d030614bd253a33d27f28db58c8ec431d2296f07e6c02661bfb66c7c"
+        },
+        "at": {
+          "ticks": 496,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261218_at.txt",
+          "sha256": "4b889019e0182135e7cd1a2948367eacc5b2cd4ada371e2cb8f377ebc2356c19"
+        }
+      },
+      "first_unsupported": {
+        "tick": 496,
+        "index": 495,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 217.02659385654604,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 496,
+      "divergence": {
+        "tick": 496,
+        "before": "4aee1321d28f7fedc267c054b1ca982e3d096646303a3c747a46fa4a7019310a",
+        "after": "ba09eeffd9acc01241c5846ac180a121277e9c5d73fbb22e4f1cffc1598b2124",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 495,
+      "rows": 3600,
+      "equal_prefix": 495,
+      "equal_prefix_sha256": "d037ab92deebc5aaa78f4669f718a654dd49810ac2908ddd9c975d5e5d0be67a",
+      "reference_sha256": "ff58cd06a08e3cd54cee7e5eafc560a68e9801984cc3a57a17f7395e13317dff",
+      "final_sha256": "894506e2d5126a1e0ea9fea6c1c704475896e7316105cb213823dae96fa5c2a2"
+    },
+    {
+      "seed": 20261219,
+      "t_star": 234,
+      "passed": true,
+      "v2": {
+        "t_star": 234,
+        "before": {
+          "ticks": 233,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261219_before.txt",
+          "sha256": "b6830f496f939c1de1b5c10aa915897dffde54c3c1dcb8e670a4b19782e1832b"
+        },
+        "at": {
+          "ticks": 234,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261219_at.txt",
+          "sha256": "e9c5e683b3015f402a8dfa7465657e67d0b2d0e2c9e8667f243f540b4a7b362a"
+        }
+      },
+      "first_unsupported": {
+        "tick": 234,
+        "index": 233,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 477.04771574765243,
+          "y": 250.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 234,
+      "divergence": {
+        "tick": 234,
+        "before": "502c3338736d4b3132d1d81adc22f4e4539b03367274a4b38c3db78141ce8d90",
+        "after": "75a1071b057e6c870d5692460112e60da3bdff7cfdd2bdd55208e7822778cc3a",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 233,
+      "rows": 3600,
+      "equal_prefix": 233,
+      "equal_prefix_sha256": "213bbf6b74dc13b9d7c8f9cd8debfbc572c2b75f8ed155f89c6faac9c66c2786",
+      "reference_sha256": "3cd628708027907ce8c9998b5a87270b4623ad884db96604f5faa5f52998a420",
+      "final_sha256": "8928d4f4b6f9264778be7a847fb80f62b378dd4f0c38e7e3982ebac105b5cc70"
+    },
+    {
+      "seed": 20261220,
+      "t_star": 338,
+      "passed": true,
+      "v2": {
+        "t_star": 338,
+        "before": {
+          "ticks": 337,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261220_before.txt",
+          "sha256": "11dd69bf2d01c28d24a91b0a72fca92f201f6bbad5d5adf33aaedb2066b46344"
+        },
+        "at": {
+          "ticks": 338,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261220_at.txt",
+          "sha256": "41dd7749e1d6ad09a743d924898a472bbcc193273f8c8b3a7ce56cdfe7e31e76"
+        }
+      },
+      "first_unsupported": {
+        "tick": 338,
+        "index": 337,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 754.7486110145229,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 338,
+      "divergence": {
+        "tick": 338,
+        "before": "68c2c45a97a8b478f0c388f4a283dbcda05fe6a137fcfeacd80b441226d445df",
+        "after": "bc6699cbbd96fcc19c2ce4cdc827bd28a2d713274ea871025dd6ea339d0286e0",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 337,
+      "rows": 3600,
+      "equal_prefix": 337,
+      "equal_prefix_sha256": "3e252ffb576018da395af0966a73653192c31d0c8a27eb945ef92f8eb752e9d7",
+      "reference_sha256": "222ce8f0cbc99bbb1fc90977cf4b7493054fab3e223fdea8127401b0fe0feb8c",
+      "final_sha256": "6a47964f108dcc708289bfb9f4ffb9b2ea7d0165e5948b69f1b5849863b6904a"
+    },
+    {
+      "seed": 20261221,
+      "t_star": 275,
+      "passed": true,
+      "v2": {
+        "t_star": 275,
+        "before": {
+          "ticks": 274,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261221_before.txt",
+          "sha256": "37f61ba16145ce1075fc2f3bcf83c6c5b48224c6994a56a346581d488f14bdc9"
+        },
+        "at": {
+          "ticks": 275,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261221_at.txt",
+          "sha256": "24f090b1219b2336db8feca9ef7490cfac62805329c2d4d1fd7380a6f2c593e3"
+        }
+      },
+      "first_unsupported": {
+        "tick": 275,
+        "index": 274,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 753.5506261059611,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 275,
+      "divergence": {
+        "tick": 275,
+        "before": "7a2a9d8d6568d6f7da7770a517dff6a91b53af2356c53396b7dafa90024dd67d",
+        "after": "8958879c045a7fb2ff980159af9712cf9f1a3b98d0d038d697807921ce57fe8f",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 274,
+      "rows": 3600,
+      "equal_prefix": 274,
+      "equal_prefix_sha256": "208064c2e0827949b6e79a3e0753f854979affb3cfd7d6c0df005b3f8650aa25",
+      "reference_sha256": "1796d0ad77c6ced395bae37dc80c668bfc9aeb8e7bac15308505248e07bf7f3f",
+      "final_sha256": "6da62d98d8ddfba7853dc98253fe515f28b9e1c67766b8813e3891b6b088136d"
+    },
+    {
+      "seed": 20261222,
+      "t_star": 496,
+      "passed": true,
+      "v2": {
+        "t_star": 496,
+        "before": {
+          "ticks": 495,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261222_before.txt",
+          "sha256": "22a5c68142070dde1ebdf90e4d2e68021018b94b4a2d84f53d01880795fe9d2b"
+        },
+        "at": {
+          "ticks": 496,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261222_at.txt",
+          "sha256": "c3db94e159538fe7914768d430a6fb478587fb9223efec06b1c08e274a31de72"
+        }
+      },
+      "first_unsupported": {
+        "tick": 496,
+        "index": 495,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 988.2247692532203,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 496,
+      "divergence": {
+        "tick": 496,
+        "before": "6e9a4938e73a9107714474a95ccd93926482c4633d67676b7f2044db23efe883",
+        "after": "7e10e5c03e1b21381d76f69a3357083a866e9b5b45d65346e185fbcdd99892c1",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 495,
+      "rows": 3600,
+      "equal_prefix": 495,
+      "equal_prefix_sha256": "0bdc2994e895adb4373e411c6a90203a8f9cd32da1ff4901f2d0d7455b9e87cf",
+      "reference_sha256": "e374b676a4fb9269c986919c68119de7f795423c17a2e22365b12724eb7069ee",
+      "final_sha256": "c1f7d6fa7d6c85d9430d7b0ba738f408a9d16c6d15cdac16839e1c04232029d7"
+    },
+    {
+      "seed": 20261223,
+      "t_star": 312,
+      "passed": true,
+      "v2": {
+        "t_star": 312,
+        "before": {
+          "ticks": 311,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261223_before.txt",
+          "sha256": "2dd8f69f1059f82cbbbe7371c4da9b9677eca5924ab55596d94e72177d4243d2"
+        },
+        "at": {
+          "ticks": 312,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261223_at.txt",
+          "sha256": "9e57b20b91ff501438f1a7fc59bf1ba76bb0f7253d754c9084ccb8616b3389ef"
+        }
+      },
+      "first_unsupported": {
+        "tick": 312,
+        "index": 311,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 754.5293247121969,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 312,
+      "divergence": {
+        "tick": 312,
+        "before": "ec850de0774f3458e58b15f964503ab0deea63cd28317bd44e466450429cb347",
+        "after": "8b8d87e608ee0bda111f3b078a1344d68ba9441a644125764915fab9f39a587f",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 311,
+      "rows": 3600,
+      "equal_prefix": 311,
+      "equal_prefix_sha256": "668bfe3d6e481cc56e0fb8c3e92cf2bb052ed423f5bcd7fbce185d026a36d4d3",
+      "reference_sha256": "7d5985f0615a30f61e7d7bb95a1c4ecef92b45c92505689e7a69ff30164d9f8e",
+      "final_sha256": "5319cfa9781b0c25021aeed03c7450196c31f2d63e88ab2b2024903ffaa13a20"
+    },
+    {
+      "seed": 20261224,
+      "t_star": 264,
+      "passed": true,
+      "v2": {
+        "t_star": 264,
+        "before": {
+          "ticks": 263,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261224_before.txt",
+          "sha256": "1233af6ae889817550d6db7b588aecbd5437fc85a855068d4e755551c3cc6f91"
+        },
+        "at": {
+          "ticks": 264,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261224_at.txt",
+          "sha256": "533de61d622099082f85d9f97fd8e762610a4537d8a9f7fd565d26b4ae6fcac9"
+        }
+      },
+      "first_unsupported": {
+        "tick": 264,
+        "index": 263,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 1065.1015500000008,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 264,
+      "divergence": {
+        "tick": 264,
+        "before": "05ecf2a8531e6ab970183640e3cfa1643d78b375ef8f28a30ecb227043ed9365",
+        "after": "8802fd412264c80068abb4fd072f0969d3465f5c0289988cdff882d5f3eeaed4",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 263,
+      "rows": 3600,
+      "equal_prefix": 263,
+      "equal_prefix_sha256": "55335ac3ea4b47b90f64aacc442afb5d384ecf8015788b12199813ce165f9834",
+      "reference_sha256": "41be6ffdba47377115244bff2ccd2eb5de9f0cf677c3389d939daf8ea6fcddb7",
+      "final_sha256": "6416c214e1809541e73a36ab972fc87aff25f2ea1c6dbb905c34b6d2f184dac3"
+    },
+    {
+      "seed": 20261225,
+      "t_star": 454,
+      "passed": true,
+      "v2": {
+        "t_star": 454,
+        "before": {
+          "ticks": 453,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261225_before.txt",
+          "sha256": "d718aa31f8fc2bd1280e090163699db429c00340ae2adfaf12723733846a1f9a"
+        },
+        "at": {
+          "ticks": 454,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261225_at.txt",
+          "sha256": "d7a792a141c128656ce30512a363042482584eec7431377a59617a687f8b992c"
+        }
+      },
+      "first_unsupported": {
+        "tick": 454,
+        "index": 453,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 986.453359671353,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 454,
+      "divergence": {
+        "tick": 454,
+        "before": "911d0153d283441a77bc56fa2e2527f674734c9d322f112b576c43d4090a4319",
+        "after": "a87f820fd7fd59904cdffe16d31b8794ee9d51c9b4afcc8523778e029a00d18d",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 453,
+      "rows": 3600,
+      "equal_prefix": 453,
+      "equal_prefix_sha256": "acef47166a247ec278287e59ec39f55aa2a9072eb0dcb080adfd515f82d6c73c",
+      "reference_sha256": "c46abad4c52f906482c6eb8ed235e2a0b5ef2a319237a7942e80bcb954afb1bd",
+      "final_sha256": "d71435b7e22f45c0482674b8dadab6e38fb9c0c1dfd13c758f4de4d2009ddadf"
+    },
+    {
+      "seed": 20261226,
+      "t_star": 709,
+      "passed": true,
+      "v2": {
+        "t_star": 709,
+        "before": {
+          "ticks": 708,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261226_before.txt",
+          "sha256": "a4379efe4cd8ef68922551a5be550fc34e2531d63f597036928bc57144b30c85"
+        },
+        "at": {
+          "ticks": 709,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261226_at.txt",
+          "sha256": "d9170f12898bc04045981e4b2186e111170184d42bc078dc21e15062e2ed6447"
+        }
+      },
+      "first_unsupported": {
+        "tick": 709,
+        "index": 708,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 475.28629397668465,
+          "y": 250.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 709,
+      "divergence": {
+        "tick": 709,
+        "before": "6b1419f21c1ccb2abdcd92370d81a2a119e8d85a4e7d50d0eccc2ea787917e24",
+        "after": "2434751489cf63969e5a516776fd4bfa41a6b17e63473a054d566273de250074",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 708,
+      "rows": 3600,
+      "equal_prefix": 708,
+      "equal_prefix_sha256": "d0460ffeaed1914c7685b8eca8e76dc50f6713ad128b21d634292a9b602d4800",
+      "reference_sha256": "ebd21821887b7c329315085e64833f2927ad3efd3b9db352da059241a125bc50",
+      "final_sha256": "6eacac19a1ce3c4461e9cecfcdfa9350d27b5eec81caa72cc482e87c9969e0d8"
+    },
+    {
+      "seed": 20261227,
+      "t_star": 167,
+      "passed": true,
+      "v2": {
+        "t_star": 167,
+        "before": {
+          "ticks": 166,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261227_before.txt",
+          "sha256": "f967ae1c76a2ff443149ad287dac5632cbb169f3e2f0a8ccddd531b1ca7f0931"
+        },
+        "at": {
+          "ticks": 167,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261227_at.txt",
+          "sha256": "89bb036922aec3d46cf6f68a28e0c983a18749994266833143708cfb1450a964"
+        }
+      },
+      "first_unsupported": {
+        "tick": 167,
+        "index": 166,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 804.0363319071239,
+          "y": 250.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 167,
+      "divergence": {
+        "tick": 167,
+        "before": "4c81493c087b5273b1cb072026b9260a1675c2c2635b3c0d720b5c3b10fd60de",
+        "after": "499772f73c8fc11b5558368b37faeed3a00d6db486d93ec974a886a90170fad8",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 166,
+      "rows": 3600,
+      "equal_prefix": 166,
+      "equal_prefix_sha256": "f1034462e907cc0f5083b16f64fbf8a0ffa8fb59bbdfd8c8e424ee755a62f417",
+      "reference_sha256": "f11cb131c346bbc721122c88e1a72ac65feb57dd7f13378a6228e0376132f4d8",
+      "final_sha256": "e6f68a64d1a524425d5ceaf5cc6f1928b0487d5603563159ecb9e9c0d5aff19a"
+    },
+    {
+      "seed": 20261228,
+      "t_star": 183,
+      "passed": true,
+      "v2": {
+        "t_star": 183,
+        "before": {
+          "ticks": 182,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261228_before.txt",
+          "sha256": "81cda3803ad948c9469120b25ffd22322d858dfcefcd29fe89594ea1ae5b96cf"
+        },
+        "at": {
+          "ticks": 183,
+          "fighters": [
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261228_at.txt",
+          "sha256": "02fba12f0bd0222e4b250e76a7d12d3566b75e74e50bd0e5a03973fcfbe37ac2"
+        }
+      },
+      "first_unsupported": {
+        "tick": 183,
+        "index": 182,
+        "player": 0,
+        "reason": "edge",
+        "position": {
+          "x": 1062.5878750000002,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 183,
+      "divergence": {
+        "tick": 183,
+        "before": "8226661f390c1ac5a87882fbb72aa68837d54bba7d36f1fd6dd2d2bb8204d0d5",
+        "after": "ad8fa36510f59b566035c3c2801adf9098cfc089b00893b80a0fb8c274ed3c50",
+        "changes": [
+          {
+            "player": 0,
+            "fields": [
+              "grounded"
+            ]
+          },
+          {
+            "player": 1,
+            "fields": []
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 182,
+      "rows": 3600,
+      "equal_prefix": 182,
+      "equal_prefix_sha256": "d26d30ffa4fcadb03d84dea6b80ad06e8563537bba73a1fff4303eaad7c0a8cc",
+      "reference_sha256": "305d70503fc278a7d03439857794dc732d4e074a41383b2974bfc38d2fdb0ec9",
+      "final_sha256": "f40f74545be65ff332ebb8e99a85125278ad7782ace6404951a253b8a5ece8fe"
+    },
+    {
+      "seed": 20261229,
+      "t_star": 246,
+      "passed": true,
+      "v2": {
+        "t_star": 246,
+        "before": {
+          "ticks": 245,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261229_before.txt",
+          "sha256": "fbb60669ce51dcc0d96422b51f21a38809640aeba7a58722b5d22f891f45307a"
+        },
+        "at": {
+          "ticks": 246,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261229_at.txt",
+          "sha256": "96f59bf150595a184cf8071f0900e8f300a292879c69a81a6336f9a4e4f21259"
+        }
+      },
+      "first_unsupported": {
+        "tick": 246,
+        "index": 245,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 1066.1128490335607,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 246,
+      "divergence": {
+        "tick": 246,
+        "before": "fa864642049ef8d84a15cf9b1e5102951c5ab8561c5f3bb793c4d43533426a82",
+        "after": "0a64e05ff2ac24238be1e4d6c5b6210942f25aea775727b7dc6607a1c1932722",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 245,
+      "rows": 3600,
+      "equal_prefix": 245,
+      "equal_prefix_sha256": "51a1da580c8160c97ba6174c1ae04efda3a27bf0179cfa2db8f4cecbe3cc23a6",
+      "reference_sha256": "2d92e85fc23053cfd4d0c1ffef830d45619c60945ecc59fbbaf1ba294460259e",
+      "final_sha256": "879dec5007214986d48efa2ffcd57eed347c2656ec4bddb5d2411cfe28bfd3d5"
+    },
+    {
+      "seed": 20261230,
+      "t_star": 345,
+      "passed": true,
+      "v2": {
+        "t_star": 345,
+        "before": {
+          "ticks": 344,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261230_before.txt",
+          "sha256": "3d8915d83dbbe9e815f947ec552ac8f25607f90f0e4581b421687456ba037d36"
+        },
+        "at": {
+          "ticks": 345,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261230_at.txt",
+          "sha256": "5da1b168b1f1ca135a239478218ad0c3e7e527233522a2a746b093e771ef5baf"
+        }
+      },
+      "first_unsupported": {
+        "tick": 345,
+        "index": 344,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 753.2779250853772,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 345,
+      "divergence": {
+        "tick": 345,
+        "before": "49918877ea060e237fa290569a2b0dc2cc0cfb1f07fa2e1ae4c9c1773521b618",
+        "after": "2d2cef9c94fab66216572bb991e9a00f2ae655840006f644f4b42c1bfb76a2ac",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 344,
+      "rows": 3600,
+      "equal_prefix": 344,
+      "equal_prefix_sha256": "9c95cbb06a2f723f80229eb3827509e4d3ad4e4d8d2f4a53fe680ba38e7017f4",
+      "reference_sha256": "febf36e502b670b4dd8174a1eea1314af25b554868304bb8834c4275448d4a2e",
+      "final_sha256": "f10518463f173175249ee8b8e76cad0725a39ab0692765cae8628ce5ad945e15"
+    },
+    {
+      "seed": 20261231,
+      "t_star": 522,
+      "passed": true,
+      "v2": {
+        "t_star": 522,
+        "before": {
+          "ticks": 521,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261231_before.txt",
+          "sha256": "7d3abfdc28d7aa3059a8b230653a3b89170980743ea1d1a952752772ad60ab35"
+        },
+        "at": {
+          "ticks": 522,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261231_at.txt",
+          "sha256": "4c6d4d11fdf3d4064430529ec44ca21a9638fd82c3a6975d254a9cad7c983d67"
+        }
+      },
+      "first_unsupported": {
+        "tick": 522,
+        "index": 521,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 986.0353864571401,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 522,
+      "divergence": {
+        "tick": 522,
+        "before": "fe7b1712660092f8fb6d8e57c1fbff45fb657a5c22e4ec2a214d592284590176",
+        "after": "c115a7a3d541906f8ccee28bfb2f5a8cc12fa3f070b5a9e996d2a754b7a0d08d",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 521,
+      "rows": 3600,
+      "equal_prefix": 521,
+      "equal_prefix_sha256": "3b14bedddb3f8ee852fe62b094223a61d6584ff9a67c23e18f033923f728d911",
+      "reference_sha256": "d4d3b08bb3db996ba4d7941efed426bec50b458459362dba0f3e66d0a287b6cb",
+      "final_sha256": "122b1023e96678b05d0b145324a803fbd27cc3e0a7ec325e8bfaede948e30810"
+    },
+    {
+      "seed": 20261232,
+      "t_star": 172,
+      "passed": true,
+      "v2": {
+        "t_star": 172,
+        "before": {
+          "ticks": 171,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261232_before.txt",
+          "sha256": "76b465bb983ac91d73bcda0d45a8aadca2ffab3ed75f3e62e727c977e3f2b588"
+        },
+        "at": {
+          "ticks": 172,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261232_at.txt",
+          "sha256": "104029a220f84f840b317ff39e082a428dbd7ad2771db38b0a41af2326273260"
+        }
+      },
+      "first_unsupported": {
+        "tick": 172,
+        "index": 171,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 1065.8810000000008,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 172,
+      "divergence": {
+        "tick": 172,
+        "before": "e0b254af375b3ed200c4d0da1237f7fef59f351512442bbfe42c5391975730b9",
+        "after": "0854603ef6ba22ce97a094f43b25fac529d0e5844a529a2f12cbc9bfc25c9920",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 171,
+      "rows": 3600,
+      "equal_prefix": 171,
+      "equal_prefix_sha256": "1e26c03d98b89283be3556f251b9b65a9e7bdd6c737b496e6e2a3033d4daa7eb",
+      "reference_sha256": "4d1b6083dcbdf1515f16725e3a21651674a6f5b0f65c0715d09581daa0174eab",
+      "final_sha256": "11784b3775a0e324092fb1abd02d9911ac1c8cb52d474d972eb5866011f07530"
+    },
+    {
+      "seed": 20261233,
+      "t_star": 414,
+      "passed": true,
+      "v2": {
+        "t_star": 414,
+        "before": {
+          "ticks": 413,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 0,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261233_before.txt",
+          "sha256": "ac569119d8959df3d14834ee3b2e62698575e5153ffd859685102bde80b8d094"
+        },
+        "at": {
+          "ticks": 414,
+          "fighters": [
+            {
+              "edge": 0,
+              "episodes": 0,
+              "height": 0,
+              "height_span": []
+            },
+            {
+              "edge": 1,
+              "episodes": 1,
+              "height": 0,
+              "height_span": []
+            }
+          ],
+          "misses": 1,
+          "stdout": "artifacts/ps4/a1/probe_v2/cutoffs/20261233_at.txt",
+          "sha256": "f9574a5280a6ee5cd4741d86ec6c70bf7cfd101acec6700b71cdbced6eddb575"
+        }
+      },
+      "first_unsupported": {
+        "tick": 414,
+        "index": 413,
+        "player": 1,
+        "reason": "edge",
+        "position": {
+          "x": 985.8250303849626,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING"
+      },
+      "first_difference": 414,
+      "divergence": {
+        "tick": 414,
+        "before": "ad0b16e70bb88127b16e4991125de39b410c930b042d611d13dfc969fc33703d",
+        "after": "de30f2075e3188dda35b74e99d06104f4463ae3eb6543f9090ac062e7209d5dd",
+        "changes": [
+          {
+            "player": 0,
+            "fields": []
+          },
+          {
+            "player": 1,
+            "fields": [
+              "grounded"
+            ]
+          }
+        ],
+        "top_level": [
+          "fighters"
+        ]
+      },
+      "equal_rows": 413,
+      "rows": 3600,
+      "equal_prefix": 413,
+      "equal_prefix_sha256": "e0e120367f336d0613c9ba11a41475302fc387deef39d289e60b99c7b432808f",
+      "reference_sha256": "9d0556a3e76bed1f9206f198dd5b30b26f6fea4bb66cb1081705bdd967802583",
+      "final_sha256": "36fd44eb6350965ceb63fbafbeaa9f4bbf1cb090462338bb481c6dab1dbcbc27"
+    }
+  ]
+}

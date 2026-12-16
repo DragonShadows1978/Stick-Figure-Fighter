@@ -1,0 +1,10 @@
+{
+  "side": "proposed",
+  "frames": 2624,
+  "equal_to_g0_reel_frames": 2228,
+  "window_local_ticks": [
+    551,
+    593
+  ],
+  "every": 2
+}

@@ -1,0 +1,6 @@
+# tests/test_ps1.py::test_one_composed_present_and_one_poll_per_tick_including_countdown
+Mon Dec 14 09:01:27 PM EST 2026
+ 21:01:27 up 64 days,  6:38,  1 user,  load average: 19.81, 21.81, 23.39
+.                                                                        [100%]
+1 passed in 4.10s
+rc=0

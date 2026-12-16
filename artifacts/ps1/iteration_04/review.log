@@ -1,0 +1,72 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+flips 270 0
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+go GameMode.MATCH 270 1 False
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+[TRAINING] Hitbox Mode: HITBOX_ONLY
+[TRAINING] Frame Data: ON
+debug GameMode.MATCH 271 2 False
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+[DEBUG] FPS Display: ON
+debug2 GameMode.MATCH 272 3 False
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+[PAUSED] Navigate with arrows, Enter to select
+pause GameMode.MATCH 273 3 True
+RUSH 400 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 496.1, -13.9, 536.1, 'JUMPING', 3)), ((25, 342.0, -0.10000000000000564, 382.0, 'JUMPING', 26), (26, 342.5, 0.49999999999999434, 382.5, 'JUMPING', 27)), ((40, 412.49999999999994, 8.899999999999991, 419.96, 'JUMPING', 41), (41, 380.0, 0, 420, 'LANDING', 1))]
+RUSH 640 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 496.1, -13.9, 536.1, 'JUMPING', 3)), ((25, 342.0, -0.10000000000000564, 382.0, 'JUMPING', 26), (26, 342.5, 0.49999999999999434, 382.5, 'JUMPING', 27)), ((50, 534.4999999999998, 14.899999999999988, 549.21, 'JUMPING', 51), (51, 510.0, 0, 550, 'LANDING', 1))]
+ZONE 400 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 497.6, -12.4, 537.6, 'JUMPING', 3)), ((22, 375.6, -0.4000000000000049, 415.6, 'JUMPING', 23), (23, 375.8, 0.19999999999999507, 409.02, 'JUMPING', 24)), ((33, 410.8, 6.199999999999994, 419.87, 'JUMPING', 34), (34, 380.0, 0, 420, 'LANDING', 1))]
+ZONE 640 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 497.6, -12.4, 537.6, 'JUMPING', 3)), ((22, 375.6, -0.4000000000000049, 415.6, 'JUMPING', 23), (23, 375.8, 0.19999999999999507, 415.8, 'JUMPING', 24)), ((45, 531.9999999999999, 13.39999999999999, 548.79, 'JUMPING', 46), (46, 510.0, 0, 550, 'LANDING', 1))]
+GRAB 400 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 499.1, -10.9, 539.1, 'JUMPING', 3)), ((20, 405.5, -0.10000000000000386, 445.5, 'JUMPING', 21), (21, 406.0, 0.4999999999999961, 419.42, 'JUMPING', 22)), ((25, 414.0, 2.8999999999999964, 419.99, 'JUMPING', 26), (26, 380.0, 0, 420, 'LANDING', 1))]
+GRAB 640 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 499.1, -10.9, 539.1, 'JUMPING', 3)), ((20, 405.5, -0.10000000000000386, 445.5, 'JUMPING', 21), (21, 406.0, 0.4999999999999961, 446.0, 'JUMPING', 22)), ((41, 541.9999999999999, 12.499999999999991, 549.94, 'JUMPING', 42), (42, 510.0, 0, 550, 'LANDING', 1))]
+FLEX 400 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 496.6, -13.4, 536.6, 'JUMPING', 3)), ((24, 353.6, -0.20000000000000528, 393.6, 'JUMPING', 25), (25, 354.0, 0.3999999999999947, 393.42, 'JUMPING', 26)), ((38, 413.79999999999995, 8.199999999999994, 419.99, 'JUMPING', 39), (39, 380.0, 0, 420, 'LANDING', 1))]
+FLEX 640 jump [((1, 510, 0, 550, 'IDLE', 2), (2, 496.6, -13.4, 536.6, 'JUMPING', 3)), ((24, 353.6, -0.20000000000000528, 393.6, 'JUMPING', 25), (25, 354.0, 0.3999999999999947, 394.0, 'JUMPING', 26)), ((49, 543.5999999999999, 14.79999999999999, 549.99, 'JUMPING', 50), (50, 510.0, 0, 550, 'LANDING', 1))]

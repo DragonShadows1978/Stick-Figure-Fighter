@@ -1,0 +1,2144 @@
+[
+  {
+    "game": "capture/001.png",
+    "tick": 1,
+    "frame": 1,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/002.png",
+    "tick": 2,
+    "frame": 2,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/003.png",
+    "tick": 3,
+    "frame": 3,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/004.png",
+    "tick": 4,
+    "frame": 4,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/005.png",
+    "tick": 5,
+    "frame": 5,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/006.png",
+    "tick": 6,
+    "frame": 6,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/007.png",
+    "tick": 7,
+    "frame": 7,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/008.png",
+    "tick": 8,
+    "frame": 8,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/009.png",
+    "tick": 9,
+    "frame": 9,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/010.png",
+    "tick": 10,
+    "frame": 10,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/011.png",
+    "tick": 11,
+    "frame": 11,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/012.png",
+    "tick": 12,
+    "frame": 12,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/013.png",
+    "tick": 13,
+    "frame": 13,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/014.png",
+    "tick": 14,
+    "frame": 14,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/015.png",
+    "tick": 15,
+    "frame": 15,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/016.png",
+    "tick": 16,
+    "frame": 16,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/017.png",
+    "tick": 17,
+    "frame": 17,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/018.png",
+    "tick": 18,
+    "frame": 18,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/019.png",
+    "tick": 19,
+    "frame": 19,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/020.png",
+    "tick": 20,
+    "frame": 20,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/021.png",
+    "tick": 21,
+    "frame": 21,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/022.png",
+    "tick": 22,
+    "frame": 22,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/023.png",
+    "tick": 23,
+    "frame": 23,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/024.png",
+    "tick": 24,
+    "frame": 24,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/025.png",
+    "tick": 25,
+    "frame": 25,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/026.png",
+    "tick": 26,
+    "frame": 26,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/027.png",
+    "tick": 27,
+    "frame": 27,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/028.png",
+    "tick": 28,
+    "frame": 28,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/029.png",
+    "tick": 29,
+    "frame": 29,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/030.png",
+    "tick": 30,
+    "frame": 30,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/031.png",
+    "tick": 31,
+    "frame": 31,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/032.png",
+    "tick": 32,
+    "frame": 32,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/033.png",
+    "tick": 33,
+    "frame": 33,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/034.png",
+    "tick": 34,
+    "frame": 34,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/035.png",
+    "tick": 35,
+    "frame": 35,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/036.png",
+    "tick": 36,
+    "frame": 36,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/037.png",
+    "tick": 37,
+    "frame": 37,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/038.png",
+    "tick": 38,
+    "frame": 38,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/039.png",
+    "tick": 39,
+    "frame": 39,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/040.png",
+    "tick": 40,
+    "frame": 40,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/041.png",
+    "tick": 41,
+    "frame": 41,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "WALKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/042.png",
+    "tick": 42,
+    "frame": 42,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "ATTACKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/043.png",
+    "tick": 43,
+    "frame": 43,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "ATTACKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/044.png",
+    "tick": 44,
+    "frame": 44,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      0.0
+    ],
+    "states": [
+      "ATTACKING",
+      "WALKING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/045.png",
+    "tick": 45,
+    "frame": 45,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      2.5
+    ],
+    "states": [
+      "ATTACKING",
+      "HITSTUN"
+    ],
+    "effects": [
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/046.png",
+    "tick": 46,
+    "frame": 46,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      5.0
+    ],
+    "states": [
+      "ATTACKING",
+      "HITSTUN"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/047.png",
+    "tick": 47,
+    "frame": 47,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "HITSTUN"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/048.png",
+    "tick": 48,
+    "frame": 48,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/049.png",
+    "tick": 49,
+    "frame": 49,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/050.png",
+    "tick": 50,
+    "frame": 50,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/051.png",
+    "tick": 51,
+    "frame": 51,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/052.png",
+    "tick": 52,
+    "frame": 52,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [
+      "HIT_SPARK",
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/053.png",
+    "tick": 53,
+    "frame": 53,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [
+      "HIT_SPARK"
+    ],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/054.png",
+    "tick": 54,
+    "frame": 54,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/055.png",
+    "tick": 55,
+    "frame": 55,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/056.png",
+    "tick": 56,
+    "frame": 56,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/057.png",
+    "tick": 57,
+    "frame": 57,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/058.png",
+    "tick": 58,
+    "frame": 58,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/059.png",
+    "tick": 59,
+    "frame": 59,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/060.png",
+    "tick": 60,
+    "frame": 60,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/061.png",
+    "tick": 61,
+    "frame": 61,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/062.png",
+    "tick": 62,
+    "frame": 62,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/063.png",
+    "tick": 63,
+    "frame": 63,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "FALLING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/064.png",
+    "tick": 64,
+    "frame": 64,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/065.png",
+    "tick": 65,
+    "frame": 65,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/066.png",
+    "tick": 66,
+    "frame": 66,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/067.png",
+    "tick": 67,
+    "frame": 67,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/068.png",
+    "tick": 68,
+    "frame": 68,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/069.png",
+    "tick": 69,
+    "frame": 69,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/070.png",
+    "tick": 70,
+    "frame": 70,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/071.png",
+    "tick": 71,
+    "frame": 71,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/072.png",
+    "tick": 72,
+    "frame": 72,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/073.png",
+    "tick": 73,
+    "frame": 73,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/074.png",
+    "tick": 74,
+    "frame": 74,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/075.png",
+    "tick": 75,
+    "frame": 75,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/076.png",
+    "tick": 76,
+    "frame": 76,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/077.png",
+    "tick": 77,
+    "frame": 77,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/078.png",
+    "tick": 78,
+    "frame": 78,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/079.png",
+    "tick": 79,
+    "frame": 79,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/080.png",
+    "tick": 80,
+    "frame": 80,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/081.png",
+    "tick": 81,
+    "frame": 81,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/082.png",
+    "tick": 82,
+    "frame": 82,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/083.png",
+    "tick": 83,
+    "frame": 83,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "ATTACKING",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/084.png",
+    "tick": 84,
+    "frame": 84,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/085.png",
+    "tick": 85,
+    "frame": 85,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/086.png",
+    "tick": 86,
+    "frame": 86,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/087.png",
+    "tick": 87,
+    "frame": 87,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/088.png",
+    "tick": 88,
+    "frame": 88,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "IDLE",
+      "DODGING"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/089.png",
+    "tick": 89,
+    "frame": 89,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "IDLE"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/090.png",
+    "tick": 90,
+    "frame": 90,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "IDLE"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/091.png",
+    "tick": 91,
+    "frame": 91,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "IDLE"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/092.png",
+    "tick": 92,
+    "frame": 92,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "IDLE"
+    ],
+    "effects": [],
+    "projectiles": 0
+  },
+  {
+    "game": "capture/093.png",
+    "tick": 93,
+    "frame": 93,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/094.png",
+    "tick": 94,
+    "frame": 94,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/095.png",
+    "tick": 95,
+    "frame": 95,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/096.png",
+    "tick": 96,
+    "frame": 96,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/097.png",
+    "tick": 97,
+    "frame": 97,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/098.png",
+    "tick": 98,
+    "frame": 98,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/099.png",
+    "tick": 99,
+    "frame": 99,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/100.png",
+    "tick": 100,
+    "frame": 100,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/101.png",
+    "tick": 101,
+    "frame": 101,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/102.png",
+    "tick": 102,
+    "frame": 102,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/103.png",
+    "tick": 103,
+    "frame": 103,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/104.png",
+    "tick": 104,
+    "frame": 104,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/105.png",
+    "tick": 105,
+    "frame": 105,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/106.png",
+    "tick": 106,
+    "frame": 106,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/107.png",
+    "tick": 107,
+    "frame": 107,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/108.png",
+    "tick": 108,
+    "frame": 108,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/109.png",
+    "tick": 109,
+    "frame": 109,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/110.png",
+    "tick": 110,
+    "frame": 110,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/111.png",
+    "tick": 111,
+    "frame": 111,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/112.png",
+    "tick": 112,
+    "frame": 112,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/113.png",
+    "tick": 113,
+    "frame": 113,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/114.png",
+    "tick": 114,
+    "frame": 114,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/115.png",
+    "tick": 115,
+    "frame": 115,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/116.png",
+    "tick": 116,
+    "frame": 116,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/117.png",
+    "tick": 117,
+    "frame": 117,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/118.png",
+    "tick": 118,
+    "frame": 118,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/119.png",
+    "tick": 119,
+    "frame": 119,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/120.png",
+    "tick": 120,
+    "frame": 120,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/121.png",
+    "tick": 121,
+    "frame": 121,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/122.png",
+    "tick": 122,
+    "frame": 122,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/123.png",
+    "tick": 123,
+    "frame": 123,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/124.png",
+    "tick": 124,
+    "frame": 124,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/125.png",
+    "tick": 125,
+    "frame": 125,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/126.png",
+    "tick": 126,
+    "frame": 126,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/127.png",
+    "tick": 127,
+    "frame": 127,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/128.png",
+    "tick": 128,
+    "frame": 128,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/129.png",
+    "tick": 129,
+    "frame": 129,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/130.png",
+    "tick": 130,
+    "frame": 130,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "SPECIAL"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/131.png",
+    "tick": 131,
+    "frame": 131,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "IDLE"
+    ],
+    "effects": [],
+    "projectiles": 1
+  },
+  {
+    "game": "capture/132.png",
+    "tick": 132,
+    "frame": 132,
+    "freeze": 0,
+    "damage": [
+      0.0,
+      7.5
+    ],
+    "states": [
+      "JUMPING",
+      "IDLE"
+    ],
+    "effects": [],
+    "projectiles": 1
+  }
+]

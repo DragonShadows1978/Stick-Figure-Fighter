@@ -1,0 +1,44 @@
+baseline 20261213 Counter({3: 4608, 2: 1331, 1: 1258, 0: 3}) damage increases [16, 13] losses 11 replayed False
+baseline 20261214 Counter({3: 3193, 2: 3072, 1: 934, 0: 1}) damage increases [5, 8] losses 6 replayed False
+baseline 20261215 Counter({3: 3797, 2: 2698, 1: 704, 0: 1}) damage increases [12, 13] losses 6 replayed False
+baseline 20261216 Counter({3: 5844, 2: 950, 1: 405, 0: 1}) damage increases [7, 16] losses 5 replayed False
+baseline 20261217 Counter({3: 3512, 2: 2381, 1: 1306, 0: 1}) damage increases [8, 14] losses 5 replayed False
+baseline 20261218 Counter({2: 3519, 3: 2103, 1: 1577, 0: 1}) damage increases [7, 11] losses 4 replayed False
+baseline 20261219 Counter({3: 4313, 2: 2484, 1: 402, 0: 1}) damage increases [11, 5] losses 6 replayed False
+baseline 20261220 Counter({3: 4199, 2: 2794, 1: 206, 0: 1}) damage increases [11, 18] losses 4 replayed False
+baseline 20261221 Counter({3: 5844, 1: 781, 2: 574, 0: 1}) damage increases [8, 12] losses 4 replayed False
+baseline 20261222 Counter({3: 3987, 2: 2174, 1: 1039}) damage increases [9, 6] losses 3 replayed False
+baseline 20261223 Counter({2: 2419, 3: 2413, 1: 2367, 0: 1}) damage increases [10, 11] losses 5 replayed False
+baseline 20261224 Counter({2: 4381, 3: 2416, 1: 402, 0: 1}) damage increases [11, 5] losses 4 replayed False
+baseline 20261225 Counter({2: 3242, 3: 2355, 1: 1603}) damage increases [8, 7] losses 3 replayed False
+baseline 20261226 Counter({3: 3833, 1: 1963, 2: 1404}) damage increases [10, 15] losses 4 replayed False
+baseline 20261227 Counter({2: 2709, 3: 2502, 1: 1988, 0: 1}) damage increases [8, 16] losses 6 replayed False
+baseline 20261228 Counter({2: 2776, 1: 2681, 3: 1742, 0: 1}) damage increases [5, 14] losses 7 replayed False
+baseline 20261229 Counter({2: 3223, 3: 2203, 1: 1773, 0: 1}) damage increases [9, 11] losses 5 replayed False
+baseline 20261230 Counter({3: 4799, 2: 1411, 1: 990}) damage increases [5, 12] losses 2 replayed False
+baseline 20261231 Counter({2: 3776, 1: 1926, 3: 1498}) damage increases [11, 14] losses 4 replayed False
+baseline 20261232 Counter({2: 3707, 3: 2306, 1: 1185, 0: 2}) damage increases [11, 14] losses 8 replayed False
+baseline 20261233 Counter({3: 3023, 2: 2542, 1: 1634, 0: 1}) damage increases [8, 21] losses 4 replayed False
+final 20261213 Counter({3: 7200}) damage increases [4, 0] losses 0 replayed True
+final 20261214 Counter({3: 7200}) damage increases [2, 0] losses 0 replayed True
+final 20261215 Counter({3: 7200}) damage increases [3, 0] losses 0 replayed True
+final 20261216 Counter({3: 7200}) damage increases [0, 3] losses 0 replayed True
+final 20261217 Counter({3: 7200}) damage increases [0, 1] losses 0 replayed True
+final 20261218 Counter({3: 7200}) damage increases [0, 0] losses 0 replayed True
+final 20261219 Counter({3: 7200}) damage increases [3, 1] losses 0 replayed True
+final 20261220 Counter({3: 7200}) damage increases [0, 0] losses 0 replayed True
+final 20261221 Counter({3: 7200}) damage increases [3, 0] losses 0 replayed True
+final 20261222 Counter({3: 7200}) damage increases [1, 0] losses 0 replayed True
+final 20261223 Counter({3: 7200}) damage increases [2, 0] losses 0 replayed True
+final 20261224 Counter({3: 7200}) damage increases [0, 0] losses 0 replayed True
+final 20261225 Counter({3: 7200}) damage increases [4, 1] losses 0 replayed True
+final 20261226 Counter({3: 7200}) damage increases [0, 3] losses 0 replayed True
+final 20261227 Counter({3: 7200}) damage increases [1, 0] losses 0 replayed True
+final 20261228 Counter({3: 7200}) damage increases [0, 0] losses 0 replayed True
+final 20261229 Counter({3: 7200}) damage increases [2, 5] losses 0 replayed True
+final 20261230 Counter({3: 7200}) damage increases [1, 0] losses 0 replayed True
+final 20261231 Counter({3: 7200}) damage increases [3, 0] losses 0 replayed True
+final 20261232 Counter({3: 7200}) damage increases [2, 0] losses 0 replayed True
+final 20261233 Counter({3: 7200}) damage increases [0, 0] losses 0 replayed True
+untouched {'stock_values': Counter({3: 70490, 2: 53567, 1: 27124, 0: 19}), 'observations': 151200, 'rematches': 19, 'damage_increases': [190, 256], 'losses': 106, 'walkoffs': 70, 'replay_rows': 0}
+fixed {'stock_values': Counter({3: 151200}), 'observations': 151200, 'rematches': 0, 'damage_increases': [31, 14], 'losses': 0, 'walkoffs': 0, 'replay_rows': 75600}

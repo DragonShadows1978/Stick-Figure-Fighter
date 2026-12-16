@@ -1,0 +1,682 @@
+............................................F.....F..................... [ 52%]
+........................................................FFFFFFFFF        [100%]
+=================================== FAILURES ===================================
+______ test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press ______
+
+    def test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press():
+>       with match() as (screen, game):
+
+tests/test_ps1.py:276: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+tests/test_ps1.py:184: in match
+    game = StickFighterGame(display_name=':2', skip_menus=True, p1_character='RUSH',
+main.py:101: in __init__
+    self.renderer = X11Renderer(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x7211ae7a3320>, width = None
+height = None, display_name = ':2', title = 'Stick Figure Fighter'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :2
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+transport: X11 :2
+_________________ test_command_line_renderer[args2-procedural] _________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x72118ce17050>
+args = ['--procedural'], expected = 'procedural'
+
+    @pytest.mark.parametrize('args,expected', [
+        ([], 'rig'), (['--sprites'], 'sprites'), (['--procedural'], 'procedural'), (['--use-sprites'], 'sprites')
+    ])
+    def test_command_line_renderer(monkeypatch, args, expected):
+        paints = []
+        presents = []
+        for parent, name, kind in ((FighterArt, 'draw', 'rig'), (Pose, 'draw', 'sprites'),
+                                   (renderer, 'get_pose_for_state', 'procedural')):
+            def observe(*a, func=getattr(parent, name), path=kind, **kw):
+                paints.append(path)
+                return func(*a, **kw)
+            monkeypatch.setattr(parent, name, observe)
+        flip = renderer.X11Renderer.flip
+        with display() as screen:
+            def present(r):
+                flip(r)
+                presents.append(mode(r))
+                assert np.array_equal(screen.front(r)[...,:3], r.canvas.pixels[...,:3])
+            monkeypatch.setattr(renderer.X11Renderer, 'flip', present)
+            monkeypatch.setattr(sys, 'argv', ['main.py', '--quick', '--p1', 'RUSH', '--p2', 'ZONE',
+                                             '--max-frames', '1', *args])
+>           main.main()
+
+tests/test_ps3.py:43: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+main.py:1730: in main
+    game = StickFighterGame(
+main.py:101: in __init__
+    self.renderer = X11Renderer(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x72118ce10ce0>, width = None
+height = None, display_name = ':2', title = 'Stick Figure Fighter'
+use_sprites = False
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :2
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+Display X11 :2
+__________________________ test_projectile_rendering ___________________________
+
+    def test_projectile_rendering():
+        """Test projectile rendering with trails."""
+        print("\n=== Test 1: Projectile Rendering ===")
+    
+        # Use ZONE (has projectiles) vs FLEX
+        game_state = create_game("final_destination", "ZONE", "FLEX")
+>       renderer = X11Renderer(display_name=":99", title="Projectile Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x7211ae7da750>, width = None
+height = None, display_name = ':99', title = 'Projectile Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 1: Projectile Rendering ===
+_______________________________ test_hit_effects _______________________________
+
+    def test_hit_effects():
+        """Test hit sparks and damage flash."""
+        print("\n=== Test 2: Hit Effects (Sparks, Shake, Flash) ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+>       renderer = X11Renderer(display_name=":99", title="Hit Effects Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x7211ae7d8bc0>, width = None
+height = None, display_name = ':99', title = 'Hit Effects Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 2: Hit Effects (Sparks, Shake, Flash) ===
+__________________________ test_shield_visualization ___________________________
+
+    def test_shield_visualization():
+        """Test shield bubble with shrink and crack effects."""
+        print("\n=== Test 3: Shield Visualization ===")
+    
+        game_state = create_game("final_destination", "GRAB", "FLEX")
+>       renderer = X11Renderer(display_name=":99", title="Shield Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:160: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x7211ae7db290>, width = None
+height = None, display_name = ':99', title = 'Shield Test', use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 3: Shield Visualization ===
+____________________________ test_dodge_afterimages ____________________________
+
+    def test_dodge_afterimages():
+        """Test dodge afterimage effects."""
+        print("\n=== Test 4: Dodge Afterimages ===")
+    
+        game_state = create_game("final_destination", "RUSH", "FLEX")
+>       renderer = X11Renderer(display_name=":99", title="Dodge Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:213: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x72118ce1f230>, width = None
+height = None, display_name = ':99', title = 'Dodge Test', use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 4: Dodge Afterimages ===
+____________________________ test_counter_reflector ____________________________
+
+    def test_counter_reflector():
+        """Test counter and reflector visual effects."""
+        print("\n=== Test 5: Counter & Reflector Effects ===")
+    
+        game_state = create_game("final_destination", "RUSH", "FLEX")
+>       renderer = X11Renderer(display_name=":99", title="Counter/Reflector Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:273: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x7211ae7d8b60>, width = None
+height = None, display_name = ':99', title = 'Counter/Reflector Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 5: Counter & Reflector Effects ===
+_______________________________ test_super_armor _______________________________
+
+    def test_super_armor():
+        """Test super armor glow effect."""
+        print("\n=== Test 6: Super Armor Glow ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+>       renderer = X11Renderer(display_name=":99", title="Super Armor Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:336: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x7211ae7d9d30>, width = None
+height = None, display_name = ':99', title = 'Super Armor Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 6: Super Armor Glow ===
+____________________________ test_knockback_trails _____________________________
+
+    def test_knockback_trails():
+        """Test knockback trail effects during hitstun."""
+        print("\n=== Test 7: Knockback Trails ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+>       renderer = X11Renderer(display_name=":99", title="Knockback Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:381: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x72118ce1d3a0>, width = None
+height = None, display_name = ':99', title = 'Knockback Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 7: Knockback Trails ===
+______________________________ test_landing_dust _______________________________
+
+    def test_landing_dust():
+        """Test landing dust particle effects."""
+        print("\n=== Test 8: Landing Dust ===")
+    
+        game_state = create_game("final_destination", "FLEX", "RUSH")
+>       renderer = X11Renderer(display_name=":99", title="Landing Dust Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:440: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x72118ce1c650>, width = None
+height = None, display_name = ':99', title = 'Landing Dust Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 8: Landing Dust ===
+_____________________________ test_visual_effects ______________________________
+
+    def test_visual_effects():
+        """Run visual effects test."""
+        print("=== Visual Effects Test ===\n")
+    
+        # Create game with ZONE (has projectiles) vs RUSH (has counter)
+        game_state = create_game("battlefield", "ZONE", "RUSH")
+    
+        # Create renderer
+>       renderer = X11Renderer(display_name=":99", title="Visual Effects Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_visual_effects.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <renderer.X11Renderer object at 0x72118ce1d070>, width = None
+height = None, display_name = ':99', title = 'Visual Effects Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+>           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+=== Visual Effects Test ===
+
+=============================== warnings summary ===============================
+tests/test_cycle13_functional.py:34
+  /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2/tests/test_cycle13_functional.py:34: PytestCollectionWarning: cannot collect test class 'TestResult' because it has a __init__ constructor (from: tests/test_cycle13_functional.py)
+    @dataclass
+
+tests/test_adversarial_properties.py::test_extreme_positions
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_extreme_positions returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_extreme_velocities
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_extreme_velocities returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_extreme_damage
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_extreme_damage returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_rapid_state_changes
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_rapid_state_changes returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_simultaneous_attacks
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_simultaneous_attacks returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_stock_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_stock_edge_cases returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_character_combos
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_character_combos returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_long_match
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_long_match returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_projectile_stress
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_projectile_stress returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_menu_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_menu_edge_cases returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_frame_advantage_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_frame_advantage_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_hit_spark_color_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_hit_spark_color_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_gamepad_rumble_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_gamepad_rumble_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_crowd_sounds_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_crowd_sounds_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_training_mode_integration_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_training_mode_integration_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_game_engine
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_game_engine returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_characters
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_characters returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_menu_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_menu_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_audio_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_audio_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_training_mode
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_training_mode returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_replay_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_replay_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_visual_effects
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_visual_effects returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_settings_persistence
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_settings_persistence returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_gamepad_support
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_gamepad_support returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_stage_features
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_stage_features returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_cycle19_stock_icons
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_cycle19_stock_icons returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_cycle19_pause_menu
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_cycle19_pause_menu returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_combat_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_combat_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_defensive_mechanics
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_defensive_mechanics returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_projectile_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_projectile_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_ml_interface
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_ml_interface returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_input_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_input_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_combo_counter
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_combo_counter returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_character_stats
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_character_stats returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_character_attacks
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_character_attacks returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_game_creation
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_game_creation returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_headless_match
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_headless_match returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_character_attack_data_used
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_character_attack_data_used returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_special_moves
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_special_moves returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_projectile_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_projectile_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_shield_mechanics
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_shield_mechanics returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_dodge_mechanics
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_dodge_mechanics returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_counter_mechanic
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_counter_mechanic returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_reflector_mechanic
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_reflector_mechanic returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_super_armor
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_super_armor returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_ps1.py::test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press
+FAILED tests/test_ps3.py::test_command_line_renderer[args2-procedural] - Runt...
+FAILED test_effects_comprehensive.py::test_projectile_rendering - RuntimeErro...
+FAILED test_effects_comprehensive.py::test_hit_effects - RuntimeError: Cannot...
+FAILED test_effects_comprehensive.py::test_shield_visualization - RuntimeErro...
+FAILED test_effects_comprehensive.py::test_dodge_afterimages - RuntimeError: ...
+FAILED test_effects_comprehensive.py::test_counter_reflector - RuntimeError: ...
+FAILED test_effects_comprehensive.py::test_super_armor - RuntimeError: Cannot...
+FAILED test_effects_comprehensive.py::test_knockback_trails - RuntimeError: C...
+FAILED test_effects_comprehensive.py::test_landing_dust - RuntimeError: Canno...
+FAILED test_visual_effects.py::test_visual_effects - RuntimeError: Cannot ope...
+11 failed, 126 passed, 46 warnings in 24.68s
+rc=1

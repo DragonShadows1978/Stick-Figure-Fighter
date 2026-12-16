@@ -1,0 +1,2473 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="68" skipped="0" tests="76" time="0.792" timestamp="2026-12-14T16:06:32.556960-05:00" hostname="MilleniumFalcon"><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB--1-CharacterType.RUSH]" time="0.002"><failure message="assert -3.4 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.4&#10;  Expected: -2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0635c0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0635f0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.4 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.4
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.38 == -2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.38&#10;  Expected: -2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b066210&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b066bd0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.38 == -2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.38
+E         Expected: -2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB--1-CharacterType.GRAB]" time="0.001"><failure message="assert -1.87 == -1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -1.87&#10;  Expected: -1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b065df0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b065e50&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -1.87 == -1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -1.87
+E         Expected: -1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB--1-CharacterType.FLEX]" time="0.001"><failure message="assert -2.55 == -2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.55&#10;  Expected: -2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b067890&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0678f0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.55 == -2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.55
+E         Expected: -2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB-1-CharacterType.RUSH]" time="0.001"><failure message="assert 3.4 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.4&#10;  Expected: 2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0dcef0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dcf20&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.4 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.4
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.38 == 2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.38&#10;  Expected: 2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0ddd00&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0ddd30&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.38 == 2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.38
+E         Expected: 2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB-1-CharacterType.GRAB]" time="0.001"><failure message="assert 1.87 == 1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 1.87&#10;  Expected: 1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0debd0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dec30&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 1.87 == 1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 1.87
+E         Expected: 1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.JAB-1-CharacterType.FLEX]" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1, move = &lt;AttackType.JAB: 2&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0dfbc0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dfc50&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT--1-CharacterType.RUSH]" time="0.001"><failure message="assert -4.0 == -3.4 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -4.0&#10;  Expected: -3.4 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b8920&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b8950&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -4.0 == -3.4 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -4.0
+E         Expected: -3.4 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.8 == -2.38 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.8&#10;  Expected: -2.38 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b97c0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b97f0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.8 == -2.38 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.8
+E         Expected: -2.38 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT--1-CharacterType.GRAB]" time="0.001"><failure message="assert -2.2 == -1.87 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.2&#10;  Expected: -1.87 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0ba8a0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0ba900&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.2 == -1.87 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.2
+E         Expected: -1.87 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT--1-CharacterType.FLEX]" time="0.001"><failure message="assert -3.0 == -2.55 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.0&#10;  Expected: -2.55 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0df170&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0df1a0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.0 == -2.55 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.0
+E         Expected: -2.55 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT-1-CharacterType.RUSH]" time="0.001"><failure message="assert 4.0 == 3.4 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 4.0&#10;  Expected: 3.4 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0de000&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0ddfd0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 4.0 == 3.4 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 4.0
+E         Expected: 3.4 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.8 == 2.38 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.8&#10;  Expected: 2.38 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0dc800&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dc830&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.8 == 2.38 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.8
+E         Expected: 2.38 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT-1-CharacterType.GRAB]" time="0.001"><failure message="assert 2.2 == 1.87 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.2&#10;  Expected: 1.87 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b067440&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0675c0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.2 == 1.87 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.2
+E         Expected: 1.87 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.FORWARD_TILT-1-CharacterType.FLEX]" time="0.001"><failure message="assert 3.0 == 2.55 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.0&#10;  Expected: 2.55 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1, move = &lt;AttackType.FORWARD_TILT: 3&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0660f0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b064380&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.0 == 2.55 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.0
+E         Expected: 2.55 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT--1-CharacterType.RUSH]" time="0.001"><failure message="assert -3.4 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.4&#10;  Expected: -2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0bba10&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b9e80&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.4 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.4
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.38 == -2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.38&#10;  Expected: -2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b9bb0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b9f10&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.38 == -2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.38
+E         Expected: -2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT--1-CharacterType.GRAB]" time="0.001"><failure message="assert -1.87 == -1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -1.87&#10;  Expected: -1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0bb4d0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0bb500&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -1.87 == -1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -1.87
+E         Expected: -1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT--1-CharacterType.FLEX]" time="0.001"><failure message="assert -2.55 == -2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.55&#10;  Expected: -2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af94320&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af94380&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.55 == -2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.55
+E         Expected: -2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT-1-CharacterType.RUSH]" time="0.001"><failure message="assert 3.4 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.4&#10;  Expected: 2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af953a0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af953d0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.4 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.4
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.38 == 2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.38&#10;  Expected: 2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af96540&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af96570&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.38 == 2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.38
+E         Expected: 2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT-1-CharacterType.GRAB]" time="0.001"><failure message="assert 1.87 == 1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 1.87&#10;  Expected: 1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af977d0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af97800&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 1.87 == 1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 1.87
+E         Expected: 1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_TILT-1-CharacterType.FLEX]" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1, move = &lt;AttackType.UP_TILT: 4&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af962d0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af96330&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT--1-CharacterType.RUSH]" time="0.001"><failure message="assert -3.4 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.4&#10;  Expected: -2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af95340&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af955e0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.4 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.4
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.38 == -2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.38&#10;  Expected: -2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0bbd40&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0bbda0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.38 == -2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.38
+E         Expected: -2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT--1-CharacterType.GRAB]" time="0.001"><failure message="assert -1.87 == -1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -1.87&#10;  Expected: -1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b9640&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b95e0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -1.87 == -1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -1.87
+E         Expected: -1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT--1-CharacterType.FLEX]" time="0.001"><failure message="assert -2.55 == -2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.55&#10;  Expected: -2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b2a3f50&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b1e2d20&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.55 == -2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.55
+E         Expected: -2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT-1-CharacterType.RUSH]" time="0.001"><failure message="assert 3.4 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.4&#10;  Expected: 2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0649e0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b064950&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.4 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.4
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.38 == 2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.38&#10;  Expected: 2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0dfe00&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dd2e0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.38 == 2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.38
+E         Expected: 2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT-1-CharacterType.GRAB]" time="0.001"><failure message="assert 1.87 == 1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 1.87&#10;  Expected: 1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0dda00&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dd8b0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 1.87 == 1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 1.87
+E         Expected: 1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_TILT-1-CharacterType.FLEX]" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1, move = &lt;AttackType.DOWN_TILT: 5&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8cf80&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8d700&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL--1-CharacterType.RUSH]" time="0.001"><failure message="assert -3.4 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.4&#10;  Expected: -2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8c950&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8c980&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.4 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.4
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.38 == -2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.38&#10;  Expected: -2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8ddc0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8de20&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.38 == -2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.38
+E         Expected: -2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL--1-CharacterType.GRAB]" time="0.001"><failure message="assert -1.87 == -1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -1.87&#10;  Expected: -1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8f380&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8f3b0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -1.87 == -1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -1.87
+E         Expected: -1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL--1-CharacterType.FLEX]" time="0.001"><failure message="assert -2.55 == -2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.55&#10;  Expected: -2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0dd340&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0ddb20&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.55 == -2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.55
+E         Expected: -2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL-1-CharacterType.RUSH]" time="0.001"><failure message="assert 3.4 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.4&#10;  Expected: 2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b03a3c0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b039eb0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.4 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.4
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.38 == 2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.38&#10;  Expected: 2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b065520&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b064440&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.38 == 2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.38
+E         Expected: 2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL-1-CharacterType.GRAB]" time="0.001"><failure message="assert 1.87 == 1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 1.87&#10;  Expected: 1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b95e0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b8b60&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 1.87 == 1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 1.87
+E         Expected: 1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.NEUTRAL_SPECIAL-1-CharacterType.FLEX]" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1
+move = &lt;AttackType.NEUTRAL_SPECIAL: 14&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b81a0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0bb800&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL--1-CharacterType.RUSH]" time="0.001"><failure message="assert -3.4 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.4&#10;  Expected: -2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af96d50&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af96b40&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.4 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.4
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.38 == -2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.38&#10;  Expected: -2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8eea0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8f860&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.38 == -2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.38
+E         Expected: -2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL--1-CharacterType.GRAB]" time="0.001"><failure message="assert -1.87 == -1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -1.87&#10;  Expected: -1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8d1c0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8d1f0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -1.87 == -1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -1.87
+E         Expected: -1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL--1-CharacterType.FLEX]" time="0.001"><failure message="assert -2.55 == -2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.55&#10;  Expected: -2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8fec0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8fef0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.55 == -2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.55
+E         Expected: -2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL-1-CharacterType.RUSH]" time="0.001"><failure message="assert 3.4 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.4&#10;  Expected: 2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af30d70&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af30da0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.4 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.4
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.38 == 2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.38&#10;  Expected: 2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af31d90&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af31dc0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.38 == 2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.38
+E         Expected: 2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL-1-CharacterType.GRAB]" time="0.001"><failure message="assert 1.87 == 1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 1.87&#10;  Expected: 1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af32f30&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af32f60&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 1.87 == 1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 1.87
+E         Expected: 1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.UP_SPECIAL-1-CharacterType.FLEX]" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1, move = &lt;AttackType.UP_SPECIAL: 16&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8c980&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8d280&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL--1-CharacterType.RUSH]" time="0.001"><failure message="assert -3.4 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.4&#10;  Expected: -2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8cd10&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8f200&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.4 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.4
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL--1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.38 == -2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.38&#10;  Expected: -2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af94d70&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af96240&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.38 == -2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.38
+E         Expected: -2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL--1-CharacterType.GRAB]" time="0.001"><failure message="assert -1.87 == -1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -1.87&#10;  Expected: -1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0bb140&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b8710&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -1.87 == -1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -1.87
+E         Expected: -1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL--1-CharacterType.FLEX]" time="0.001"><failure message="assert -2.55 == -2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.55&#10;  Expected: -2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b039460&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b039d00&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.55 == -2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.55
+E         Expected: -2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL-1-CharacterType.RUSH]" time="0.001"><failure message="assert 3.4 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.4&#10;  Expected: 2.8899999999999997 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0658e0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b064950&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.4 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.4
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL-1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.38 == 2.0229999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.38&#10;  Expected: 2.0229999999999997 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0ddaf0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0dd460&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.38 == 2.0229999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.38
+E         Expected: 2.0229999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL-1-CharacterType.GRAB]" time="0.001"><failure message="assert 1.87 == 1.5895000000000001 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 1.87&#10;  Expected: 1.5895000000000001 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af31df0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af32180&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 1.87 == 1.5895000000000001 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 1.87
+E         Expected: 1.5895000000000001 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_walk_into_move[AttackType.DOWN_SPECIAL-1-CharacterType.FLEX]" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1, move = &lt;AttackType.DOWN_SPECIAL: 17&gt;
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    @pytest.mark.parametrize('move', [
+        AttackType.JAB, AttackType.FORWARD_TILT, AttackType.UP_TILT, AttackType.DOWN_TILT,
+        AttackType.NEUTRAL_SPECIAL, AttackType.UP_SPECIAL, AttackType.DOWN_SPECIAL,
+    ])
+    def test_walk_into_move(char, sign, move):
+        loop, f = walking(char, sign)
+        attack = f.get_attack_data(move)
+        special = move.name.endswith('_SPECIAL')
+        f.input = InputState(attack=not special, special=special, up=move.name.startswith('UP_'),
+                             down=move.name.startswith('DOWN_'), right=move is AttackType.FORWARD_TILT and sign &gt; 0,
+                             left=move is AttackType.FORWARD_TILT and sign &lt; 0)
+        for frame in range(attack.total_frames):
+&gt;           decay_step(loop, f)
+
+tests/test_ps5_pt.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af304a0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af304d0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[-1-CharacterType.RUSH]" time="0.001"><failure message="assert -4.0 == -3.4 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -4.0&#10;  Expected: -3.4 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = -1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5ae08170&gt;
+f = &lt;game_engine.Fighter object at 0x72af5ae081a0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -4.0 == -3.4 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -4.0
+E         Expected: -3.4 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[-1-CharacterType.ZONE]" time="0.001"><failure message="assert -2.8 == -2.38 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.8&#10;  Expected: -2.38 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = -1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5ae09250&gt;
+f = &lt;game_engine.Fighter object at 0x72af5ae092b0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.8 == -2.38 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.8
+E         Expected: -2.38 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[-1-CharacterType.GRAB]" time="0.001"><failure message="assert -2.2 == -1.87 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -2.2&#10;  Expected: -1.87 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = -1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5ae0a420&gt;
+f = &lt;game_engine.Fighter object at 0x72af5ae0a450&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -2.2 == -1.87 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -2.2
+E         Expected: -1.87 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[-1-CharacterType.FLEX]" time="0.001"><failure message="assert -3.0 == -2.55 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -3.0&#10;  Expected: -2.55 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = -1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af30ad0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af30650&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -3.0 == -2.55 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -3.0
+E         Expected: -2.55 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[1-CharacterType.RUSH]" time="0.001"><failure message="assert 4.0 == 3.4 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 4.0&#10;  Expected: 3.4 ± 1.0e-09">char = &lt;CharacterType.RUSH: 1&gt;, sign = 1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af31af0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af324e0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 4.0 == 3.4 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 4.0
+E         Expected: 3.4 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[1-CharacterType.ZONE]" time="0.001"><failure message="assert 2.8 == 2.38 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.8&#10;  Expected: 2.38 ± 1.0e-09">char = &lt;CharacterType.ZONE: 2&gt;, sign = 1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0394f0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b03a570&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.8 == 2.38 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.8
+E         Expected: 2.38 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[1-CharacterType.GRAB]" time="0.001"><failure message="assert 2.2 == 1.87 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.2&#10;  Expected: 1.87 ± 1.0e-09">char = &lt;CharacterType.GRAB: 3&gt;, sign = 1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b065bb0&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0656d0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.2 == 1.87 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.2
+E         Expected: 1.87 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_smash_data_in_attack_state[1-CharacterType.FLEX]" time="0.001"><failure message="assert 3.0 == 2.55 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 3.0&#10;  Expected: 2.55 ± 1.0e-09">char = &lt;CharacterType.FLEX: 4&gt;, sign = 1
+
+    @pytest.mark.parametrize('char', list(CharacterType))
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_smash_data_in_attack_state(char, sign):
+        for move in (AttackType.FORWARD_SMASH, AttackType.UP_SMASH, AttackType.DOWN_SMASH):
+            loop, f = walking(char, sign)
+            attack = f.get_attack_data(move)
+            f.input = InputState()
+            f.state = FighterState.ATTACKING
+            f.current_attack = attack
+            for frame in range(1, attack.total_frames + 1):
+&gt;               decay_step(loop, f)
+
+tests/test_ps5_pt.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5b0b8b60&gt;
+f = &lt;game_engine.Fighter object at 0x72af5b0b95b0&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 3.0 == 2.55 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 3.0
+E         Expected: 2.55 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[-1-CharacterType.RUSH]" time="0.002" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[-1-CharacterType.ZONE]" time="0.003" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[-1-CharacterType.GRAB]" time="0.003" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[-1-CharacterType.FLEX]" time="0.002" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[1-CharacterType.RUSH]" time="0.002" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[1-CharacterType.ZONE]" time="0.003" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[1-CharacterType.GRAB]" time="0.003" /><testcase classname="tests.test_ps5_pt" name="test_explicit_ground_speeds[1-CharacterType.FLEX]" time="0.002" /><testcase classname="tests.test_ps5_pt" name="test_cutoff_and_directional_entry[-1]" time="0.001"><failure message="assert 4.0 == -2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 4.0&#10;  Expected: -2.8899999999999997 ± 1.0e-09">sign = -1
+
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_cutoff_and_directional_entry(sign):
+        loop, f = walking(CharacterType.RUSH, sign)
+        f.input = InputState()
+        assert loop.step() and f.velocity.x == sign * f.stats.walk_speed * CONFIG.friction
+        f.input = InputState(attack=True, right=sign &lt; 0, left=sign &gt; 0)
+&gt;       decay_step(loop, f)
+
+tests/test_ps5_pt.py:93: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8fd70&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8e330&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 4.0 == -2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 4.0
+E         Expected: -2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_cutoff_and_directional_entry[1]" time="0.001"><failure message="assert -4.0 == 2.8899999999999997 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: -4.0&#10;  Expected: 2.8899999999999997 ± 1.0e-09">sign = 1
+
+    @pytest.mark.parametrize('sign', [-1, 1])
+    def test_cutoff_and_directional_entry(sign):
+        loop, f = walking(CharacterType.RUSH, sign)
+        f.input = InputState()
+        assert loop.step() and f.velocity.x == sign * f.stats.walk_speed * CONFIG.friction
+        f.input = InputState(attack=True, right=sign &lt; 0, left=sign &gt; 0)
+&gt;       decay_step(loop, f)
+
+tests/test_ps5_pt.py:93: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5af8c680&gt;
+f = &lt;game_engine.Fighter object at 0x72af5af8ff50&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert -4.0 == 2.8899999999999997 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: -4.0
+E         Expected: 2.8899999999999997 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_freeze_does_not_consume_momentum" time="0.001"><failure message="assert 2.55 == 2.1675 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 2.55&#10;  Expected: 2.1675 ± 1.0e-09">def test_freeze_does_not_consume_momentum():
+        loop, f = walking(CharacterType.FLEX, 1)
+        f.input = InputState(attack=True)
+        decay_step(loop, f)
+        x, vx = f.position.x, f.velocity.x
+        loop.state.hit_freeze_frames = 2
+        for _ in range(2):
+            assert loop.step() and f.position.x == x and f.velocity.x == vx and f.attack_frame == 0
+&gt;       decay_step(loop, f)
+
+tests/test_ps5_pt.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5ae09640&gt;
+f = &lt;game_engine.Fighter object at 0x72af5ae09670&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 2.55 == 2.1675 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 2.55
+E         Expected: 2.1675 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase><testcase classname="tests.test_ps5_pt" name="test_air_attack_switches_friction_only_after_contact" time="0.002"><failure message="assert 0.5227845945638583 == 0.44436690537927953 ± 1.0e-09&#10;  &#10;  comparison failed&#10;  Obtained: 0.5227845945638583&#10;  Expected: 0.44436690537927953 ± 1.0e-09">def test_air_attack_switches_friction_only_after_contact():
+        loop, f = walking(CharacterType.ZONE, 1)
+        f.input = InputState(jump=True, right=True)
+        assert loop.step() and not f.grounded
+        f.input = InputState()
+        for _ in range(60):
+            if f.velocity.y &gt; 0 and f.position.y &gt;= 490:
+                break
+            assert loop.step() and not f.grounded
+        f.input = InputState(attack=True, right=True)
+        assert loop.step() and not f.grounded
+        assert f.current_attack.attack_type is AttackType.FORWARD_AIR
+        f.input = InputState()
+        for _ in range(10):
+            vx = f.velocity.x
+            assert loop.step()
+            assert f.velocity.x == pytest.approx(vx * CONFIG.air_friction, abs=1e-9)
+            if f.grounded:
+                break
+        assert f.grounded and f.current_attack is not None and f.velocity.x &gt; 0.1
+&gt;       decay_step(loop, f)
+
+tests/test_ps5_pt.py:134: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+loop = &lt;game_engine.GameLoop object at 0x72af5ae0af60&gt;
+f = &lt;game_engine.Fighter object at 0x72af5ae0af90&gt;
+
+    def decay_step(loop, f):
+        x = f.position.x
+        expected = f.velocity.x * CONFIG.friction
+        if abs(expected) &lt; 0.1:
+            expected = 0
+        assert loop.step() and f.grounded
+&gt;       assert f.velocity.x == pytest.approx(expected, abs=1e-9)
+E       assert 0.5227845945638583 == 0.44436690537927953 ± 1.0e-09
+E         
+E         comparison failed
+E         Obtained: 0.5227845945638583
+E         Expected: 0.44436690537927953 ± 1.0e-09
+
+tests/test_ps5_pt.py:28: AssertionError</failure></testcase></testsuite></testsuites>

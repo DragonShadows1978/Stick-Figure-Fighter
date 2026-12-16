@@ -1,0 +1,248 @@
+{
+  "transport": "X11 :2",
+  "injection": "XQueryKeymap",
+  "next_tick": 8,
+  "total": 8,
+  "cases": [
+    {
+      "pid": 0,
+      "key": "d",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "WALKING",
+          "dx": 4.0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "WALKING",
+          "dx": 8.0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "WALKING",
+          "dx": 12.0,
+          "dy": 0,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 0,
+      "key": "Space",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "JUMPING",
+          "dx": 0.0,
+          "dy": -13.899999999999977,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "JUMPING",
+          "dx": 0.0,
+          "dy": -27.19999999999999,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "JUMPING",
+          "dx": 0.0,
+          "dy": -39.89999999999998,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 0,
+      "key": "j",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "ATTACKING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "ATTACKING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "ATTACKING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 0,
+      "key": "k",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "SPECIAL",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "SPECIAL",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "SPECIAL",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 0,
+      "key": "l",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "SHIELDING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "SHIELDING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "SHIELDING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 1,
+      "key": "Left",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "WALKING",
+          "dx": -2.7999999999999545,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "WALKING",
+          "dx": -5.599999999999909,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "WALKING",
+          "dx": -8.399999999999864,
+          "dy": 0,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 1,
+      "key": "Return",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "JUMPING",
+          "dx": 0.0,
+          "dy": -12.399999999999977,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "JUMPING",
+          "dx": 0.0,
+          "dy": -24.19999999999999,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "JUMPING",
+          "dx": 0.0,
+          "dy": -35.39999999999998,
+          "input": true
+        }
+      ]
+    },
+    {
+      "pid": 1,
+      "key": "KP_1",
+      "press_after_frame": 1,
+      "action_tick": 1,
+      "polls": 3,
+      "observed": [
+        {
+          "frame": 2,
+          "state": "ATTACKING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 3,
+          "state": "ATTACKING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        },
+        {
+          "frame": 4,
+          "state": "ATTACKING",
+          "dx": 0,
+          "dy": 0,
+          "input": true
+        }
+      ]
+    }
+  ]
+}

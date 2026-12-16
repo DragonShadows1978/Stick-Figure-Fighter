@@ -1,0 +1,14 @@
+# test_characters.py::test_headless_match
+Mon Dec 14 09:07:27 PM EST 2026
+ 21:07:27 up 64 days,  6:44,  1 user,  load average: 25.99, 25.34, 24.50
+.                                                                        [100%]
+=============================== warnings summary ===============================
+test_characters.py::test_headless_match
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_headless_match returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 1 warning in 1.82s
+rc=0

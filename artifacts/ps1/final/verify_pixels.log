@@ -1,0 +1,19 @@
+artifacts/ps1/baseline pairs 32 raw frames 352 mapped crops 512 verified game crops 704 mirrored reference pairs 352
+fighter deltas vs controls 1134 to 1364 lowest changed y Counter({553: 300, 551: 128, 548: 128, 549: 84, 531: 64})
+artifacts/ps1/final pairs 44 raw frames 352 mapped crops 704 verified game crops 704 mirrored reference pairs 352
+fighter deltas vs controls 2887 to 3488 lowest changed y Counter({551: 704})
+diagnostics only, expected facing dot not closer to eye ink than opposite []
+diagnostics only, sole probe same color as below deck []
+all reference tiles identical between arms
+artifacts/ps1/baseline run consecutive crops 28 distinct 28 states Counter({'WALKING': 28})
+artifacts/ps1/baseline jump consecutive crops 56 distinct 53 states Counter({'JUMPING': 49, 'LANDING': 5, 'IDLE': 2})
+artifacts/ps1/final run consecutive crops 28 distinct 28 states Counter({'WALKING': 28})
+artifacts/ps1/final jump consecutive crops 56 distinct 56 states Counter({'JUMPING': 49, 'LANDING': 5, 'IDLE': 2})
+all motion positions, velocities, states, tick order and crop coordinates identical
+artifacts/ps1/baseline combat PNGs 63 1280 x 720
+artifacts/ps1/baseline distinct stage PNGs 2 total PNGs 511
+artifacts/ps1/final combat PNGs 132 1280 x 720
+spark ticks [45, 46, 47, 48, 49, 50, 51, 52, 53] projectile ticks 40
+combat states Counter({'WALKING': 85, 'JUMPING': 44, 'SPECIAL': 38, 'ATTACKING': 28, 'IDLE': 25, 'DODGING': 25, 'FALLING': 16, 'HITSTUN': 3})
+artifacts/ps1/final distinct stage PNGs 2 total PNGs 580
+Pixel readback complete

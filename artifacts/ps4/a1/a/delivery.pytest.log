@@ -1,0 +1,44 @@
+Unchanged case tests/test_ps1.py::test_hit_flash_dodge_and_projectile_paths ec1d09c7da09303c244bd2b48217f521180027f0d63992af127a3a22efb38b04 {'game_engine.py': '97c6c6ea96a6c5a8c87e100106aa5f7273e07e9245e9fbe6c43f7c92265144d4', 'characters.py': 'a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20'}
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+F
+=================================== FAILURES ===================================
+__________________ test_hit_flash_dodge_and_projectile_paths ___________________
+
+    def test_hit_flash_dodge_and_projectile_paths():
+        with match() as (screen, game):
+            r = game.renderer
+            state = game.game_state
+            p1, p2 = state.fighters
+            events = set()
+            for i in range(115):
+                p1.input = InputState(right=i < 40, attack=i in (41, 69), jump=i == 88)
+                p2.input = InputState(left=i < 40, special=i == 92, shield=63 <= i <= 83)
+                game.game_loop.step()
+                game._on_render(state)
+                if any(effect.effect_type == EffectType.HIT_SPARK for effect in r.effects):
+                    events.add('spark')
+                if getattr(p2, '_damage_flash_frames', 0):
+                    events.add('flash')
+                if p2.state == FighterState.DODGING and p2.invincible_frames and r.fighter_afterimages.get(1):
+                    events.add('dodge')
+                if len(r.knockback_trails.get(1, ())) > 1:
+                    events.add('knockback')
+                if state.projectiles and r.projectile_trails:
+                    events.add('projectile')
+>           assert events == {'spark', 'flash', 'dodge', 'knockback', 'projectile'}
+E           AssertionError: assert {'flash', 'kn...ile', 'spark'} == {'dodge', 'fl...ile', 'spark'}
+E             
+E             Extra items in the right set:
+E             'dodge'
+E             Use -v to get more diff
+
+tests/test_ps1.py:255: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ps1.py::test_hit_flash_dodge_and_projectile_paths - Asserti...
+1 failed in 1.00s

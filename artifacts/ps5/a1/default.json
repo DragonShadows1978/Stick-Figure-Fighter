@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "default": "checkpoints/char_variety",
+  "shipping_eligible": false,
+  "reasons": {
+    "FLEX": {
+      "bar": 12,
+      "retrained_wins": 3,
+      "delta": -9,
+      "meets_bar": false
+    },
+    "RUSH": {
+      "bar": 17,
+      "retrained_wins": 26,
+      "delta": 9,
+      "meets_bar": true
+    },
+    "ZONE": {
+      "bar": 3,
+      "retrained_wins": null,
+      "delta": null,
+      "meets_bar": null
+    },
+    "GRAB": {
+      "bar": null,
+      "retrained_wins": null,
+      "delta": null,
+      "meets_bar": null
+    }
+  },
+  "flags": [
+    "(none)",
+    "--shipped"
+  ],
+  "matched_seeds_per_flag": 21,
+  "matched_rows_per_flag": 75600,
+  "policies": {
+    "checkpoints/char_variety/rush_policy.npz": "a016c833c87741bb373d1d87c77a30d45945cc011db955bcec85ee1e82e6feaf",
+    "checkpoints/char_variety/zone_policy.npz": "a07afb4b21b1b070ec9944561a8ac830c4f1055eba76241fc948a409ace83d38"
+  }
+}

@@ -1,0 +1,24 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+base {'sources': {'artifacts/ps4/baseline/pin_58d6505/game_engine.py': '2667a9da2a11312e2b7f0979a5f2abcd21fc6bd63cdbc12e63fcf8401af976fd', 'artifacts/ps4/baseline/pin_58d6505/characters.py': 'a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20'}, 'test_hash': 'ec1d09c7da09303c244bd2b48217f521180027f0d63992af127a3a22efb38b04', 'trace_file': '95680e1e7b3e8d8060d109348e499d1e436cb71a7c70c291d7bf9d74651d10a5', 'initial_y': [500, 500], 'result': 'PASS', 'events': ['dodge', 'flash', 'knockback', 'projectile', 'spark']}
+0 x 797.2 y 500 vy 0 grounded True shield False WALKING None 0 0
+44 x 679.1734576250018 y 500 vy -1.5295371636027895 grounded False shield False HITSTUN None 0 0
+47 x 687.266679822577 y 495.83480506194917 vy -1.859025132253715 grounded False shield False FALLING None 0 0
+58 x 714.5999787492901 y 514.9855286071584 vy 4.740974867746285 grounded False shield False FALLING None 0 0
+59 x 716.4027600895986 y 520.3265034749046 vy 5.340974867746285 grounded False shield False FALLING None 0 0
+60 x 718.1154023628916 y 526.2674783426509 vy 5.940974867746284 grounded False shield False FALLING None 0 0
+61 x 719.74241252252 y 532.8084532103971 vy 6.540974867746284 grounded False shield False FALLING None 0 0
+62 x 721.2880721741669 y 539.9494280781435 vy 7.140974867746284 grounded False shield False FALLING None 0 0
+63 x 722.7564488432315 y 510.0 vy 0 grounded True shield True DODGING AIR_DODGE 18 0
+64 x 724.2248255122961 y 510.0 vy 0 grounded True shield True DODGING AIR_DODGE 17 0
+65 x 725.6932021813607 y 510.0 vy 0 grounded True shield True DODGING AIR_DODGE 16 1
+66 x 727.1615788504253 y 510.0 vy 0 grounded True shield True DODGING AIR_DODGE 15 1
+83 x 752.1239822245232 y 510.0 vy 0 grounded True shield True DODGING AIR_DODGE 0 3
+84 x 753.5923588935877 y 510.0 vy 0 grounded True shield False DODGING AIR_DODGE 0 3
+88 x 759.2456090694864 y 510.0 vy 0 grounded True shield False IDLE AIR_DODGE 0 0
+92 x 762.6263063621957 y 510.0 vy 0 grounded True shield False SPECIAL AIR_DODGE 0 0

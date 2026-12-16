@@ -1,0 +1,9 @@
+# command: python3 -m pytest -q -p no:cacheprovider tests/test_ps3.py::test_command_line_renderer[args1-sprites]
+# cwd: /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps5ga2
+# DISPLAY=:2
+# start: 2026-12-14T22:03:15-05:00
+# loadavg before: (23.85498046875, 28.05078125, 30.822265625)
+# loadavg after: (23.7060546875, 27.9501953125, 30.7744140625)
+.                                                                        [100%]
+1 passed in 0.76s
+# exit code: 0

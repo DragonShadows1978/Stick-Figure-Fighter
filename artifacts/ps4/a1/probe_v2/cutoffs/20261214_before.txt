@@ -1,0 +1,3 @@
+fighter 0: grounded past an edge 0 ticks in 0 episodes; grounded off standing height 0 ticks
+fighter 1: grounded past an edge 0 ticks in 0 episodes; grounded off standing height 0 ticks
+ticks 221

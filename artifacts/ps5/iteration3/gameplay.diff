@@ -1,0 +1,130 @@
+--- 2ac8a88/game_engine.py
++++ PS5_PT/game_engine.py
+@@ -68,6 +68,10 @@
+     ENTERING = auto()
+ 
+ 
++# Prior art — SFF GameLoop (2026) attack states, PS5 P1 (2026) carry during these states.
++_ATTACK_STATES = (FighterState.ATTACKING, FighterState.SPECIAL, FighterState.COUNTER, FighterState.REFLECTING)
++
++
+ class AttackType(Enum):
+     """Types of attacks."""
+     NONE = auto()
+@@ -957,23 +961,29 @@
+         if fighter.grounded and not fighter.air_dodge_available:
+             fighter.air_dodge_available = True
+ 
+-        if fighter.state == FighterState.HITSTUN:
+-            self._update_hitstun(fighter)
+-        elif fighter.state == FighterState.ATTACKING:
++        # Prior art — SFF _update_normal (2026) friction, PS5 P1 (2026) attack carry.
++        # PSF (2023) Enum identity, unverified — lead to check "Python Enum members identity".
++        state = fighter.state
++        if fighter.grounded and fighter.velocity.x and state in _ATTACK_STATES:
++            attack = fighter.current_attack
++            if attack is not None and attack.attack_type is not AttackType.SIDE_SPECIAL:
++                fighter.velocity.x = self._ground_speed(fighter.velocity.x)
++
++        if state is FighterState.ATTACKING:
+             self._update_attack(fighter)
+-        elif fighter.state == FighterState.SPECIAL:
++        elif state is FighterState.SPECIAL:
+             self._update_special(fighter)
+-        elif fighter.state == FighterState.SHIELDING:
++        elif state is FighterState.HITSTUN:
++            self._update_hitstun(fighter)
++        elif state is FighterState.SHIELDING:
+             self._update_shielding(fighter)
+-        elif fighter.state == FighterState.DODGING:
++        elif state is FighterState.DODGING:
+             self._update_dodge(fighter)
+-        elif fighter.state == FighterState.COUNTER:
++        elif state is FighterState.COUNTER:
+             self._update_counter(fighter)
+-        elif fighter.state == FighterState.REFLECTING:
++        elif state is FighterState.REFLECTING:
+             self._update_reflector(fighter)
+-        elif fighter.state == FighterState.SHIELD_STUN:
+-            pass
+-        else:
++        elif state is not FighterState.SHIELD_STUN:
+             self._update_normal(fighter)
+ 
+         self._apply_physics(fighter)
+@@ -982,9 +992,15 @@
+ 
+         fighter.state_frame += 1
+ 
++    @staticmethod
++    def _ground_speed(vx: float) -> float:
++        vx *= CONFIG.friction
++        return 0 if abs(vx) < 0.1 else vx
++
+     def _update_normal(self, fighter: Fighter):
+         """Update fighter in normal (non-hitstun) state."""
+         inp = fighter.input
++        previous_vx = fighter.velocity.x
+ 
+         if inp.left and not inp.right:
+             if fighter.grounded:
+@@ -1006,13 +1022,10 @@
+                     fighter.stats.air_speed
+                 )
+             fighter.facing_right = True
+-        else:
+-            if fighter.grounded:
+-                fighter.velocity.x *= CONFIG.friction
+-                if abs(fighter.velocity.x) < 0.1:
+-                    fighter.velocity.x = 0
+-                    if fighter.state == FighterState.WALKING:
+-                        fighter.state = FighterState.IDLE
++        elif fighter.grounded:
++            fighter.velocity.x = self._ground_speed(previous_vx)
++            if fighter.velocity.x == 0 and fighter.state == FighterState.WALKING:
++                fighter.state = FighterState.IDLE
+ 
+         if inp.jump_pressed:
+             if fighter.grounded:
+@@ -1053,6 +1066,11 @@
+                 if fighter.air_dodge_available:
+                     self._start_dodge(fighter, DodgeType.AIR_DODGE)
+ 
++        if (fighter.grounded and previous_vx and inp.left != inp.right
++                and fighter.state in _ATTACK_STATES
++                and fighter.current_attack.attack_type is not AttackType.SIDE_SPECIAL):
++            fighter.velocity.x = self._ground_speed(previous_vx)
++
+     def _update_hitstun(self, fighter: Fighter):
+         """Update fighter in hitstun state."""
+ 
+@@ -1571,16 +1589,23 @@
+ 
+     def _handle_platform_collision(self, fighter: Fighter):
+         """Handle collision between fighter and platforms."""
++        # Prior art — SFF PS4 (2026) landing guard and support, Aho, Sethi & Ullman (1986) loop motion.
++        # Unverified — lead to check "Aho Sethi Ullman loop invariant code motion short circuit Boolean".
++        check_landing = not (fighter.velocity.y <= 0)
++        if not check_landing and not fighter.grounded:
++            return
++
+         hurtbox = fighter.get_hurtbox_aabb()
+         stage = self.state.stage
+         platforms = (stage.main_platform, *stage.platforms)
+-        for platform in platforms:
+-            self._check_platform_landing(fighter, platform, hurtbox)
++        if check_landing:
++            for platform in platforms:
++                self._check_platform_landing(fighter, platform, hurtbox)
+ 
+-        # Prior art — SFF PS4 plan and GameLoop landing (2026). PS4 adds support loss after movement.
+-        if fighter.grounded and not any(
+-            fighter.position.y == p.standing_y and p.overlaps_x(hurtbox) for p in platforms
+-        ):
++        if fighter.grounded:
++            for p in platforms:
++                if fighter.position.y == p.standing_y and p.overlaps_x(hurtbox):
++                    return
+             fighter.grounded = False
+             if fighter.state in (FighterState.IDLE, FighterState.WALKING,
+                                  FighterState.RUNNING, FighterState.LANDING):

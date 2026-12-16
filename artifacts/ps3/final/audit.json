@@ -1,0 +1,308 @@
+{
+  "sources": {
+    "baseline": 60,
+    "final": 63,
+    "changed": [
+      "art_surface.py",
+      "main.py",
+      "renderer.py"
+    ],
+    "added": [
+      "fighter_animation.py",
+      "fighter_art.py",
+      "tests/test_ps3.py"
+    ],
+    "lean": {
+      "art_surface.py": {
+        "parse_equal": true,
+        "comments": 7,
+        "one_line_docs": 1
+      },
+      "main.py": {
+        "parse_equal": true,
+        "comments": 8,
+        "one_line_docs": 47
+      },
+      "renderer.py": {
+        "parse_equal": true,
+        "comments": 8,
+        "one_line_docs": 58
+      },
+      "fighter_animation.py": {
+        "parse_equal": true,
+        "comments": 12,
+        "one_line_docs": 1
+      },
+      "fighter_art.py": {
+        "parse_equal": true,
+        "comments": 12,
+        "one_line_docs": 1
+      },
+      "tests/test_ps3.py": {
+        "parse_equal": true,
+        "comments": 6,
+        "one_line_docs": 1
+      }
+    }
+  },
+  "tests": {
+    "retained": 71,
+    "lost": [],
+    "new_passes": [
+      "tests/test_ps3.py::test_actual_attacks_blend_through_brief_idle[1]",
+      "tests/test_ps3.py::test_actual_attacks_blend_through_brief_idle[2]",
+      "tests/test_ps3.py::test_brief_idle_keeps_stride_and_continuous_blend[1]",
+      "tests/test_ps3.py::test_brief_idle_keeps_stride_and_continuous_blend[2]",
+      "tests/test_ps3.py::test_command_line_renderer[args0-rig]",
+      "tests/test_ps3.py::test_command_line_renderer[args1-sprites]",
+      "tests/test_ps3.py::test_command_line_renderer[args2-procedural]",
+      "tests/test_ps3.py::test_command_line_renderer[args3-sprites]",
+      "tests/test_ps3.py::test_established_stride_does_not_pull_the_body_backwards[FighterState.RUNNING]",
+      "tests/test_ps3.py::test_established_stride_does_not_pull_the_body_backwards[FighterState.WALKING]",
+      "tests/test_ps3.py::test_flashes_reach_peak_and_recover_without_disappearing",
+      "tests/test_ps3.py::test_freeze_motion_includes_entry_and_exit_on_ground_and_in_air",
+      "tests/test_ps3.py::test_ghost_pause_and_new_match_do_not_advance_or_leak_pose",
+      "tests/test_ps3.py::test_ground_contact_antialias_and_shadow_across_palettes",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-FLEX]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-GRAB]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-RUSH]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-ZONE]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-FLEX]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-GRAB]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-RUSH]",
+      "tests/test_ps3.py::test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-ZONE]",
+      "tests/test_ps3.py::test_rapid_retargets_cannot_extend_the_window_indefinitely",
+      "tests/test_ps3.py::test_strike_uses_the_immediately_preceding_pose_for_a_visible_smear",
+      "tests/test_ps3.py::test_turn_projection_is_continuous_visible_and_reversible"
+    ],
+    "same_failures": [
+      "test_effects_comprehensive.py::test_counter_reflector",
+      "test_effects_comprehensive.py::test_dodge_afterimages",
+      "test_effects_comprehensive.py::test_hit_effects",
+      "test_effects_comprehensive.py::test_knockback_trails",
+      "test_effects_comprehensive.py::test_landing_dust",
+      "test_effects_comprehensive.py::test_projectile_rendering",
+      "test_effects_comprehensive.py::test_shield_visualization",
+      "test_effects_comprehensive.py::test_super_armor",
+      "test_visual_effects.py::test_visual_effects"
+    ]
+  },
+  "trace": {
+    "verified_per_tick": 3600,
+    "trace_sha256": "89f6fd9cd85cc8c86d3b206687ff2db17c822e80cb39f0fc767ff5672f454fdb",
+    "draws_per_arm": 7200,
+    "actions_sha256": "c13d277d0e03c2dc843dd70c3f83aa318951ee929430bdcc0084d057152dcb1e",
+    "checkpoints": 49,
+    "ticks": 5880
+  },
+  "baseline": {
+    "pacing": {
+      "intervals": 3600,
+      "transport": "offscreen",
+      "replay_changes": 37,
+      "p50": 16.666033,
+      "p99": 17.695665190000003,
+      "over": 0
+    },
+    "motion": {
+      "state_move_changes": 662,
+      "changes_in_blend": 0,
+      "mean_max_joint_step": 67.01416205000372,
+      "peak": 96.51174117836433,
+      "reversals": 0,
+      "incomplete": 0,
+      "states": {
+        "ATTACKING": 6599,
+        "IDLE": 358,
+        "HITSTUN": 53,
+        "WALKING": 112,
+        "FALLING": 57,
+        "JUMPING": 20,
+        "LANDING": 1
+      },
+      "max_plant_px": 0.0,
+      "opacity_range": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "final": {
+    "pacing": {
+      "intervals": 3600,
+      "transport": "offscreen",
+      "replay_changes": 37,
+      "p50": 16.6773025,
+      "p99": 18.504441469999993,
+      "over": 0
+    },
+    "motion": {
+      "state_move_changes": 662,
+      "changes_in_blend": 662,
+      "mean_max_joint_step": 2.4235971708558157,
+      "peak": 35.743148336287156,
+      "reversals": 16,
+      "incomplete": 0,
+      "states": {
+        "ATTACKING": 6599,
+        "IDLE": 358,
+        "HITSTUN": 53,
+        "WALKING": 112,
+        "FALLING": 57,
+        "JUMPING": 20,
+        "LANDING": 1
+      },
+      "max_plant_px": 14.000418536406759,
+      "opacity_range": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "support": [
+    {
+      "character": "RUSH",
+      "state": "WALKING",
+      "direction": 1,
+      "slip_mean": 1.2102193030271557,
+      "slip_max": 7.422685323259429,
+      "nonreversing_peak_lower_bound": 7.422685323259429,
+      "lower_bound_tick": 17
+    },
+    {
+      "character": "RUSH",
+      "state": "WALKING",
+      "direction": -1,
+      "slip_mean": 1.210219303027161,
+      "slip_max": 7.422685323259429,
+      "nonreversing_peak_lower_bound": 7.422685323259429,
+      "lower_bound_tick": 17
+    },
+    {
+      "character": "RUSH",
+      "state": "RUNNING",
+      "direction": 1,
+      "slip_mean": 2.4201617982176282,
+      "slip_max": 9.509055459070282,
+      "nonreversing_peak_lower_bound": 9.509055459070282,
+      "lower_bound_tick": 9
+    },
+    {
+      "character": "RUSH",
+      "state": "RUNNING",
+      "direction": -1,
+      "slip_mean": 2.4201617982176384,
+      "slip_max": 9.509055459070282,
+      "nonreversing_peak_lower_bound": 9.509055459070282,
+      "lower_bound_tick": 9
+    },
+    {
+      "character": "ZONE",
+      "state": "WALKING",
+      "direction": 1,
+      "slip_mean": 1.2517562351792022,
+      "slip_max": 7.825069613899359,
+      "nonreversing_peak_lower_bound": 7.825069613899359,
+      "lower_bound_tick": 23
+    },
+    {
+      "character": "ZONE",
+      "state": "WALKING",
+      "direction": -1,
+      "slip_mean": 1.2517562351792315,
+      "slip_max": 7.825069613899359,
+      "nonreversing_peak_lower_bound": 7.825069613899359,
+      "lower_bound_tick": 23
+    },
+    {
+      "character": "ZONE",
+      "state": "RUNNING",
+      "direction": 1,
+      "slip_mean": 0.9601847082804612,
+      "slip_max": 6.017338969034995,
+      "nonreversing_peak_lower_bound": 6.017338969034995,
+      "lower_bound_tick": 52
+    },
+    {
+      "character": "ZONE",
+      "state": "RUNNING",
+      "direction": -1,
+      "slip_mean": 0.9601847082804638,
+      "slip_max": 6.017338969034881,
+      "nonreversing_peak_lower_bound": 6.017338969034881,
+      "lower_bound_tick": 52
+    },
+    {
+      "character": "GRAB",
+      "state": "WALKING",
+      "direction": 1,
+      "slip_mean": 1.10643628060018,
+      "slip_max": 6.297054523234806,
+      "nonreversing_peak_lower_bound": 6.297054523234806,
+      "lower_bound_tick": 29
+    },
+    {
+      "character": "GRAB",
+      "state": "WALKING",
+      "direction": -1,
+      "slip_mean": 1.1064362806001573,
+      "slip_max": 6.297054523234692,
+      "nonreversing_peak_lower_bound": 6.297054523234692,
+      "lower_bound_tick": 29
+    },
+    {
+      "character": "GRAB",
+      "state": "RUNNING",
+      "direction": 1,
+      "slip_mean": 1.550748376060154,
+      "slip_max": 9.571547459397038,
+      "nonreversing_peak_lower_bound": 9.571547459397038,
+      "lower_bound_tick": 15
+    },
+    {
+      "character": "GRAB",
+      "state": "RUNNING",
+      "direction": -1,
+      "slip_mean": 1.550748376060156,
+      "slip_max": 9.571547459397038,
+      "nonreversing_peak_lower_bound": 9.571547459397038,
+      "lower_bound_tick": 15
+    },
+    {
+      "character": "FLEX",
+      "state": "WALKING",
+      "direction": 1,
+      "slip_mean": 1.117288713210147,
+      "slip_max": 7.196578314671228,
+      "nonreversing_peak_lower_bound": 7.196578314671228,
+      "lower_bound_tick": 22
+    },
+    {
+      "character": "FLEX",
+      "state": "WALKING",
+      "direction": -1,
+      "slip_mean": 1.11728871321015,
+      "slip_max": 7.196578314671228,
+      "nonreversing_peak_lower_bound": 7.196578314671228,
+      "lower_bound_tick": 22
+    },
+    {
+      "character": "FLEX",
+      "state": "RUNNING",
+      "direction": 1,
+      "slip_mean": 0.9664671821702712,
+      "slip_max": 5.080787661778459,
+      "nonreversing_peak_lower_bound": 5.080787661778459,
+      "lower_bound_tick": 12
+    },
+    {
+      "character": "FLEX",
+      "state": "RUNNING",
+      "direction": -1,
+      "slip_mean": 0.9664671821702783,
+      "slip_max": 5.080787661778459,
+      "nonreversing_peak_lower_bound": 5.080787661778459,
+      "lower_bound_tick": 12
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+==================================== ERRORS ====================================
+____________________ ERROR collecting test_quick_effects.py ____________________
+ImportError while importing test module '/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/test_quick_effects.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test_quick_effects.py:12: in <module>
+    from vision_tool import capture_screen
+E   ModuleNotFoundError: No module named 'vision_tool'
+=========================== short test summary info ============================
+ERROR test_quick_effects.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.19s
+exit=2

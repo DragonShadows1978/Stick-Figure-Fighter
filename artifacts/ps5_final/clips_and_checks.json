@@ -1,0 +1,24 @@
+{
+  "clips": {
+    "match_seed20261213.mp4": {
+      "ps5_final": "207921ba6cbd328d59966ef3025ee0c177201975a52dc80bdc755cee9f35a74a",
+      "ps5g": "5b5ee44c17178ef9568e451ba626fabd612748b93ef9084ef246011abb5a8fca"
+    },
+    "walk_reel.mp4": {
+      "ps5_final": "d9ba011aedd6b5389a8480d1a445d16d324373cbecd34f21711360ef12a855ba",
+      "ps5g": "b87f2855f040ace3fa049b19a5eeb47ffa8e0cf46be1bebc5e1cd210486cfad7"
+    },
+    "walk_reel_quarter.mp4": {
+      "ps5_final": "4f35bd280de47561bffa0b042e83de12c4d8fc7340cdd2c323a6a875e8a98d2f",
+      "ps5g": "4536c31ba48007d312ea80bb314db52af8989b03899317ad6b4ab21c0212b8d0"
+    }
+  },
+  "build_checks": {
+    "current_match_frames_equal_to_ps5g_baseline": 3600,
+    "current_reel_frames_equal_to_ps5g_baseline_reel_v2": 2624,
+    "current_actions_sha256": "c882c0dc24e5657075388577c055b637ecdb5486b183e376ed81068fb1f6d972",
+    "ps5g_baseline_actions_sha256": "c882c0dc24e5657075388577c055b637ecdb5486b183e376ed81068fb1f6d972",
+    "merged_actions_sha256": "f8fbf100afb97f36b1b6b463a0654a0262ea88f5fbc19b5a0a0031c0b09be4a7",
+    "ps5g_final_actions_sha256": "c882c0dc24e5657075388577c055b637ecdb5486b183e376ed81068fb1f6d972"
+  }
+}

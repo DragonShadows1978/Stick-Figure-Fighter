@@ -1,0 +1,225 @@
+{
+  "ticks_before": 180,
+  "baseline": {
+    "seeds": [
+      {
+        "seed": 20261213,
+        "losses": 2,
+        "walkoffs": 1
+      },
+      {
+        "seed": 20261214,
+        "losses": 1,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261215,
+        "losses": 1,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261216,
+        "losses": 1,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261217,
+        "losses": 2,
+        "walkoffs": 1
+      },
+      {
+        "seed": 20261218,
+        "losses": 2,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261219,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261220,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261221,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261222,
+        "losses": 1,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261223,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261224,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261225,
+        "losses": 2,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261226,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261227,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261228,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261229,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261230,
+        "losses": 0,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261231,
+        "losses": 1,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261232,
+        "losses": 1,
+        "walkoffs": 0
+      },
+      {
+        "seed": 20261233,
+        "losses": 0,
+        "walkoffs": 0
+      }
+    ],
+    "losses": 14,
+    "walkoffs": 2
+  },
+  "final": {
+    "seeds": [
+      {
+        "seed": 20261213,
+        "losses": 11,
+        "walkoffs": 6
+      },
+      {
+        "seed": 20261214,
+        "losses": 6,
+        "walkoffs": 5
+      },
+      {
+        "seed": 20261215,
+        "losses": 6,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261216,
+        "losses": 5,
+        "walkoffs": 4
+      },
+      {
+        "seed": 20261217,
+        "losses": 5,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261218,
+        "losses": 4,
+        "walkoffs": 3
+      },
+      {
+        "seed": 20261219,
+        "losses": 6,
+        "walkoffs": 4
+      },
+      {
+        "seed": 20261220,
+        "losses": 4,
+        "walkoffs": 3
+      },
+      {
+        "seed": 20261221,
+        "losses": 4,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261222,
+        "losses": 3,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261223,
+        "losses": 5,
+        "walkoffs": 3
+      },
+      {
+        "seed": 20261224,
+        "losses": 4,
+        "walkoffs": 3
+      },
+      {
+        "seed": 20261225,
+        "losses": 3,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261226,
+        "losses": 4,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261227,
+        "losses": 6,
+        "walkoffs": 4
+      },
+      {
+        "seed": 20261228,
+        "losses": 7,
+        "walkoffs": 6
+      },
+      {
+        "seed": 20261229,
+        "losses": 5,
+        "walkoffs": 3
+      },
+      {
+        "seed": 20261230,
+        "losses": 2,
+        "walkoffs": 2
+      },
+      {
+        "seed": 20261231,
+        "losses": 4,
+        "walkoffs": 3
+      },
+      {
+        "seed": 20261232,
+        "losses": 8,
+        "walkoffs": 7
+      },
+      {
+        "seed": 20261233,
+        "losses": 4,
+        "walkoffs": 2
+      }
+    ],
+    "losses": 106,
+    "walkoffs": 70
+  }
+}

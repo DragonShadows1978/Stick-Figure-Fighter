@@ -1,0 +1,10 @@
+Mon Dec 14 02:28:01 UTC 2026
+OK 3 artifacts/ps1/baseline/harness.sha256
+OK 119 artifacts/ps1/lead/wt_inputs.sha256
+OK 357 artifacts/ps1/final/reference_sources.sha256
+OK 1159 artifacts/ps1/final/receipts.sha256
+OK 17 artifacts/ps1/final/delivery.sha256
+5d5277de10ed1d386b2a650758d4844fe64506083447870ce592c1e0fb7962d3  artifacts/ps1/REPORT.md
+fef0fe9e50813dd1eefa87ba3060b2c9215a8442e8b3597140d7a0c69ce915f8  orders/PS1_SMOOTH_GRAPHICS.md
+4b1a464f43991e6a963c9d0e7826dfa9f9f7af16f7b4692b8836fcdb5edd867c  docs/PLAN_PS1_SMOOTH_GRAPHICS.md
+docs/PLAN_PS1_SMOOTH_GRAPHICS.md: OK

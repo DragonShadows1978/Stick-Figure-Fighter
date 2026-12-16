@@ -1,0 +1,17 @@
+main left walk exit 13 213.5 510.0 grounded True WALKING None end None 90 RED
+main left tilt exit 13 213.5 510.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+main right walk exit 13 1066.5 510.0 grounded True WALKING None end None 90 RED
+main right tilt exit 13 1066.5 510.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+left left walk exit 13 273.5 380.0 grounded True WALKING None end None 90 RED
+left left tilt exit 13 273.5 380.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+left right walk exit 13 506.5 380.0 grounded True WALKING None end None 90 RED
+left right tilt exit 13 506.5 380.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+right left walk exit 13 753.5 380.0 grounded True WALKING None end None 90 RED
+right left tilt exit 13 753.5 380.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+right right walk exit 13 986.5 380.0 grounded True WALKING None end None 90 RED
+right right tilt exit 13 986.5 380.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+top left walk exit 13 473.5 250.0 grounded True WALKING None end None 90 RED
+top left tilt exit 13 473.5 250.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+top right walk exit 13 806.5 250.0 grounded True WALKING None end None 90 RED
+top right tilt exit 13 806.5 250.0 grounded True ATTACKING FORWARD_TILT end None 90 RED
+F1 RED 0 of 16

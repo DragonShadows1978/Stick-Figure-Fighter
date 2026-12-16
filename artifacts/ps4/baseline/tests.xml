@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="9" skipped="0" tests="105" time="11.576" timestamp="2026-12-14T00:42:38.778022-05:00" hostname="MilleniumFalcon"><testcase classname="tests.test_adversarial_properties" name="test_extreme_positions" time="0.001" /><testcase classname="tests.test_adversarial_properties" name="test_extreme_velocities" time="0.001" /><testcase classname="tests.test_adversarial_properties" name="test_extreme_damage" time="0.001" /><testcase classname="tests.test_adversarial_properties" name="test_rapid_state_changes" time="0.005" /><testcase classname="tests.test_adversarial_properties" name="test_simultaneous_attacks" time="0.002" /><testcase classname="tests.test_adversarial_properties" name="test_stock_edge_cases" time="0.000" /><testcase classname="tests.test_adversarial_properties" name="test_character_combos" time="0.011" /><testcase classname="tests.test_adversarial_properties" name="test_long_match" time="0.026" /><testcase classname="tests.test_adversarial_properties" name="test_projectile_stress" time="0.016" /><testcase classname="tests.test_adversarial_properties" name="test_menu_edge_cases" time="0.000" /><testcase classname="tests.test_cycle13_adversarial" name="test_frame_advantage_edge_cases" time="0.000" /><testcase classname="tests.test_cycle13_adversarial" name="test_hit_spark_color_edge_cases" time="0.000" /><testcase classname="tests.test_cycle13_adversarial" name="test_gamepad_rumble_edge_cases" time="0.000" /><testcase classname="tests.test_cycle13_adversarial" name="test_crowd_sounds_edge_cases" time="0.084" /><testcase classname="tests.test_cycle13_adversarial" name="test_training_mode_integration_edge_cases" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_game_engine" time="5.001" /><testcase classname="tests.test_cycle20_final" name="test_characters" time="0.001" /><testcase classname="tests.test_cycle20_final" name="test_menu_system" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_audio_system" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_training_mode" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_replay_system" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_visual_effects" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_settings_persistence" time="0.004" /><testcase classname="tests.test_cycle20_final" name="test_gamepad_support" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_stage_features" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_cycle19_stock_icons" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_cycle19_pause_menu" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_combat_system" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_defensive_mechanics" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_projectile_system" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_ml_interface" time="0.001" /><testcase classname="tests.test_cycle20_final" name="test_input_system" time="0.000" /><testcase classname="tests.test_cycle20_final" name="test_combo_counter" time="0.000" /><testcase classname="tests.test_ps1" name="test_all_exported_poses_have_soles_eyes_and_connected_inbetweens" time="1.092" /><testcase classname="tests.test_ps1" name="test_run_interpolates_between_keys_and_across_loop_boundary" time="0.056" /><testcase classname="tests.test_ps1" name="test_move_selection_uses_live_attack_keys" time="0.063" /><testcase classname="tests.test_ps1" name="test_takeoff_apex_and_landing_follow_real_platform_crossings" time="0.085" /><testcase classname="tests.test_ps1" name="test_passthrough_while_holding_down" time="0.001" /><testcase classname="tests.test_ps1" name="test_cairo_premultiplication_and_clipped_source_over" time="0.034" /><testcase classname="tests.test_ps1" name="test_both_arenas_move_the_scenery_and_hold_the_platforms" time="0.061" /><testcase classname="tests.test_ps1" name="test_keymap_reads_high_bits_after_nul_bytes" time="0.000" /><testcase classname="tests.test_ps1" name="test_one_composed_present_and_one_poll_per_tick_including_countdown" time="1.787" /><testcase classname="tests.test_ps1" name="test_hit_flash_dodge_and_projectile_paths" time="0.837" /><testcase classname="tests.test_ps1" name="test_procedural_flag_renders_without_the_vector_cache" time="0.025" /><testcase classname="tests.test_ps1" name="test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press" time="0.061" /><testcase classname="tests.test_ps1" name="test_defensive_effects_render_on_real_special_moves" time="0.111" /><testcase classname="tests.test_ps1" name="test_landing_dust_lifetime_and_contact" time="0.425" /><testcase classname="tests.test_ps1" name="test_mirror_markers_add_identity_without_changing_palette" time="0.079" /><testcase classname="tests.test_ps3" name="test_command_line_renderer[args0-rig]" time="0.078" /><testcase classname="tests.test_ps3" name="test_command_line_renderer[args1-sprites]" time="0.075" /><testcase classname="tests.test_ps3" name="test_command_line_renderer[args2-procedural]" time="0.024" /><testcase classname="tests.test_ps3" name="test_command_line_renderer[args3-sprites]" time="0.075" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-RUSH]" time="0.060" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-ZONE]" time="0.005" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-GRAB]" time="0.005" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.WALKING-FLEX]" time="0.005" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-RUSH]" time="0.005" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-ZONE]" time="0.005" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-GRAB]" time="0.005" /><testcase classname="tests.test_ps3" name="test_phase_tracks_measured_distance_per_tick[FighterState.RUNNING-FLEX]" time="0.005" /><testcase classname="tests.test_ps3" name="test_brief_idle_keeps_stride_and_continuous_blend[1]" time="0.001" /><testcase classname="tests.test_ps3" name="test_brief_idle_keeps_stride_and_continuous_blend[2]" time="0.001" /><testcase classname="tests.test_ps3" name="test_actual_attacks_blend_through_brief_idle[1]" time="0.003" /><testcase classname="tests.test_ps3" name="test_actual_attacks_blend_through_brief_idle[2]" time="0.003" /><testcase classname="tests.test_ps3" name="test_turn_projection_is_continuous_visible_and_reversible" time="0.001" /><testcase classname="tests.test_ps3" name="test_flashes_reach_peak_and_recover_without_disappearing" time="0.002" /><testcase classname="tests.test_ps3" name="test_freeze_motion_includes_entry_and_exit_on_ground_and_in_air" time="0.001" /><testcase classname="tests.test_ps3" name="test_ghost_pause_and_new_match_do_not_advance_or_leak_pose" time="0.000" /><testcase classname="tests.test_ps3" name="test_ground_contact_antialias_and_shadow_across_palettes" time="0.023" /><testcase classname="tests.test_ps3" name="test_strike_uses_the_immediately_preceding_pose_for_a_visible_smear" time="0.018" /><testcase classname="tests.test_ps3" name="test_established_stride_does_not_pull_the_body_backwards[FighterState.WALKING]" time="0.019" /><testcase classname="tests.test_ps3" name="test_established_stride_does_not_pull_the_body_backwards[FighterState.RUNNING]" time="0.010" /><testcase classname="tests.test_ps3" name="test_rapid_retargets_cannot_extend_the_window_indefinitely" time="0.002" /><testcase classname="tests.test_sprite_system" name="test_cache_rasterizes_frames" time="0.016" /><testcase classname="tests.test_sprite_system" name="test_flip_produces_mirror" time="0.004" /><testcase classname="tests.test_sprite_system" name="test_cache_hit_returns_same_object" time="0.003" /><testcase classname="tests.test_sprite_system" name="test_missing_move_returns_none" time="0.001" /><testcase classname="tests.test_sprite_system" name="test_all_four_palettes_preload" time="0.052" /><testcase classname="tests.test_sprite_system" name="test_state_map_covers_all_engine_states" time="0.000" /><testcase classname="tests.test_sprite_system" name="test_sprite_system_resolves_rush_idle" time="0.003" /><testcase classname="tests.test_sprite_system" name="test_sprite_system_flips_when_facing_left" time="0.004" /><testcase classname="tests.test_sprite_system" name="test_state_frame_advances_across_frames" time="0.007" /><testcase classname="tests.test_sprite_system" name="test_non_looping_state_clamps_to_last_frame" time="0.003" /><testcase classname="tests.test_sprite_system" name="test_unknown_character_returns_none" time="0.000" /><testcase classname="test_characters" name="test_character_stats" time="0.000" /><testcase classname="test_characters" name="test_character_attacks" time="0.001" /><testcase classname="test_characters" name="test_game_creation" time="0.001" /><testcase classname="test_characters" name="test_headless_match" time="0.020" /><testcase classname="test_characters" name="test_character_attack_data_used" time="0.000" /><testcase classname="test_characters" name="test_special_moves" time="0.001" /><testcase classname="test_characters" name="test_projectile_system" time="0.001" /><testcase classname="test_characters" name="test_shield_mechanics" time="0.002" /><testcase classname="test_characters" name="test_dodge_mechanics" time="0.001" /><testcase classname="test_characters" name="test_counter_mechanic" time="0.000" /><testcase classname="test_characters" name="test_reflector_mechanic" time="0.001" /><testcase classname="test_characters" name="test_super_armor" time="0.001" /><testcase classname="test_effects_comprehensive" name="test_projectile_rendering" time="0.000"><failure message="RuntimeError: Cannot open display: :99">def test_projectile_rendering():
+        """Test projectile rendering with trails."""
+        print("\n=== Test 1: Projectile Rendering ===")
+    
+        # Use ZONE (has projectiles) vs FLEX
+        game_state = create_game("final_destination", "ZONE", "FLEX")
+&gt;       renderer = X11Renderer(display_name=":99", title="Projectile Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f9812a990&gt;, width = None
+height = None, display_name = ':99', title = 'Projectile Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_hit_effects" time="0.001"><failure message="RuntimeError: Cannot open display: :99">def test_hit_effects():
+        """Test hit sparks and damage flash."""
+        print("\n=== Test 2: Hit Effects (Sparks, Shake, Flash) ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+&gt;       renderer = X11Renderer(display_name=":99", title="Hit Effects Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f9812c890&gt;, width = None
+height = None, display_name = ':99', title = 'Hit Effects Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_shield_visualization" time="0.001"><failure message="RuntimeError: Cannot open display: :99">def test_shield_visualization():
+        """Test shield bubble with shrink and crack effects."""
+        print("\n=== Test 3: Shield Visualization ===")
+    
+        game_state = create_game("final_destination", "GRAB", "FLEX")
+&gt;       renderer = X11Renderer(display_name=":99", title="Shield Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:160: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f9812d580&gt;, width = None
+height = None, display_name = ':99', title = 'Shield Test', use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_dodge_afterimages" time="0.001"><failure message="RuntimeError: Cannot open display: :99">def test_dodge_afterimages():
+        """Test dodge afterimage effects."""
+        print("\n=== Test 4: Dodge Afterimages ===")
+    
+        game_state = create_game("final_destination", "RUSH", "FLEX")
+&gt;       renderer = X11Renderer(display_name=":99", title="Dodge Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:213: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f9812e1e0&gt;, width = None
+height = None, display_name = ':99', title = 'Dodge Test', use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_counter_reflector" time="0.000"><failure message="RuntimeError: Cannot open display: :99">def test_counter_reflector():
+        """Test counter and reflector visual effects."""
+        print("\n=== Test 5: Counter &amp; Reflector Effects ===")
+    
+        game_state = create_game("final_destination", "RUSH", "FLEX")
+&gt;       renderer = X11Renderer(display_name=":99", title="Counter/Reflector Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:273: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f98116030&gt;, width = None
+height = None, display_name = ':99', title = 'Counter/Reflector Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_super_armor" time="0.000"><failure message="RuntimeError: Cannot open display: :99">def test_super_armor():
+        """Test super armor glow effect."""
+        print("\n=== Test 6: Super Armor Glow ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+&gt;       renderer = X11Renderer(display_name=":99", title="Super Armor Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:336: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f98114680&gt;, width = None
+height = None, display_name = ':99', title = 'Super Armor Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_knockback_trails" time="0.001"><failure message="RuntimeError: Cannot open display: :99">def test_knockback_trails():
+        """Test knockback trail effects during hitstun."""
+        print("\n=== Test 7: Knockback Trails ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+&gt;       renderer = X11Renderer(display_name=":99", title="Knockback Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:381: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6fa2206de0&gt;, width = None
+height = None, display_name = ':99', title = 'Knockback Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_effects_comprehensive" name="test_landing_dust" time="0.000"><failure message="RuntimeError: Cannot open display: :99">def test_landing_dust():
+        """Test landing dust particle effects."""
+        print("\n=== Test 8: Landing Dust ===")
+    
+        game_state = create_game("final_destination", "FLEX", "RUSH")
+&gt;       renderer = X11Renderer(display_name=":99", title="Landing Dust Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:440: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f9812d1f0&gt;, width = None
+height = None, display_name = ':99', title = 'Landing Dust Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase><testcase classname="test_visual_effects" name="test_visual_effects" time="0.001"><failure message="RuntimeError: Cannot open display: :99">def test_visual_effects():
+        """Run visual effects test."""
+        print("=== Visual Effects Test ===\n")
+    
+        # Create game with ZONE (has projectiles) vs RUSH (has counter)
+        game_state = create_game("battlefield", "ZONE", "RUSH")
+    
+        # Create renderer
+&gt;       renderer = X11Renderer(display_name=":99", title="Visual Effects Test")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_visual_effects.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;renderer.X11Renderer object at 0x7d6f9812d700&gt;, width = None
+height = None, display_name = ':99', title = 'Visual Effects Test'
+use_sprites = None
+
+    def __init__(self, width: int = None, height: int = None,
+                 display_name: str = None, title: str = "Stick Figure Fighter",
+                 use_sprites: Optional[bool] = None):
+        self.width = width or CONFIG.screen_width
+        self.height = height or CONFIG.screen_height
+    
+        display_bytes = display_name.encode() if display_name else None
+        self.display = _x11.XOpenDisplay(display_bytes)
+        if not self.display:
+&gt;           raise RuntimeError(f"Cannot open display: {display_name or 'default'}")
+E           RuntimeError: Cannot open display: :99
+
+renderer.py:788: RuntimeError</failure></testcase></testsuite></testsuites>

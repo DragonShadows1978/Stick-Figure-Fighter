@@ -1,0 +1,1 @@
+26:              'combos': s.combo_counts, 'time_remaining': s.time_remaining}

@@ -1,0 +1,12 @@
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: FLEX vs P2: FLEX
+Stage: battlefield
+Stocks: 3
+quick [('FLEX', (95, 184, 95)), ('FLEX', (95, 184, 95))]
+counter_reflect ['COUNTER', 'REFLECTING'] False True True
+armor_shield ['SPECIAL', 'SHIELDING'] True False False
+synthetic interpoll event pair True state ATTACKING
+next tick False
