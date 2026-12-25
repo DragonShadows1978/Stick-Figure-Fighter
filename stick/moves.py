@@ -235,8 +235,8 @@ M["RUSH"] = {
         K(2.5, "s", fx=0, fy=8, tf=0, hy=20, sp=10, af=10, ef=90),
     ], hit=("ff",), blend=1.1),
     A.NEUTRAL_AIR: Clip([
-        K(.6, "o", rot=-22, fx=6, fy=36, bx=14, by=42, sp=26, sb=30, af=56, ef=86, ab=66, eb=80),
-        K(1, "o", rot=30, fx=44, fy=38, tf=30, bx=-2, by=42, sp=12, sb=16, af=-60, ef=30, ab=110, eb=20),
+        K(.6, "o", rot=-22, fx=20, fy=26, bx=24, by=30, sp=26, sb=30, af=56, ef=86, ab=66, eb=80),
+        K(1, "o", rot=30, fx=44, fy=38, tf=30, bx=-12, by=24, tb=60, sp=12, sb=16, af=-60, ef=30, ab=110, eb=20),
         K(2, "l", rot=338, fx=40, fy=34),
         K(2.3, "o", rot=366, fx=2, fy=24, bx=10, by=30, af=30, ef=70),
     ], hit=("ff", "bh"), air=True),
@@ -593,19 +593,19 @@ def clip_for(character_type: Optional[str], attack_type: AttackType) -> Clip:
 # SHARED ACTIONS
 # =============================================================================
 
-_BALL = dict(sp=52, sb=58, hd=16, af=34, ef=92, ab=44, eb=96, fx=17, fy=17, bx=22, by=20, tf=40, tb=40)
+_BALL = dict(sp=52, sb=58, hd=16, af=34, ef=92, ab=44, eb=96, fx=27, fy=8, bx=31, by=11, tf=40, tb=40)
 
 DODGES: Dict[DodgeType, Clip] = {
     DodgeType.ROLL_FORWARD: Clip([
-        F(4, "o", hy=34, hx=6, rot=50, **_BALL),
+        F(7, "s", hy=22, hx=6, rot=80, **_BALL),
         F(18, "l", rot=330, hx=0),
         F(23, "o", rot=360, hy=24, sp=24, sb=12, hd=-16, fx=-12, fy=0, bx=18, by=0, tf=20, tb=0, af=20, ef=60, ab=50, eb=50),
-    ], length=30, slide=True, blend=1.4),
+    ], length=30, slide=True, blend=2.0),
     DodgeType.ROLL_BACKWARD: Clip([
-        F(4, "o", hy=34, hx=-6, rot=-50, **_BALL),
+        F(7, "s", hy=22, hx=-6, rot=-80, **_BALL),
         F(18, "l", rot=-330, hx=0),
         F(23, "o", rot=-360, hy=24, sp=22, sb=12, hd=-16, fx=-18, fy=0, bx=14, by=0, tf=20, tb=0, af=30, ef=60, ab=60, eb=50),
-    ], length=30, slide=True, blend=1.4),
+    ], length=30, slide=True, blend=2.0),
     DodgeType.SPOT_DODGE: Clip([    # slips back out of the way, turning side-on
         F(5, "o", hx=-13, hy=16, sp=-28, sb=-10, hd=22, af=-10, ef=70, ab=20, eb=84, yaw=48),
         F(13, "s", hx=-11, yaw=30),

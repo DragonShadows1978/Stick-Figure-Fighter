@@ -57,13 +57,13 @@ class _Spring:
 
 class _Foot:
     """One foot's relationship with the floor."""
-    __slots__ = ("x", "lift", "mode", "x0", "lift0", "t", "dur", "p_lift")
+    __slots__ = ("x", "lift", "mode", "x0", "lift0", "t", "dur", "land")
     FREE, DOWN, SWING = "free", "down", "swing"
 
     def __init__(self):
         self.x = self.lift = self.x0 = self.lift0 = self.t = 0.0
         self.dur = 1.0
-        self.p_lift = 0.0
+        self.land = 0.0            # gait: how far behind the front of the step it ends, in strides
         self.mode = self.FREE
 
     def plant(self, x: float):
@@ -225,17 +225,19 @@ class Actor:
         want = 0.0 if f.facing_right else 180.0
         if self.theta is None:
             self.theta = want
-        rate = 60.0 if f.state in _ATTACKING else 45.0
+        rate = 60.0 if f.state in _ATTACKING else 45.0 if f.grounded else 32.0
         old = self.theta
         self.theta += max(-rate, min(rate, want - self.theta))
         if (old < 90) != (self.theta < 90):                # edge-on: near and far legs trade places
             self.feet.reverse()
+            if self.walking:
+                self.key = None                            # the arms ease over to their new partners
             self.phase = (self.phase + 0.5) % 1.0
             for a, b in (("fx", "bx"), ("fy", "by"), ("tf", "tb")):
                 for arr in (self.v, self.vel, self.off, self.offv):
                     arr[_I[a]], arr[_I[b]] = arr[_I[b]], arr[_I[a]]
-        face = math.cos(math.radians(self.theta))
-        side = 1 if face >= 0 else -1
+        side = 1 if self.theta < 90 else -1
+        face = side * max(1e-4, abs(math.cos(math.radians(self.theta))))
         turning = abs(self.theta - want) > 1
 
         # --- events
@@ -266,28 +268,28 @@ class Actor:
         if f.state in _ATTACKING or f.state in (S.HITSTUN, S.DODGING):
             self.jump2 = None
 
+        if f.grounded and f.state in (S.WALKING, S.RUNNING):
+            self._gait_start(f, x)
         # --- target pose, blended from whatever came before
         key, target, blend, info, feet_mode = self._plan(f, face, landed, took_off)
         if key != self.key:
-            for i in range(N):
-                m = 0.0 if i in _NO_MOMENTUM else self.vel[i]
-                d = self.v[i] + m - target[i]
+            for i in range(N):                             # carry on from the displayed pose, at its speed
+                d, m = self.v[i] - target[i], 0.0 if i in _NO_MOMENTUM else self.vel[i]
                 if i in ANGLES:
-                    m = max(-22.0, min(22.0, m))
-                    d = _wrap(self.v[i] + m - target[i])
+                    d, m = _wrap(d), max(-22.0, min(22.0, m))
                 self.off[i], self.offv[i] = d, m
             if took_off and f.state != S.HITSTUN:
                 self.off[_I["hy"]] += 11                    # legs drive off the floor before they leave it
             self.key = key
             self.blend = blend
-        else:
-            y = 2 * _LN2 / self.blend
-            e = math.exp(-y)
-            for i in range(N):
-                o, ov = self.off[i], self.offv[i]
-                j = ov + o * y
-                self.off[i] = e * (o + j)
-                self.offv[i] = e * (ov - j * y)
+        # The leftover dies away like a critically damped spring
+        y = 2 * _LN2 / self.blend
+        e = math.exp(-y)
+        for i in range(N):
+            o, ov = self.off[i], self.offv[i]
+            j = ov + o * y
+            self.off[i] = e * (o + j)
+            self.offv[i] = e * (ov - j * y)
         v = [t + o for t, o in zip(target, self.off)]
 
         # --- follow-through
@@ -310,15 +312,20 @@ class Actor:
         if feet_mode == "walk":
             self._walk(f, x, dx, v)
         else:
-            self.walking = False
+            if self.walking:
+                self.walking = False
+                for foot in self.feet:                     # caught mid-step: finish it from here
+                    if foot.mode == _Foot.SWING:
+                        foot.start_swing(5.0)
             self._stand(feet_mode, target, v, x, face, f, info, turning)
         self._write_feet(v, x, face)
         self._drop_hip(v, x, face)
 
         feet = tuple(None if ft.mode == _Foot.FREE else (ft.x - x, ft.lift) for ft in self.feet)
         sk = solve(v, self.build, x, ground, face, 1.0, feet, f.grounded)
-        if f.grounded and abs(_wrap(v[_I["rot"]])) > 4 or f.state == S.DODGING and f.grounded and v[_I["hy"]] > 26:
-            sk = self._rest_on_floor(sk, ground, f.state == S.DODGING)
+        tipped = abs(_wrap(v[_I["rot"]]))
+        if f.grounded and tipped > 4:
+            sk = self._rest_on_floor(sk, ground, _smooth(max(0.0, min(1.0, (tipped - 15) / 60))))
         for ft, pt in zip(self.feet, (sk.front_foot, sk.back_foot)):
             if ft.mode == _Foot.FREE:
                 ft.x, ft.lift = pt[0], max(0.0, ground - pt[1] - self.build.line / 2)
@@ -333,12 +340,12 @@ class Actor:
         self.sk = sk
         return sk
 
-    def _rest_on_floor(self, sk, ground, settle):
+    def _rest_on_floor(self, sk, ground, weight):
         """A body that is rolling or flipping on the ground touches it, and never sinks in."""
         half = sk.line / 2
         low = max(max(p[1] for p in sk.joints()[1:]) + half, sk.head[1] + sk.head_r)
         gap = ground - low
-        return sk.transformed(dy=gap) if gap < 0 or settle else sk
+        return sk.transformed(dy=gap if gap < 0 else gap * weight)
 
     # ------------------------------------------------------------------ feet
 
@@ -407,29 +414,42 @@ class Actor:
                 if u >= 1:
                     foot.plant(goal)
 
-    def _walk(self, f, x, dx, v):
+    def _gait_start(self, f, x):
+        """Setting off, or doubling back: pick the point in the cycle that matches where the feet are."""
         s = self.style
         d = 1 if (f.velocity.x or (1 if f.facing_right else -1)) > 0 else -1
-        span = s.stride * s.duty                           # ground covered while a foot is down
-        half = span / 2
-        if not self.walking or getattr(self, "_dir", d) != d:
-            # Find the phase that matches where the feet already are: the one in
-            # front keeps the weight, the other one leaves
-            down = [i for i in (0, 1) if self.feet[i].mode == _Foot.DOWN] or [0, 1]
-            lead = max(down, key=lambda i: (self.feet[i].x - x) * d)
-            foot = self.feet[lead]
-            if foot.mode != _Foot.DOWN:
-                foot.plant(foot.x)
-            local = (foot.x - x) * d
-            p = max(0.0, min(s.duty * 0.92, s.duty * (half - local) / span))
-            self.phase = (p - (0.5 if lead == 1 else 0.0)) % 1.0
-            other = self.feet[1 - lead]
-            if other.mode == _Foot.FREE and other.lift < 1:
-                other.plant(other.x)
-            if other.mode != _Foot.DOWN:
-                other.start_swing()
-                other.p_lift = (p + 0.5) % 1.0
-            self.walking, self._dir = True, d
+        if self.walking and self._dir == d:
+            return
+        # The foot in front keeps the weight, the other one leaves
+        down = [i for i in (0, 1) if self.feet[i].mode == _Foot.DOWN] or [0, 1]
+        lead = max(down, key=lambda i: (self.feet[i].x - x) * d)
+        foot, other = self.feet[lead], self.feet[1 - lead]
+        if foot.mode != _Foot.DOWN:
+            foot.plant(foot.x)
+        half = s.stride * s.duty / 2
+        p = max(0.0, min(s.duty * 0.92, (half - (foot.x - x) * d) / s.stride))
+        self.phase = (p - 0.5 * lead) % 1.0
+        if other.mode == _Foot.FREE and other.lift < 1:
+            other.plant(other.x)
+        if other.mode != _Foot.DOWN:
+            self._step(other, (p + 0.5) % 1.0)
+        self.walking, self._dir = True, d
+        self.key = None
+
+    def _step(self, foot, p):
+        """Lift a foot at gait phase p; it comes down in front of the body when its phase comes round."""
+        foot.start_swing()                                 # dur and land are in cycles here, not frames
+        if p < self.style.duty * 0.6:                      # should be down by now: a quick catch-up step
+            foot.dur = 0.16
+            foot.land = p + foot.dur
+        else:
+            foot.dur = max(0.1, 1.0 - p)
+            foot.land = max(0.0, p + foot.dur - 1.0)
+
+    def _walk(self, f, x, dx, v):
+        s = self.style
+        d = self._dir
+        half = s.stride * s.duty / 2                       # a foot is down from half ahead to half behind
         step = abs(dx) / s.stride
         if any(ft.mode == _Foot.SWING for ft in self.feet):
             step = max(step, 1 / 64)                       # never freeze with a foot in the air
@@ -437,22 +457,19 @@ class Actor:
         for i, foot in enumerate(self.feet):
             p = (self.phase + 0.5 * i) % 1.0
             if foot.mode == _Foot.FREE:
-                foot.start_swing()
-                foot.p_lift = min(p, 0.9)
+                self._step(foot, p)
             if foot.mode == _Foot.DOWN:
                 behind = (x - foot.x) * d
-                other = self.feet[1 - i]
-                if (p >= s.duty and behind > 0) or behind > half * 1.3:
-                    if other.mode == _Foot.DOWN or behind > half * 1.3:
-                        foot.start_swing()
-                        foot.p_lift = p if p >= s.duty else s.duty
+                if behind > half * 1.3 or (p >= s.duty and behind > 0 and self.feet[1 - i].mode == _Foot.DOWN):
+                    self._step(foot, max(p, s.duty) if p > 0.3 else p)
             elif foot.mode == _Foot.SWING:
-                if p < foot.p_lift - 0.02 and p < s.duty:  # its phase came round: it's down
+                foot.t += step
+                u = min(1.0, foot.t / foot.dur)
+                land = x + d * (half + ((1 - u) * foot.dur - foot.land) * s.stride)
+                foot.x = foot.x0 + (land - foot.x0) * _smooth(u)
+                if u >= 1:
                     foot.plant(foot.x)
                     continue
-                u = max(0.0, min(1.0, (p - foot.p_lift) / max(0.05, 1 - foot.p_lift)))
-                land = x + d * (half + max(0.0, 1 - p) * s.stride)
-                foot.x = foot.x0 + (land - foot.x0) * _smooth(u)
                 arc = math.sin(math.pi * u) * (1 + 0.4 * math.cos(math.pi * u))
                 foot.lift = max(0.0, foot.lift0 * (1 - u) ** 2 + s.lift * arc)
                 # toes hang on the way up and lift to land

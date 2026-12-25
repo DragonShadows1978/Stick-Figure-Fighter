@@ -268,13 +268,34 @@ def solve(v: Vec, build: Build, x: float, ground: float, face: float = 1.0, scal
             tilt = 0.0
         else:
             ankle = P((px, -half_line - lift))
+            if floor:
+                ankle = (ankle[0], min(ankle[1], ground - half_line * scale))
             tilt = rot
-        knee, ankle = two_bone(hip_s, ankle, B.thigh * leg_k, B.shin * leg_k, face)
+        l1, l2 = B.thigh * leg_k, B.shin * leg_k
+        want = ankle
+        knee, ankle = two_bone(hip_s, ankle, l1, l2, face)
+        near = math.hypot(want[0] - hip_s[0], want[1] - hip_s[1]) / (l1 + l2)
+        if near < 0.5:
+            # Tucked right up to the hip, the knee's direction would whip around as
+            # the foot goes by. It points forward and down instead, and the foot gives a little.
+            w = near / 0.5
+            w = w * w * (3 - 2 * w)
+            t = math.radians(tilt + 40)
+            gx = (knee[0] - hip_s[0]) * w + math.cos(t) * l1 * face * (1 - w)
+            gy = (knee[1] - hip_s[1]) * w + math.sin(t) * l1 * (1 - w)
+            g = math.hypot(gx, gy)
+            if g > 1e-3:
+                r = l1 * min(1.0, 0.15 + abs(face))
+                knee = (hip_s[0] + gx / g * r, hip_s[1] + gy / g * r)
+                dx, dy = want[0] - knee[0], want[1] - knee[1]
+                g = math.hypot(dx, dy) or 1.0
+                k = min(1.0, l2 / g)
+                ankle = (knee[0] + dx * k, knee[1] + dy * k)
         if floor and knee[1] > ground - half_line * scale:
             knee = (knee[0], ground - half_line * scale)
         r = math.radians(pitch + tilt)
         toe = (ankle[0] + math.cos(r) * B.foot * kx, ankle[1] + math.sin(r) * B.foot * scale)
-        if world is not None:
+        if world is not None or floor:
             toe = (toe[0], min(toe[1], ground - half_line * scale))
         return knee, ankle, toe
 
