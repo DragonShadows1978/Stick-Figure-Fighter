@@ -13,6 +13,7 @@ from enum import Enum, auto
 
 from art_surface import Surface
 from fighter_art import FighterArt
+from stick.arena import StickArt
 from arena_art import Arena
 from sprite_system import SpriteSystem, foot_line, FX_COLORS
 from game_engine import (
@@ -467,7 +468,7 @@ class X11Renderer:
 
     def __init__(self, width: int = None, height: int = None,
                  display_name: str = None, title: str = "Stick Figure Fighter",
-                 use_sprites: Optional[bool] = None, pose_source: str = 'gait',
+                 use_sprites: Optional[bool] = None, pose_source: Optional[str] = None,
                  theme: Optional[str] = None):
         self.width = width or CONFIG.screen_width
         self.height = height or CONFIG.screen_height
@@ -543,7 +544,12 @@ class X11Renderer:
         self.sprite_system = SpriteSystem() if use_sprites is not False else None
         self.use_sprites = bool(self.sprite_system and self.sprite_system.enabled)
 
-        self.rig = FighterArt(self.sprite_system, pose_source) if use_sprites is None else None
+        # Who fights in the arena look: the stick figures, or the PS3/PS5 robots
+        # posed by 'gait' or 'animator'.
+        robots = pose_source or os.environ.get('SFF_FIGHTERS')
+        self.rig = None
+        if use_sprites is None:
+            self.rig = FighterArt(self.sprite_system, robots) if robots in ('gait', 'animator') else StickArt()
 
         self.knockback_trails: dict = {}
 
@@ -560,7 +566,7 @@ class X11Renderer:
         self.frame = 0
         self._rgb = (255, 255, 255)
         self.theme = None
-        if theme is None and (use_sprites is not None or pose_source != 'gait'):
+        if theme is None and (use_sprites is not None or pose_source is not None):
             theme = 'classic'
         self.set_theme(theme or os.environ.get("SFF_THEME") or _saved_theme())
 
@@ -943,8 +949,22 @@ class X11Renderer:
 
             img['frame'] += 1
 
+    @property
+    def sticks(self) -> bool:
+        return isinstance(self.rig, StickArt)
+
+    def _respawn_fade(self, fighter) -> float:
+        """Fresh off a respawn the figure breathes in and out until it can be hit again."""
+        left = fighter.invincible_frames
+        if left <= 0 or fighter.state == FighterState.DODGING:
+            return 1.0
+        return 1 - min(1.0, left / 12) * (.3 - .3 * math.cos(self.frame * .26))
+
     def _aura_center(self, fighter):
         sx, sy = self.shake_offset
+        if self.sticks:
+            x, y = self.rig.center(fighter)
+            return x + sx, y + sy
         if self.use_sprites:
             y = foot_line(fighter, self.arena.stage if self.arena else None) - 63
         else:
@@ -1269,6 +1289,9 @@ class X11Renderer:
 
         stage = self.arena.stage if self.arena else None
         sprite = None
+        if self.sticks and not is_afterimage:
+            afterimage_color = self._ink(fighter)
+            alpha = self._respawn_fade(fighter)
         if self.rig:
             hx, hy = self.rig.paint(self.canvas, fighter, stage, hit_freeze_frame, self.shake_offset,
                                     offset_x, offset_y, alpha, is_afterimage, afterimage_color)
@@ -1290,8 +1313,9 @@ class X11Renderer:
             if fighter.super_armor_active and not is_afterimage:
                 self.canvas.save()
                 self.canvas.width(2)
-                for radius in (15, 18):
-                    self.canvas.color(self.colors['armor_gold'], 1 if self.rig and radius == 15 else .55)
+                halo = self.rig.head(fighter)[2] + 4 if self.sticks else 15
+                for radius, strength in ((halo, 1 if self.rig else .55), (halo + 3, .55)):
+                    self.canvas.color(self.colors['armor_gold'], strength)
                     self.canvas.circle(hx, hy, radius)
                 self.canvas.restore()
             if not is_afterimage:
@@ -2206,7 +2230,7 @@ class X11Renderer:
 
         stage = game_state.stage
         if self.rig:
-            self.rig.paused = game_state.paused
+            self.rig.begin(game_state)
         if self.use_sprites:
             self.prepare_stage(stage)
             self.arena.draw(self.canvas, game_state.fighters, self.shake_offset)

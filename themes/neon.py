@@ -16,6 +16,8 @@ from gfx.cache import cached
 from gfx.context import Shape
 from gfx.text import Face, FontStyle
 
+from stick import paint
+
 from . import register
 from .base import DODGE_COLORS, FighterLook, Theme
 
@@ -480,31 +482,21 @@ class NeonTheme(Theme):
 
     # ------------------------------------------------------------------ fighters
 
-    def _tube_shape(self, sk, width: float, head_ring: bool = True) -> Shape:
-        s = Shape()
-        for _, pts in sk.chains():
-            s.polyline(pts, width)
-        hx, hy = sk.head
-        if head_ring:
-            s.ring(hx, hy, sk.head_r, width)
-        else:
-            s.circle(hx, hy, sk.head_r + width / 2)
-        return s
-
-    def _tube_glow(self, sk, col, a: float = 1.0, scale: float = 1.0):
-        """Soft glow along every limb: one stretched streak sprite per segment."""
+    def _tube_glow(self, sk, col, a: float = 1.0):
+        """Soft glow along every limb: one stretched streak sprite per bone."""
         g = self.g
         spr = self.spr_tube
-        for _, pts in sk.chains():
-            for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
-                length = math.hypot(x2 - x1, y2 - y1)
-                if length < 1:
-                    continue
-                g.stamp(spr, (x1 + x2) / 2, (y1 + y2) / 2, col, 0.55 * a,
-                        scale_x=(length + 26 * scale) / spr.w, scale_y=scale,
-                        angle=math.atan2(y2 - y1, x2 - x1))
-        g.stamp(self.spr_glow, sk.head[0], sk.head[1], col, 0.55 * a,
-                scale_x=(sk.head_r * 2 + 30 * scale) / self.spr_glow.w)
+        k = sk.line / 8.6
+        for p, q in ((sk.neck, sk.hip), (sk.neck, sk.back_elbow), (sk.back_elbow, sk.back_hand),
+                     (sk.neck, sk.front_elbow), (sk.front_elbow, sk.front_hand), (sk.hip, sk.back_knee),
+                     (sk.back_knee, sk.back_foot), (sk.hip, sk.front_knee), (sk.front_knee, sk.front_foot)):
+            dx, dy = q[0] - p[0], q[1] - p[1]
+            length = math.hypot(dx, dy)
+            if length > 1:
+                g.stamp(spr, (p[0] + q[0]) / 2, (p[1] + q[1]) / 2, col, 0.5 * a,
+                        scale_x=(length + 30 * k) / spr.w, scale_y=1.25 * k, angle=math.atan2(dy, dx))
+        g.stamp(self.spr_glow, sk.head[0], sk.head[1], col, 0.5 * a,
+                scale_x=(sk.head_r * 2 + 34 * k) / self.spr_glow.w)
 
     def draw_fighter_aura(self, fighter, sk, look: FighterLook):
         cx, cy = sk.center
@@ -512,24 +504,27 @@ class NeonTheme(Theme):
         if look.armor:
             pulse = 0.6 + 0.4 * math.sin(self.fx.frame * 0.4)
             self.g.stamp(self.spr_glow_soft, cx, cy - 8, (255, 190, 40), 0.55 * pulse, scale_x=0.85, scale_y=1.05)
-        self.g.stamp(self.spr_glow_soft, cx, cy - 6, col, 0.16 if not look.blink else 0.06,
+        self.g.stamp(self.spr_glow_soft, cx, cy - 6, col, 0.16 * look.alpha,
                      scale_x=0.55, scale_y=0.75)
 
     def draw_fighter(self, fighter, sk, look: FighterLook):
         g = self.g
-        col = look.color
-        a = 0.35 if look.blink else 1.0
-        if look.flash > 0:
-            col = _mix(col, (255, 255, 255), look.flash)
-        core = _mix(col, (255, 255, 255), 0.6)
-        # dark backing so the tube reads against bright scenery
-        g.fill_shape(self._tube_shape(sk, 14, head_ring=False), (6, 2, 18), 0.55 * a)
+        a = look.alpha
+        k = sk.line / 8.6
+        col = _mix(look.color, (255, 255, 255), look.flash)
         self._tube_glow(sk, col, a)
-        g.fill_shape(self._tube_shape(sk, 4.4), core, a)
+        self.paint_stick(sk, col, _mix(col, (28, 6, 60), 0.55), (8, 2, 22), 2.6 * k, a, 0.92)
+        # hot core running down the middle of each tube
+        core = _mix(col, (255, 255, 255), 0.72)
+        g.fill_shape(paint.layer(sk, paint.FAR, width=0.24), _mix(col, core, 0.35), 0.8 * a)
+        s = paint.layer(sk, paint.BODY + paint.ARM, width=0.30)
         hx, hy = sk.head
-        g.circle(hx, hy, sk.head_r - 2, col, 0.18 * a, op=X.OP_ADD)
-        # eye: a bright dot looking where we face
-        g.circle(hx + sk.facing * sk.head_r * 0.35, hy - 1.5, 2.0, (255, 255, 255), a)
+        if sk.hollow:
+            s.ring(hx, hy, sk.head_r - sk.line * paint.RING / 2, sk.line * 0.28, 44)
+        g.fill_shape(s, core, 0.95 * a)
+        if not sk.hollow:
+            r = sk.head_r
+            g.stamp(self.spr_glow, hx - r * 0.22, hy - r * 0.26, core, 0.85 * a, scale_x=r * 2.1 / self.spr_glow.w)
         if look.shield_stun:
             f = self.fx.frame
             for k in range(3):
@@ -537,12 +532,17 @@ class NeonTheme(Theme):
                 g.stamp(self.spr_flare, hx + math.cos(ang) * 18, hy - 16 + math.sin(ang) * 5,
                         (255, 230, 90), 0.9, scale_x=0.12)
 
+    def draw_swoosh(self, fighter, ribbon, look: FighterLook):
+        g = self.g
+        a = look.alpha
+        g.fill_shape(paint.swoosh(ribbon), look.color, 0.38 * a, op=X.OP_ADD)
+        g.fill_shape(paint.swoosh(ribbon, 0.4), look.color, 0.35 * a, op=X.OP_ADD)
+        g.fill_shape(paint.swoosh_edge(ribbon, 3.4), _mix(look.color, (255, 255, 255), 0.75), 0.9 * a, op=X.OP_ADD)
+
     def draw_afterimage(self, fighter, sk, dodge_type, alpha: float):
         col = DODGE_COLORS.get(dodge_type, (200, 200, 255))
-        s = self._tube_shape(sk, 6)
-        self.g.fill_shape(s, col, alpha * 0.45, op=X.OP_ADD)
-        sk2 = sk.transformed(dx=3)
-        self.g.fill_shape(self._tube_shape(sk2, 2), (255, 60, 200), alpha * 0.4, op=X.OP_ADD)
+        self.g.fill_shape(paint.whole(sk), col, alpha * 0.4, op=X.OP_ADD)
+        self.g.fill_shape(paint.whole(sk.transformed(dx=3), width=0.3), (255, 60, 200), alpha * 0.45, op=X.OP_ADD)
 
     def draw_knockback_trail(self, fighter, pts):
         col = self.character_color(fighter)
@@ -789,12 +789,3 @@ class NeonTheme(Theme):
             ex = x + h / 2 + (w - h) * min(1.0, frac)
             g.line(x + h / 2, y + h / 2, ex, y + h / 2, h * 0.7, color)
             g.line(x + h / 2, y + h / 2, ex, y + h / 2, h * 2.2, color, 0.15, op=X.OP_ADD)
-
-    def draw_figure_static(self, sk, color: RGB, scale: float = 1.0):
-        look = FighterLook(color=color)
-        g = self.g
-        core = _mix(color, (255, 255, 255), 0.6)
-        g.fill_shape(self._tube_shape(sk, 14 * scale, head_ring=False), (6, 2, 18), 0.55)
-        self._tube_glow(sk, color, 1.0, scale)
-        g.fill_shape(self._tube_shape(sk, 4.4 * scale), core)
-        g.circle(sk.head[0], sk.head[1], sk.head_r - 2 * scale, color, 0.18, op=X.OP_ADD)

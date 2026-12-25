@@ -117,8 +117,10 @@ class ThemedMenuView:
         w, h = t.w, t.h
         t.ui_title(w / 2, 128, "STICK FIGURE", 80, frame=frame)
         t.ui_title(w / 2, 214, "FIGHTER", 80, color=t.palette["accent2"], frame=frame + 31)
-        t.ui_figure(200, 430, t.color_for_name("RUSH", 0), frame, scale=2.0, pose="attack", facing=1)
-        t.ui_figure(w - 200, 430, t.color_for_name("ZONE", 1), frame + 40, scale=2.0, pose="guard", facing=-1)
+        t.ui_figure(200, 430, t.color_for_name("RUSH", 0), frame, scale=2.0, pose="attack", facing=1,
+                    char_name="RUSH")
+        t.ui_figure(w - 200, 430, t.color_for_name("ZONE", 1), frame + 40, scale=2.0, pose="attack", facing=-1,
+                    char_name="ZONE")
         labels = ["VERSUS", "TRAINING", "REPLAYS", "SETTINGS", "QUIT"]
         subs = ["Two players, one keyboard", "Practice against the CPU", "Watch saved matches",
                 "Audio, controls, gameplay & visual theme", "Leave the game"]
@@ -157,7 +159,7 @@ class ThemedMenuView:
             t.ui_panel(x, y0, cw, ch, 1.0 if hovered else 0.0, col if hovered else None)
             pose = "victory" if locked else ("attack" if hovered else "idle")
             t.ui_figure(x + cw / 2, y0 + 168, col, frame + i * 17, scale=1.45, pose=pose,
-                        facing=1 if i < 2 else -1)
+                        facing=1 if i < 2 else -1, char_name=info["name"])
             t.text(x + cw / 2, y0 + 262, info["name"], 30, col, align="center", valign="middle",
                    role="title")
             t.text(x + cw / 2, y0 + 296, info["description"], 12, t.palette["text_dim"], align="center",
@@ -223,8 +225,9 @@ class ThemedMenuView:
                 continue
             col = self._char_color(char, pid)
             fx = cx + side * 150
-            t.ui_figure(fx, cy - 18 * scale, col, frame + pid * 30, scale=scale, pose="guard", facing=-side)
             name = get_character_stats(char).name
+            t.ui_figure(fx, cy - 18 * scale, col, frame + pid * 30, scale=scale, pose="guard", facing=-side,
+                        char_name=name)
             tag = ("CPU" if training else "P2") if pid else "P1"
             t.text(fx + side * 60 * scale, cy, f"{tag} {name}", 17, col,
                    align="left" if side > 0 else "right", valign="middle")

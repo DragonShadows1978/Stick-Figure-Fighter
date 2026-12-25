@@ -213,6 +213,9 @@ class FighterArt:
         self.players = {}
         self.paused = False
 
+    def begin(self, game_state):
+        self.paused = game_state.paused
+
     def sample(self, f, stage, freeze, ghost=False):
         actor = self.players.get(f.player_id)
         if actor is None or actor.fighter is not f:

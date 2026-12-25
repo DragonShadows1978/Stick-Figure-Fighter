@@ -86,7 +86,7 @@ class StickFighterGame:
                  p1_character: Optional[str] = None,
                  p2_character: Optional[str] = None,
                  training_mode: bool = False,
-                 use_sprites: Optional[bool] = None, pose_source: str = 'gait'):
+                 use_sprites: Optional[bool] = None, pose_source: Optional[str] = None):
         """Initialize the game."""
         self.display_name = display_name
         self.headless = headless
@@ -1753,11 +1753,13 @@ def main():
                        help='Start in training mode with CPU opponent')
     art = parser.add_mutually_exclusive_group()
     art.add_argument('--sprites', '--use-sprites', dest='use_sprites', action='store_true', default=None,
-                     help='Use PS1 eight-frame sprites instead of the live rig')
+                     help='Use PS1 eight-frame sprites instead of the stick figures')
     art.add_argument('--procedural', dest='use_sprites', action='store_false',
                      help='Use the procedural line renderer')
+    parser.add_argument('--robots', dest='pose_source', action='store_const', const='gait', default=None,
+                        help='Arena look with the PS5 robot fighters instead of the stick figures')
     parser.add_argument('--ps3-animator', dest='pose_source', action='store_const', const='animator',
-                        default='gait', help="Pose the live rig with PS3's Animator instead of the PS5 gait")
+                        help="The robot fighters posed by PS3's Animator instead of the PS5 gait")
 
     args = parser.parse_args()
 

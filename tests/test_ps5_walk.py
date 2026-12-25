@@ -220,8 +220,8 @@ def test_animator_source_reproduces_ps3_frames(sprites):
 
 
 @pytest.mark.parametrize('argv,source,sprites_flag', [
-    ([], 'gait', None), (['--ps3-animator'], 'animator', None), (['--sprites'], 'gait', True),
-    (['--procedural'], 'gait', False)])
+    ([], None, None), (['--robots'], 'gait', None), (['--ps3-animator'], 'animator', None),
+    (['--sprites'], None, True), (['--procedural'], None, False)])
 def test_command_line_pose_source(monkeypatch, argv, source, sprites_flag):
     seen = {}
 

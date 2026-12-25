@@ -14,7 +14,7 @@ from engine import DodgeType, FighterState
 from gfx import xrender as X
 from gfx.context import Gfx, Image, Shape
 from gfx.text import Face, FontStyle
-from poses import PoseAnimator, Skeleton
+from stick import Skeleton, StickAnimator, Performer, paint
 
 RGB = Tuple[int, int, int]
 
@@ -28,7 +28,6 @@ class FighterLook:
     counter: bool = False
     reflector: bool = False
     invincible: bool = False
-    blink: bool = False         # respawn invincibility blink phase
     hitstun: bool = False
     shield_stun: bool = False
     alpha: float = 1.0
@@ -113,7 +112,9 @@ class Theme:
         self.r = renderer
         self.g: Gfx = renderer.gfx
         self.w, self.h = renderer.width, renderer.height
-        self.anim = PoseAnimator()
+        self.anim = StickAnimator()
+        self._figures: Dict[tuple, Performer] = {}
+        self._flash: Dict[int, float] = {}
         self.fx = FxState()
         self.built = False
         self._stage_assets: Dict[str, dict] = {}
@@ -190,7 +191,10 @@ class Theme:
         flash = getattr(fighter, "_damage_flash_frames", 0)
         if flash > 0:
             fighter._damage_flash_frames = flash - 1
-            look.flash = min(1.0, flash / 4)
+        # Swells and fades instead of strobing
+        want = min(1.0, flash / 4)
+        was = self._flash.get(fighter.player_id, 0.0)
+        look.flash = self._flash[fighter.player_id] = was + max(-0.25, min(0.25, want - was))
         look.armor = fighter.super_armor_active
         look.counter = fighter.counter_active
         look.reflector = fighter.reflector_active
@@ -198,7 +202,8 @@ class Theme:
         look.shield_stun = fighter.state == FighterState.SHIELD_STUN
         look.invincible = fighter.invincible_frames > 0
         if fighter.invincible_frames > 0 and fighter.state != FighterState.DODGING:
-            look.blink = (fighter.invincible_frames // 4) % 2 == 0
+            ease = min(1.0, fighter.invincible_frames / 12)
+            look.alpha = 1 - ease * (0.3 - 0.3 * math.cos(self.fx.frame * 0.26))
         return look
 
     # ------------------------------------------------------------------ match frame
@@ -210,17 +215,9 @@ class Theme:
         fx.update_camera(game_state, self.w, self.h)
         sx, sy = self.r.shake_offset
 
-        skeletons: Dict[int, Skeleton] = {}
-        freeze = game_state.hit_freeze_frames
-        for f in game_state.fighters:
-            ox, oy = sx, sy
-            if freeze > 0:
-                v = 3 if freeze % 2 == 0 else -3
-                if f.grounded:
-                    ox += v
-                else:
-                    oy += v
-            skeletons[f.player_id] = self.anim.skeleton(f, f.position.x + ox, f.position.y + oy, fx.frame)
+        skeletons: Dict[int, Skeleton] = self.anim.skeletons(game_state)
+        if sx or sy:
+            skeletons = {k: sk.transformed(dx=sx, dy=sy) for k, sk in skeletons.items()}
         fx.update_trails(game_state, skeletons)
 
         stage = game_state.stage
@@ -249,6 +246,8 @@ class Theme:
             sk = skeletons[f.player_id]
             look = self.look_for(f)
             self.draw_fighter_aura(f, sk, look)
+            for ribbon in sk.swooshes:
+                self.draw_swoosh(f, ribbon, look)
             self.draw_fighter(f, sk, look)
             if f.state == FighterState.SHIELDING:
                 self.draw_shield(f, sk)
@@ -289,21 +288,32 @@ class Theme:
         pass
 
     def draw_fighter(self, fighter, sk: Skeleton, look: FighterLook):
-        if look.blink:
-            return
-        col = look.color if look.flash <= 0 else (255, 255, 255)
-        s = Shape()
-        for _, pts in sk.chains():
-            s.polyline(pts, 5)
-        s.circle(sk.head[0], sk.head[1], sk.head_r)
-        self.g.fill_shape(s, col, look.alpha)
+        col = tuple(int(c + (255 - c) * look.flash) for c in look.color)
+        self.paint_stick(sk, col, tuple(int(c * 0.62) for c in col), None, 0.0, look.alpha)
+
+    def paint_stick(self, sk: Skeleton, near: RGB, far: RGB, edge: Optional[RGB], edge_w: float,
+                    a: float = 1.0, edge_a: float = 1.0, offset: Tuple[float, float] = (0.0, 0.0), fill=None):
+        """
+        Paint the figure in layers: far limbs, body, near arm, each over its own
+        edge (an outline, or a rim light when offset). fill(shape, color, alpha)
+        overrides how the color goes down.
+        """
+        g = self.g
+        fill = fill or g.fill_shape
+        k = sk.depth
+        far = tuple(int(n + (f - n) * k) for n, f in zip(near, far))
+        for names, head, col in ((paint.FAR, False, far), (paint.BODY, True, near), (paint.ARM, False, near)):
+            if edge is not None:
+                g.fill_shape(paint.layer(sk, names, edge_w, *offset, head=head), edge, a * edge_a)
+            fill(paint.layer(sk, names, head=head), col, a)
+        if edge is not None:
+            fill(paint.shoulder(sk, edge_w), near, a)
+
+    def draw_swoosh(self, fighter, ribbon, look: FighterLook):
+        self.g.fill_shape(paint.swoosh(ribbon), look.color, 0.3 * look.alpha)
 
     def draw_afterimage(self, fighter, sk: Skeleton, dodge_type, alpha: float):
-        s = Shape()
-        for _, pts in sk.chains():
-            s.polyline(pts, 4)
-        s.circle(sk.head[0], sk.head[1], sk.head_r)
-        self.g.fill_shape(s, DODGE_COLORS.get(dodge_type, (200, 200, 220)), alpha * 0.6)
+        self.g.fill_shape(paint.whole(sk), DODGE_COLORS.get(dodge_type, (200, 200, 220)), alpha * 0.6)
 
     def draw_knockback_trail(self, fighter, pts):
         n = len(pts)
@@ -466,18 +476,21 @@ class Theme:
 
     def ui_figure(self, x, y, color: RGB, frame: int, scale: float = 1.0, pose: str = "idle",
                   facing: int = 1, char_name: Optional[str] = None):
-        """A stick figure for menus (character select, title screen, results)."""
-        from poses import POSE_IDLE, ATTACK_POSES, POSE_JUMP_STRETCH, skeleton_from_pose
-        from engine import AttackType
-        p = {"idle": POSE_IDLE, "victory": POSE_JUMP_STRETCH,
-             "attack": ATTACK_POSES[AttackType.SIDE_SPECIAL], "guard": ATTACK_POSES[AttackType.JAB]}.get(pose, POSE_IDLE)
-        sk = skeleton_from_pose(p, 0, 0, facing).transformed(scale=scale, pivot=(0, 0), dx=x,
-                                                             dy=y + math.sin(frame * 0.08) * 2 * scale)
-        self.draw_figure_static(sk, color, scale)
+        """
+        A living stick figure for menus: pose is idle, attack (shows off its
+        moves), guard, victory or defeat. (x, y) is about waist height.
+        """
+        key = (char_name, round(x), facing)
+        actor = self._figures.get(key)
+        if actor is None:
+            if len(self._figures) > 24:
+                self._figures.clear()
+            actor = self._figures[key] = Performer(char_name)
+        sk = actor.skeleton(pose, frame, facing)
+        self.draw_figure_static(sk.transformed(scale=scale, pivot=(0, 0), dx=x, dy=y + 40 * scale), color, scale)
 
     def draw_figure_static(self, sk: Skeleton, color: RGB, scale: float = 1.0):
-        s = Shape()
-        for _, pts in sk.chains():
-            s.polyline(pts, 5 * scale)
-        s.circle(sk.head[0], sk.head[1], sk.head_r)
-        self.g.fill_shape(s, color)
+        look = FighterLook(color=tuple(int(c) for c in color))
+        for ribbon in sk.swooshes:
+            self.draw_swoosh(None, ribbon, look)
+        self.draw_fighter(None, sk, look)

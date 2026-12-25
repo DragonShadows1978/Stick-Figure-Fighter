@@ -60,8 +60,8 @@ def results(theme, r, timer: int, selection: int, frame: int):
         col = t.color_for_name(name, pid)
         winner = r.winner == pid
         cx = w / 2 + side * 290
-        t.ui_figure(cx, 300, col, frame + pid * 20, scale=1.7, pose="victory" if winner else "idle",
-                    facing=-side)
+        t.ui_figure(cx, 300, col, frame + pid * 20, scale=1.7, pose="victory" if winner else "defeat",
+                    facing=-side, char_name=name)
         pw, ph = 300, 150
         px, py = cx - pw / 2, 420
         t.ui_panel(px, py, pw, ph, 1.0 if winner else 0.0, col if winner else None)

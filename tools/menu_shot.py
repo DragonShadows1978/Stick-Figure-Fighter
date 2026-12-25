@@ -54,7 +54,8 @@ def main():
         SCREENS[name](m)
         mr = MenuRenderer(r)
         mr.set_menu(m)
-        mr.render(args.frame)
+        for f in range(max(1, args.frame - 100), args.frame + 1):    # let the figures get into their acts
+            mr.render(f)
         _x11.XSync(r.display, 0)
         path = os.path.join(args.out, f"menu_{args.theme}_{name}.png")
         write_png(path, read_rgb(r.display, r.buffer, r.width, r.height))

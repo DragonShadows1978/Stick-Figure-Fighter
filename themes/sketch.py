@@ -28,6 +28,8 @@ from gfx.context import Shape
 from gfx.font import glyph_strokes
 from gfx.text import Face, FontStyle, _render_glyph
 
+from stick import paint
+
 from . import register
 from .base import FighterLook, Theme
 
@@ -1834,65 +1836,50 @@ class SketchTheme(Theme):
         for i in range(n - 1):
             s.circle(pts[i][0], pts[i][1], ws[i] / 2, 8)
 
-    def _figure(self, sk, J, scale: float = 1.0, ink_w: float = 3.5, eye: str = "dot", marker_w: float = 11.0):
-        """Ink + marker shapes for a skeleton with jitter table J (one boil tick)."""
-        s_ink, s_mark = Shape(), Shape()
-        ji = 2
-        amp = 1.4 * scale
-        mox = (2.0 + J[0] * 1.6) * scale
-        moy = (1.8 + J[1] * 1.3) * scale
-        for _, pts in sk.chains():
-            s_mark.polyline([(x + mox, y + moy) for x, y in pts], marker_w * scale)
-            dense = [(pts[0][0] + J[ji] * 0.7 * scale, pts[0][1] + J[ji + 1] * 0.7 * scale)]
-            ji += 2
-            for (ax, ay), (bx, by) in zip(pts, pts[1:]):
-                dx, dy = bx - ax, by - ay
-                L = math.hypot(dx, dy) or 1.0
-                nx, ny = -dy / L, dx / L
-                bend = J[ji] * amp * min(1.0, L / 26)
-                ji += 1
-                for t, k in ((0.34, 0.87), (0.67, 0.87)):
-                    dense.append((ax + dx * t + nx * bend * k, ay + dy * t + ny * bend * k))
-                dense.append((bx + J[ji] * 0.6 * scale, by + J[ji + 1] * 0.6 * scale))
-                ji += 2
-            (px, py), (ex, ey) = dense[-2], dense[-1]
-            d = math.hypot(ex - px, ey - py) or 1.0
-            o = (2.0 + 2.5 * abs(J[ji])) * scale
-            ji += 1
-            dense.append((ex + (ex - px) / d * o, ey + (ey - py) / d * o))
-            self._taper_line(s_ink, dense, ink_w * 1.15 * scale, ink_w * 0.6 * scale)
-        hx, hy = sk.head
-        r = sk.head_r
-        s_mark.circle(hx + mox, hy + moy, r + 1.0 * scale)
-        a0 = J[ji] * math.pi
-        turns = 1.12 + 0.06 * J[ji + 1]
-        ph = J[ji + 2] * 3
-        n = 22
-        prev = None
-        for i in range(n):
-            t = i / (n - 1)
-            ang = a0 + t * turns * 2 * math.pi
-            rr = r * (1 + 0.05 * math.sin(2 * ang + ph)) + t * 0.8 * scale
-            p = (hx + math.cos(ang) * rr, hy + math.sin(ang) * rr * 0.97)
-            w = ink_w * scale * (0.35 + 0.7 * math.sin(math.pi * t) ** 0.5)
-            if prev is not None:
-                s_ink.segment(prev[0][0], prev[0][1], p[0], p[1], prev[1], w, caps=False)
-                s_ink.circle(p[0], p[1], w / 2, 8)
-            prev = (p, w)
-        f = sk.facing
-        ex, ey = hx + f * r * 0.42, hy - r * 0.12
-        if eye == "x":
-            e = 2.6 * scale
-            s_ink.segment(ex - e, ey - e, ex + e, ey + e, 1.8 * scale)
-            s_ink.segment(ex - e, ey + e, ex + e, ey - e, 1.8 * scale)
-        else:
-            s_ink.circle(ex, ey, 2.0 * scale, 10)
-        return s_ink, s_mark
+    def _boil(self, sk, J, k: float):
+        """The same figure redrawn by hand: every stroke wanders a little, differently each tick."""
+        n = [0]
+
+        def j():
+            n[0] = (n[0] + 1) % len(J)
+            return J[n[0]]
+        curves = {}
+        for name, pts in sk.curves.items():
+            a, b, c = j() * 0.9 * k, j() * 0.9 * k, j() * 1.0 * k
+            m = max(1, len(pts) - 1)
+            out = []
+            for i, (x, y) in enumerate(pts):
+                t = i / m
+                bow = math.sin(math.pi * t) * c
+                out.append((x + a * (1 - t) + b * t + bow, y + b * (1 - t) - a * t - bow * 0.6))
+            curves[name] = out
+        out = sk.transformed()
+        out.curves = curves
+        out.head = (sk.head[0] + j() * 0.7 * k, sk.head[1] + j() * 0.7 * k)
+        out.head_r = sk.head_r * (1 + j() * 0.018)
+        return out
+
+    def _ink_figure(self, sk, J, color, ink, a: float):
+        """Marker-colored sticks inside a pen outline that never sits quite still."""
+        k = sk.line / 8.6
+        pen = self._boil(sk, J, k)
+
+        def marker(shape, col, alpha):
+            # paper first, so the ink underneath doesn't muddy the marker
+            self.g.fill_shape(shape, PAPER_HI, alpha)
+            self._marker(shape, col, alpha)
+        far = _mix(color, (70, 60, 66), 0.42)
+        self.paint_stick(pen, color, far, ink, 1.9 * k, a, fill=marker)
+        # a second, lighter pass of the pen that misses by a hair
+        s = Shape()
+        hx, hy = pen.head
+        s.arc(hx + J[3] * k, hy + J[4] * k, pen.head_r + 1.6 * k, 1.1 * k, J[5] * 3.1, J[5] * 3.1 + 3.6, 18)
+        self.g.fill_shape(s, ink, 0.6 * a)
 
     def draw_fighter_aura(self, fighter, sk, look: FighterLook):
         g = self.g
         sx, sy = self.r.shake_offset
-        if fighter.grounded and not look.blink:
+        if fighter.grounded:
             fy = fighter.position.y + 40 + sy
             g.stamp(self.spr_smudge, fighter.position.x + sx, fy + 1, GRAPHITE, 0.3, scale_x=0.55, scale_y=0.5,
                     op=X.OP_OVER)
@@ -1902,11 +1889,7 @@ class SketchTheme(Theme):
             pulse = 0.75 + 0.25 * math.sin(f * 0.4)
             g.stamp(self.spr_blob, cx, cy - 10, _on_paper((255, 206, 60)), 0.5 * pulse, scale_x=1.0, scale_y=1.3,
                     angle=f * 0.05, op=X.OP_OVER)
-            s = Shape()
-            for _, pts in sk.chains():
-                s.polyline(pts, 22)
-            s.circle(sk.head[0], sk.head[1], sk.head_r + 10)
-            g.fill_shape(s, _on_paper((255, 190, 30)), 0.6 * pulse)
+            g.fill_shape(paint.whole(sk, 7), _on_paper((255, 190, 30)), 0.6 * pulse)
             for k in range(3):
                 ang = f * 0.09 + k * 2.09
                 g.stamp(self.spr_star[k], cx + math.cos(ang) * 34, cy - 10 + math.sin(ang) * 44, (200, 130, 10),
@@ -1914,19 +1897,12 @@ class SketchTheme(Theme):
 
     def draw_fighter(self, fighter, sk, look: FighterLook):
         g = self.g
-        f = self.fx.frame
-        pid = fighter.player_id
-        J = self._jit(pid + 1, f // 4)
-        a = 0.3 if look.blink else look.alpha
-        ink = INK
-        if look.flash > 0:
-            ink = _mix(INK, RED_PEN, look.flash)
-        s_ink, s_mark = self._figure(sk, J, eye="x" if look.hitstun else "dot")
-        if look.flash > 0:
-            g.fill_shape(s_mark, _mix(_on_paper(look.color), (255, 120, 120), look.flash * 0.5), 0.72 * a)
-        else:
-            self._marker(s_mark, look.color, a)
-        g.fill_shape(s_ink, ink, a)
+        f = self.fx.frame if fighter is not None else self._ui_frame
+        J = self._jit(fighter.player_id + 1 if fighter is not None else _h32(*look.color), f // 5)
+        a = look.alpha
+        ink = _mix(INK, RED_PEN, look.flash)
+        color = look.color if look.flash <= 0 else _mix(look.color, (255, 150, 150), round(look.flash * 4) / 4 * 0.6)
+        self._ink_figure(sk, J, color, ink, a)
         if look.hitstun or look.shield_stun:
             hx, hy = sk.head
             s = Shape()
@@ -1943,16 +1919,17 @@ class SketchTheme(Theme):
                 g.stamp(self.spr_star[k], hx + math.cos(ang) * 20, hy - 18 + math.sin(ang) * 6, (230, 150, 20), 0.95,
                         scale_x=0.32, angle=f * 0.1, op=X.OP_OVER)
 
+    def draw_swoosh(self, fighter, ribbon, look: FighterLook):
+        """Speed lines: a marker smear with a few quick pen strokes along the arc."""
+        g = self.g
+        g.fill_shape(paint.swoosh(ribbon, 0.8), _on_paper(look.color), 0.34 * look.alpha)
+        for inset, w, al in ((0.0, 2.6, 0.85), (0.26, 1.7, 0.6), (0.52, 1.2, 0.4)):
+            g.fill_shape(paint.swoosh_edge(ribbon, w, inset), INK, al * look.alpha)
+
     def draw_afterimage(self, fighter, sk, dodge_type, alpha: float):
         """Eraser smudge: a gray ghost where the figure was drawn and rubbed out."""
-        s, s2 = Shape(), Shape()
-        for _, pts in sk.chains():
-            s.polyline(pts, 9)
-            s2.polyline([(x + 2.5, y + 1) for x, y in pts], 2.2)
-        s.circle(sk.head[0], sk.head[1], sk.head_r + 4)
-        s2.ring(sk.head[0] + 2.5, sk.head[1] + 1, sk.head_r, 2.0)
-        self.g.fill_shape(s, (196, 190, 178), alpha * 0.55)
-        self.g.fill_shape(s2, GRAPHITE, alpha * 0.32)
+        self.g.fill_shape(paint.whole(sk), (196, 190, 178), alpha * 0.6)
+        self.g.fill_shape(paint.whole(sk.transformed(dx=2.5, dy=1), width=0.26), GRAPHITE, alpha * 0.3)
 
     def draw_knockback_trail(self, fighter, pts):
         n = len(pts)
@@ -2377,13 +2354,7 @@ class SketchTheme(Theme):
         self._ui_frame = frame
         g.blit(self._menu_assets(), -PAD_X, -PAD_Y, op=X.OP_SRC)
         # a doodled stick figure in the corner that waves (line boil + arm swing)
-        from poses import POSE_IDLE, skeleton_from_pose
-        sk = skeleton_from_pose(POSE_IDLE, 0, 0, -1)
-        wave = math.sin(frame * 0.12)
-        sk.front_elbow = (sk.neck[0] - 14, sk.neck[1] - 12)
-        sk.front_hand = (sk.neck[0] - 18 + wave * 8, sk.neck[1] - 34)
-        sk = sk.transformed(scale=0.72, pivot=(0, 0), dx=1240, dy=548)
-        self.draw_figure_static(sk, DEFAULT_COLORS[1], 0.75)
+        self.ui_figure(1236, 520, DEFAULT_COLORS[1], frame, 0.72, "victory", -1, "FLEX")
         # boiling margin stars
         for i, (x, y) in enumerate(((60, 320), (1220, 260), (1150, 420))):
             g.stamp(self.spr_star[(frame // 8 + i) % 3], x, y, BALLPOINT if i else RED_PEN, 0.8, scale_x=0.38,
@@ -2578,9 +2549,3 @@ class SketchTheme(Theme):
             s = Shape()
             self._sketch_poly(s, self._wobbly_rect(x - 10, y - 10, w + 20, h + 32, J, 2.5), 2.6, J, 10)
             g.fill_shape(s, RED_PEN, 0.9)
-
-    def draw_figure_static(self, sk, color: RGB, scale: float = 1.0):
-        J = self._jit(_h32(*color), self._ui_frame // 5)
-        s_ink, s_mark = self._figure(sk, J, scale=scale)
-        self._marker(s_mark, tuple(int(c) for c in color))
-        self.g.fill_shape(s_ink, INK)

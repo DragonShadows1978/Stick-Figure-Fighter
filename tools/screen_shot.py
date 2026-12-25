@@ -80,7 +80,8 @@ def main():
     res = MatchResults(winner=0, p1_character="RUSH", p2_character="ZONE", p1_stocks=2, p2_stocks=0,
                        p1_damage=87.5, p2_damage=142.0, p1_max_combo=6, p2_max_combo=3, total_frames=9420,
                        stage_name="final_destination")
-    screens.results(t, res, 90, 0, 200)
+    for f in range(100, 201):
+        screens.results(t, res, 90, 0, f)
     save("results")
     r.close()
 

@@ -19,6 +19,8 @@ from gfx.cache import cached
 from gfx.context import Shape
 from gfx.text import Face, FontStyle
 
+from stick import paint
+
 from . import register
 from .base import DODGE_COLORS, FighterLook, Theme
 
@@ -1162,32 +1164,6 @@ class SilhouetteTheme(Theme):
 
     # ------------------------------------------------------------------ fighters
 
-    def _body(self, sk, grow: float = 0.0, dx: float = 0.0, dy: float = 0.0, s: float = 1.0) -> Shape:
-        """The silhouette: tapered limbs, a solid torso, a filled head and little foot wedges."""
-        sh = Shape()
-        f = sk.facing
-        hx0, hy0 = sk.hip
-        hip = (hx0 + dx, hy0 + dy)
-        neck = (sk.neck[0] + dx, sk.neck[1] + dy)
-        g2 = grow
-        for knee, foot in ((sk.back_knee, sk.back_foot), (sk.front_knee, sk.front_foot)):
-            kx, ky = knee[0] + dx, knee[1] + dy
-            fx, fy = foot[0] + dx, foot[1] + dy
-            sh.segment(hip[0], hip[1], kx, ky, (9.6 + g2) * s, (8.0 + g2) * s)
-            sh.segment(kx, ky, fx, fy, (8.0 + g2) * s, (5.0 + g2) * s)
-            sh.segment(fx, fy, fx + f * 7.0 * s, fy + 0.6 * s, (5.0 + g2) * s, (2.4 + g2) * s)
-        for elbow, hand in ((sk.back_elbow, sk.back_hand), (sk.front_elbow, sk.front_hand)):
-            ex, ey = elbow[0] + dx, elbow[1] + dy
-            hx, hy = hand[0] + dx, hand[1] + dy
-            sh.segment(neck[0], neck[1], ex, ey, (8.4 + g2) * s, (6.6 + g2) * s)
-            sh.segment(ex, ey, hx, hy, (6.6 + g2) * s, (3.4 + g2) * s)
-            sh.circle(hx, hy, (2.9 + g2 * 0.5) * s)
-        sh.segment(neck[0], neck[1], hip[0], hip[1], (12.5 + g2) * s, (9.6 + g2) * s)
-        hdx, hdy = sk.head[0] + dx, sk.head[1] + dy
-        sh.segment(neck[0], neck[1], hdx, hdy, (5.2 + g2) * s, (5.2 + g2) * s)
-        sh.circle(hdx, hdy, sk.head_r + g2 * 0.5 * s)
-        return sh
-
     def _light_dir(self, x, y, light=None):
         lx, ly = light or self._light()
         dx, dy = lx - x, ly - y
@@ -1196,20 +1172,17 @@ class SilhouetteTheme(Theme):
             return 0.0, -1.0
         return dx / d, dy / d
 
-    def _silhouette(self, sk, rim_col, body_col, a: float, s: float = 1.0, glow_a: float = 0.2,
-                    light=None, eye: bool = True, eye_col=None):
+    def _silhouette(self, sk, rim_col, body_col, a: float, glow_a: float = 0.2, light=None):
+        """A dark stick figure with colored light catching the side that faces the sun."""
         g = self.g
+        k = sk.line / 8.6
         cx, cy = sk.center
         ux, uy = self._light_dir(cx, cy, light)
         if glow_a > 0:
-            g.stamp(self.spr_glow, cx + ux * 6 * s, cy - 6 * s + uy * 6 * s, rim_col, glow_a * a,
-                    scale_x=1.15 * s, scale_y=1.55 * s)
-        off = 2.6 * s
-        g.fill_shape(self._body(sk, 1.6, ux * off, uy * off, s), rim_col, a)
-        g.fill_shape(self._body(sk, 0.0, 0.0, 0.0, s), body_col, a)
-        if eye:
-            hx, hy = sk.head
-            g.stamp(self.spr_eye, hx + sk.facing * sk.head_r * 0.45, hy - 1.5 * s, eye_col or rim_col, a)
+            g.stamp(self.spr_glow, cx + ux * 6 * k, cy - 6 * k + uy * 6 * k, rim_col, glow_a * a,
+                    scale_x=1.2 * k, scale_y=1.6 * k)
+        self.paint_stick(sk, body_col, _mix(body_col, rim_col, 0.12), rim_col, 1.3 * k, a,
+                         offset=(ux * 1.9 * k, uy * 1.9 * k))
 
     def draw_fighter_aura(self, fighter, sk, look: FighterLook):
         if look.armor:
@@ -1218,17 +1191,17 @@ class SilhouetteTheme(Theme):
             self.g.stamp(self.spr_glow_soft, cx, cy - 8, (255, 186, 70), 0.6 * pulse, scale_x=0.85, scale_y=1.05)
 
     def draw_fighter(self, fighter, sk, look: FighterLook):
-        a = 0.4 if look.blink else 1.0
+        a = look.alpha
         col = (255, 200, 90) if look.armor else look.color
-        rim = _mix(col, (255, 255, 255), 0.28)
-        body = self._ink()
+        rim = _mix(col, (255, 255, 255), 0.22)
+        body = _mix(self._ink() if fighter is not None else INK_DUSK, col, 0.16)
         if look.flash > 0:
             rim = _mix(rim, (255, 255, 255), look.flash)
             body = _mix(body, (255, 244, 230), look.flash * 0.75)
         if look.armor:
             pulse = 0.65 + 0.35 * math.sin(self.fx.frame * 0.35)
-            self.g.fill_shape(self._body(sk, 7.0), (255, 190, 80), 0.22 * pulse * a, op=X.OP_ADD)
-        self._silhouette(sk, rim, body, a, glow_a=0.22, eye_col=_mix(col, (255, 255, 255), 0.6))
+            self.g.fill_shape(paint.whole(sk, 3.5), (255, 190, 80), 0.22 * pulse * a, op=X.OP_ADD)
+        self._silhouette(sk, rim, body, a, glow_a=0.24, light=None if fighter is not None else (SUN_X, SUN_Y))
         if look.shield_stun:
             hx, hy = sk.head
             f = self.fx.frame
@@ -1237,9 +1210,16 @@ class SilhouetteTheme(Theme):
                 self.g.stamp(self.spr_glint, hx + math.cos(ang) * 18, hy - 16 + math.sin(ang) * 5,
                              (255, 226, 150), 0.9)
 
+    def draw_swoosh(self, fighter, ribbon, look: FighterLook):
+        g = self.g
+        lite = _mix(look.color, (255, 246, 226), 0.5)
+        g.fill_shape(paint.swoosh(ribbon), look.color, 0.3 * look.alpha, op=X.OP_ADD)
+        g.fill_shape(paint.swoosh(ribbon, 0.45), lite, 0.3 * look.alpha, op=X.OP_ADD)
+        g.fill_shape(paint.swoosh_edge(ribbon, 2.6), lite, 0.85 * look.alpha)
+
     def draw_afterimage(self, fighter, sk, dodge_type, alpha: float):
         col = _mix(DODGE_COLORS.get(dodge_type, (170, 190, 240)), (150, 186, 240), 0.55)
-        self.g.fill_shape(self._body(sk, 0.0), col, alpha * 0.42)
+        self.g.fill_shape(paint.whole(sk), col, alpha * 0.42)
 
     def draw_knockback_trail(self, fighter, pts):
         col = self.character_color(fighter)
@@ -1656,8 +1636,3 @@ class SilhouetteTheme(Theme):
         g.fill_rect(x, y + h - 1, w, 1, edge, ea)
         g.fill_rect(x, y, 1, h, edge, ea)
         g.fill_rect(x + w - 1, y, 1, h, edge, ea)
-
-    def draw_figure_static(self, sk, color: RGB, scale: float = 1.0):
-        rim = _mix(color, (255, 255, 255), 0.28)
-        self._silhouette(sk, rim, INK_DUSK, 1.0, s=scale, glow_a=0.28, light=(SUN_X, SUN_Y),
-                         eye_col=_mix(color, (255, 255, 255), 0.6))
