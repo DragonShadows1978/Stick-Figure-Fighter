@@ -21,25 +21,40 @@ RING = 0.74         # ring-head line weight relative to the limbs
 
 
 def stroke(shape: Shape, pts: Sequence[Tuple[float, float]], width: float) -> Shape:
-    """One round-ended stroke of even width along a dense polyline."""
+    """
+    One round-ended stroke of even width along a smooth polyline: a mitred
+    strip, with round joins only at the ends and wherever it bends sharply.
+    """
     p = np.asarray(pts, np.float64)
-    a, b = p[:-1], p[1:]
-    d = b - a
+    d = p[1:] - p[:-1]
     n = np.hypot(d[:, 0], d[:, 1])
-    keep = n > 1e-6
-    a, b, d, n = a[keep], b[keep], d[keep], n[keep]
+    keep = n > 0.05
+    p = np.concatenate([p[:1], p[1:][keep]])
+    d = d[keep] / n[keep][:, None]
     h = width / 2
-    if len(a):
-        off = np.stack([-d[:, 1], d[:, 0]], axis=1) * (h / n)[:, None]
-        p1, p2, p3, p4 = a + off, b + off, b - off, a - off
+    dots = p[[0, -1]]
+    if len(d):
+        nrm = np.stack([-d[:, 1], d[:, 0]], axis=1)
+        a, b = nrm[:-1], nrm[1:]
+        turn = np.sum(a * b, axis=1)
+        smooth_join = turn > 0.9
+        m = a + b
+        m /= np.maximum(np.hypot(m[:, 0], m[:, 1]), 1e-6)[:, None]
+        m /= np.maximum(np.sum(m * a, axis=1), 0.5)[:, None]
+        start, end = nrm.copy(), nrm.copy()
+        start[1:][smooth_join] = m[smooth_join]
+        end[:-1][smooth_join] = m[smooth_join]
+        start, end = start * h, end * h
+        q, r = p[:-1], p[1:]
+        p1, p2, p3, p4 = q + start, r + end, r - end, q - start
         shape.chunks.append(np.concatenate([p1, p2, p3], axis=1))
         shape.chunks.append(np.concatenate([p1, p3, p4], axis=1))
-    k = max(10, min(32, int(width * 0.9) + 6))
+        dots = np.concatenate([dots, p[1:-1][~smooth_join]])
+    k = max(10, min(28, int(width * 0.8) + 6))
     c, s = _unit(k)
-    m = len(p)
-    arr = np.empty((m, k, 6))
-    arr[:, :, 0], arr[:, :, 1] = p[:, 0:1], p[:, 1:2]
-    x, y = p[:, 0:1] + c * h, p[:, 1:2] + s * h
+    arr = np.empty((len(dots), k, 6))
+    arr[:, :, 0], arr[:, :, 1] = dots[:, 0:1], dots[:, 1:2]
+    x, y = dots[:, 0:1] + c * h, dots[:, 1:2] + s * h
     arr[:, :, 2], arr[:, :, 3], arr[:, :, 4], arr[:, :, 5] = x[:, :-1], y[:, :-1], x[:, 1:], y[:, 1:]
     shape.chunks.append(arr.reshape(-1, 6))
     return shape

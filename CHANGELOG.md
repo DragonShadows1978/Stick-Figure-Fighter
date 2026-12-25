@@ -30,3 +30,10 @@
   byte-identical to the offscreen encode; tests 127 passed plus test_headless_match (> 50,000 FPS bar), which fails and
   passes on both old and new code at load average ~12. AI walk-offs rose from 2 to 70 of 106 stock losses over 21
   seeds: the policies were trained with the bug.
+- 2026-12-25 | Stick figures (David: "I want actual stick figures with fluid movement. Right now it's less stick figure
+  like.") The fighters are redrawn as stick figures in every look and in the menus (new `stick/` package): one line
+  weight, solid or ring heads, curved limbs of fixed length. Each character has its own build, stance, walk and 13 move
+  clips; feet stay planted, turns go through edge-on, hits tumble, and rolls touch the floor. The PS5 robots stay behind
+  `--robots`. The simulation and AI interface are unchanged. tests/test_stick.py holds the motion rules: a foot planted
+  (within 1 px) on at least 95% of walking frames, turns over 3 or more frames, hit-freeze shake at most 3 px per frame,
+  damage flash at most 0.25 per frame, nothing below the floor. New tools: motion_sheet.py, record_clip.py.

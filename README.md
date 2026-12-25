@@ -26,7 +26,7 @@ policy.py, trainer.py, experience.py, self_play.py, train_self_play.py, evaluate
                    PPO self-play training (PyTorch)
 tensor_gpu.py      Experimental CuPy autograd (only evaluate.py touches it, for set_device)
 
-gfx/, themes/, poses.py, menu_view.py, screens.py
+gfx/, themes/, stick/, menu_view.py, screens.py
                    Theme system and XRender graphics (see "Visual themes")
 
 tests/             pytest: engine unit tests, golden-trace regression, character tests
@@ -40,10 +40,10 @@ HUD, menus and fonts all change together.
 
 | Theme | Look |
 |---|---|
-| **Neon Arcade** | Glowing light-tube fighters. Battlefield is a synthwave sunset with a scrolling grid; Final Destination is a cyber void with a wireframe planet |
-| **Sketchbook** | Everything drawn in a school notebook: ink fighters with line boil, marker colors, comic hit bursts |
+| **Neon Arcade** | Fighters are glowing light tubes. Battlefield is a synthwave sunset with a scrolling grid; Final Destination is a cyber void with a wireframe planet |
+| **Sketchbook** | Everything drawn in a school notebook: marker-colored fighters with a wobbling pen outline, comic hit bursts |
 | **Silhouette** | Painterly dusk and moonlit skies with layered haze; fighters are silhouettes with a colored rim light |
-| **Classic** | The original look; also the automatic fallback when the X server lacks XRender |
+| **Classic** | The arena backdrops with cel-shaded fighters; also the automatic fallback when the X server lacks XRender |
 
 Press **F9** anywhere to cycle themes, or pick one under Settings → Gameplay →
 Visual Theme. `SFF_THEME=sketch python3 main.py` overrides it for one run.
@@ -59,10 +59,36 @@ Layout:
 ```
 gfx/        XRender bindings, Gfx drawing context, numpy rasterizer, stroke font, asset cache
 themes/     base.py (theme interface + match orchestration), neon.py, sketch.py, silhouette.py, classic.py
-poses.py    pose tables, Skeleton, PoseAnimator (walk cycle, attack phases, tumble)
+stick/      the fighters: proportions, moves, motion and drawing (see below)
 menu_view.py, screens.py   menus and in-game screens built from the active theme's UI kit
 tools/      theme_shot.py, menu_shot.py, screen_shot.py: render any theme/screen to PNG
+            motion_sheet.py: contact sheets of any move; record_clip.py: 60 fps mp4 of a fight or menu
 ```
+
+### The fighters
+
+Every look draws the same stick figures: one line weight, a big solid or ring
+head, long limbs that bend in curves, and the far arm and leg a shade darker.
+
+| | Build | Moves like |
+|---|---|---|
+| **RUSH** | Small, solid head | A boxer on their toes; flips on the second jump |
+| **ZONE** | Tall and thin, ring head | Loose and upright; twirls |
+| **GRAB** | Thick lines, big solid head | A hunched heavyweight; heaves everything |
+| **FLEX** | Even build, ring head | A martial artist; spins and kicks |
+
+```
+stick/body.py     proportions and the pose solver (fixed bone lengths, knees from two-bone IK)
+stick/moves.py    the animation data: stance, walk, and a clip for each of the 13 moves per character
+stick/motion.py   what plays when: planted feet, stride matched to ground speed, blending, follow-through
+stick/paint.py    figure -> shapes for the XRender themes; arena.py paints the Classic look with Cairo
+```
+
+To change a move, edit its keyframes in `stick/moves.py` and look at the result:
+`python3 tools/motion_sheet.py out.png --char RUSH --moves ftilt,uair`.
+
+Older fighters stay available: `--robots` (PS5 gait), `--ps3-animator`,
+`--sprites` and `--procedural`. They use the Classic look.
 
 ## Characters
 
