@@ -15,7 +15,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from engine import FighterState, GameLoop, InputState  # noqa: E402
+from engine import FOOT_OFFSET, FighterState, GameLoop, InputState  # noqa: E402
 from gfx.capture import read_rgb, write_png  # noqa: E402
 from match_setup import create_game  # noqa: E402
 from renderer import X11Renderer  # noqa: E402
@@ -66,7 +66,7 @@ def wire_effects(loop, r):
     loop.on_hit = on_hit
     loop.on_projectile_hit = on_proj
     loop.on_reflect = lambda p, f, x, y: r.add_reflect_effect(x, y)
-    loop.on_land = lambda f, x, y: r.add_landing_dust(x, y)
+    loop.on_land = lambda f, x, y: r.add_landing_dust(x, y + FOOT_OFFSET)
 
 
 def inject_effects(r, game):
@@ -75,7 +75,7 @@ def inject_effects(r, game):
     for i, dmg in enumerate((6, 15, 25, 35)):
         r.add_hit_effect(x=200 + i * 140, y=300, knockback_magnitude=6 + i * 5, angle=30 + i * 20,
                          attacker_color=(255, 255, 255), damage=dmg)
-    r.add_landing_dust(w - 380, 510)
+    r.add_landing_dust(w - 380, 550)
     r.add_reflect_effect(w - 220, 300)
     r.add_frame_advantage_effect(w - 120, 330, 4)
     r.add_frame_advantage_effect(w - 60, 330, -6)

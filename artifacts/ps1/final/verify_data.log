@@ -1,0 +1,27 @@
+BASE source files 55 changed ['input_system.py', 'main.py', 'renderer.py', 'sprite_system.py']
+artifacts/ps1/lead/wt_inputs.sha256 unchanged 119
+artifacts/ps1/baseline/harness.sha256 unchanged 3
+artifacts/ps1/final/delivery.sha256 unchanged 17
+trace.json byte-identical
+trace.jsonl byte-identical
+checkpoints.json byte-identical
+checkpoints 49 ticks 5880
+same replay readback, altered intervals 37 saved checker RED, exit 1
+artifacts/ps1/baseline verified ticks 3600 trace 89f6fd9cd85cc8c86d3b206687ff2db17c822e80cb39f0fc767ff5672f454fdb
+artifacts/ps1/baseline offscreen timestamps 7202 presents/tick 2 tick-end elapsed_ns 90129849070
+artifacts/ps1/baseline/pacing.json frames 3600 p50/p99 ns 11673234.5 28342297.34 over 20 ms 1800 over 33.3 ms 0 elapsed_ns 44842485241 flags [False, False, True]
+artifacts/ps1/baseline/pacing_2.json frames 3600 p50/p99 ns 11732566.0 28617966.39 over 20 ms 1800 over 33.3 ms 0 elapsed_ns 45287363829 flags [False, False, True]
+artifacts/ps1/final verified ticks 3600 trace 89f6fd9cd85cc8c86d3b206687ff2db17c822e80cb39f0fc767ff5672f454fdb
+artifacts/ps1/final offscreen timestamps 3601 presents/tick 1 tick-end elapsed_ns 60000613552
+artifacts/ps1/final/pacing.json frames 3600 p50/p99 ns 16665318.0 16925721.61 over 20 ms 0 over 33.3 ms 0 elapsed_ns 60000613552 flags [True, True, True]
+1 d action_tick None -> 1 WALKING dx/dy 4.0 0
+1 Space action_tick None -> 1 JUMPING dx/dy 0.0 -13.899999999999977
+1 j action_tick None -> 1 ATTACKING dx/dy 0 0
+1 k action_tick None -> 1 SPECIAL dx/dy 0 0
+1 l action_tick None -> 1 SHIELDING dx/dy 0 0
+2 Left action_tick None -> 1 WALKING dx/dy -2.7999999999999545 0
+2 Return action_tick None -> 1 JUMPING dx/dy 0.0 -12.399999999999977
+2 KP_1 action_tick None -> 1 ATTACKING dx/dy 0 0
+pytest passes by module Counter({'tests/test_cycle20_final.py': 18, 'tests/test_ps1.py': 15, 'test_characters.py': 12, 'tests/test_sprite_system.py': 11, 'tests/test_adversarial_properties.py': 10, 'tests/test_cycle13_adversarial.py': 5})
+same nine display errors ['test_effects_comprehensive.py::test_counter_reflector', 'test_effects_comprehensive.py::test_dodge_afterimages', 'test_effects_comprehensive.py::test_hit_effects', 'test_effects_comprehensive.py::test_knockback_trails', 'test_effects_comprehensive.py::test_landing_dust', 'test_effects_comprehensive.py::test_projectile_rendering', 'test_effects_comprehensive.py::test_shield_visualization', 'test_effects_comprehensive.py::test_super_armor', 'test_visual_effects.py::test_visual_effects']
+Data readback complete

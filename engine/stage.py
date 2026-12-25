@@ -2,6 +2,7 @@
 from dataclasses import dataclass, field
 from typing import Dict, List, Tuple
 
+from .config import FOOT_OFFSET
 from .geometry import AABB, Vector2
 
 
@@ -22,6 +23,15 @@ class Platform:
     def surface_y(self) -> float:
         """Y position of the top surface."""
         return self.y
+
+    def overlaps_x(self, hurtbox: AABB) -> bool:
+        """True if any part of the hurtbox is above/below this platform horizontally."""
+        return hurtbox.right >= self.x and hurtbox.left <= self.x + self.width
+
+    @property
+    def standing_y(self) -> float:
+        """position.y of a fighter standing here, for the default foot offset."""
+        return self.y - FOOT_OFFSET
 
     @property
     def contact_zone_y(self) -> float:

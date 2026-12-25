@@ -1,0 +1,17 @@
+main left walk exit 13 213.5 510.0 grounded False FALLING None end blast 51 PASS
+main left tilt exit 13 213.5 510.0 grounded False ATTACKING FORWARD_TILT end blast 51 PASS
+main right walk exit 13 1066.5 510.0 grounded False FALLING None end blast 51 PASS
+main right tilt exit 13 1066.5 510.0 grounded False ATTACKING FORWARD_TILT end blast 51 PASS
+left left walk exit 13 273.5 380.0 grounded False FALLING None end main 36 PASS
+left left tilt exit 13 273.5 380.0 grounded False ATTACKING FORWARD_TILT end main 36 PASS
+left right walk exit 13 506.5 380.0 grounded False FALLING None end main 36 PASS
+left right tilt exit 13 506.5 380.0 grounded False ATTACKING FORWARD_TILT end main 36 PASS
+right left walk exit 13 753.5 380.0 grounded False FALLING None end main 36 PASS
+right left tilt exit 13 753.5 380.0 grounded False ATTACKING FORWARD_TILT end main 36 PASS
+right right walk exit 13 986.5 380.0 grounded False FALLING None end main 36 PASS
+right right tilt exit 13 986.5 380.0 grounded False ATTACKING FORWARD_TILT end main 36 PASS
+top left walk exit 13 473.5 250.0 grounded False FALLING None end left 36 PASS
+top left tilt exit 13 473.5 250.0 grounded False ATTACKING FORWARD_TILT end left 36 PASS
+top right walk exit 13 806.5 250.0 grounded False FALLING None end right 36 PASS
+top right tilt exit 13 806.5 250.0 grounded False ATTACKING FORWARD_TILT end right 36 PASS
+F1 PASS 16 of 16

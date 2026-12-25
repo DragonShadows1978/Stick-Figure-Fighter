@@ -1,9 +1,4 @@
-"""
-Stick Figure Fighter - Input System
-
-Handles keyboard input via X11 and maps to game actions.
-Supports multiple players with configurable key bindings.
-"""
+"""Stick Figure Fighter - Input System"""
 import ctypes
 from ctypes import c_void_p, c_int, c_char_p, c_ulong, POINTER, byref
 from typing import Dict, List, Optional, Callable
@@ -12,22 +7,17 @@ from enum import Enum, auto
 
 from game_engine import InputState, Fighter
 
-
-# =============================================================================
-# X11 KEYBOARD QUERY
-# =============================================================================
-
 _x11 = ctypes.CDLL("libX11.so.6")
 
 Display = c_void_p
 Window = c_ulong
 KeySym = c_ulong
 
-
+# Prior art: MIT X11 (1987), XQueryKeymap. PS1 uses unsigned bytes at the ctypes boundary.
+# Unverified — lead to check "XQueryKeymap keys_return 32 bytes".
 class KeyboardStateArray(ctypes.Structure):
     """32-byte array for keyboard state."""
-    _fields_ = [("data", ctypes.c_char * 32)]
-
+    _fields_ = [("data", ctypes.c_ubyte * 32)]
 
 _x11.XOpenDisplay.argtypes = [c_char_p]
 _x11.XOpenDisplay.restype = Display
@@ -44,21 +34,14 @@ _x11.XKeysymToKeycode.restype = ctypes.c_ubyte
 _x11.XDefaultRootWindow.argtypes = [Display]
 _x11.XDefaultRootWindow.restype = Window
 
-
-# =============================================================================
-# KEY DEFINITIONS
-# =============================================================================
-
-# X11 KeySyms for common keys
 class KeySym:
     """X11 KeySym constants."""
-    # Arrow keys
+
     Left = 0xff51
     Up = 0xff52
     Right = 0xff53
     Down = 0xff54
 
-    # Function keys
     Escape = 0xff1b
     Return = 0xff0d
     Tab = 0xff09
@@ -66,7 +49,6 @@ class KeySym:
     Delete = 0xffff
     Space = 0x0020
 
-    # Modifiers
     Shift_L = 0xffe1
     Shift_R = 0xffe2
     Control_L = 0xffe3
@@ -74,7 +56,6 @@ class KeySym:
     Alt_L = 0xffe9
     Alt_R = 0xffea
 
-    # Letters (lowercase)
     a = 0x0061
     b = 0x0062
     c = 0x0063
@@ -102,7 +83,6 @@ class KeySym:
     y = 0x0079
     z = 0x007a
 
-    # Numbers
     n1 = 0x0031
     n2 = 0x0032
     n3 = 0x0033
@@ -114,7 +94,6 @@ class KeySym:
     n9 = 0x0039
     n0 = 0x0030
 
-    # Numpad
     KP_0 = 0xffb0
     KP_1 = 0xffb1
     KP_2 = 0xffb2
@@ -127,17 +106,11 @@ class KeySym:
     KP_9 = 0xffb9
     KP_Enter = 0xff8d
 
-    # Function keys (for training mode)
     F1 = 0xffbe
     F2 = 0xffbf
     F3 = 0xffc0
     F4 = 0xffc1
     F5 = 0xffc2
-
-
-# =============================================================================
-# INPUT ACTION ENUM
-# =============================================================================
 
 class InputAction(Enum):
     """Abstract input actions that can be mapped to keys."""
@@ -150,11 +123,6 @@ class InputAction(Enum):
     SPECIAL = auto()
     SHIELD = auto()
     GRAB = auto()
-
-
-# =============================================================================
-# KEY BINDING PRESETS
-# =============================================================================
 
 @dataclass
 class KeyBindings:
@@ -183,8 +151,6 @@ class KeyBindings:
             self.grab: 'grab',
         }
 
-
-# Default bindings
 BINDINGS_WASD = KeyBindings(
     left=KeySym.a,
     right=KeySym.d,
@@ -221,41 +187,24 @@ BINDINGS_IJKL = KeyBindings(
     grab=KeySym.n0,
 )
 
-
-# =============================================================================
-# KEYBOARD INPUT HANDLER
-# =============================================================================
-
 class KeyboardInput:
-    """
-    Handles keyboard input polling via X11.
-
-    Uses XQueryKeymap for low-latency key state polling.
-    """
+    """Handles keyboard input polling via X11."""
 
     def __init__(self, display_name: str = None):
-        """
-        Initialize keyboard input.
-
-        Args:
-            display_name: X11 display (e.g., ':99'), None for default
-        """
+        """Initialize keyboard input."""
         display_bytes = display_name.encode() if display_name else None
         self.display = _x11.XOpenDisplay(display_bytes)
         if not self.display:
             raise RuntimeError(f"Cannot open X11 display: {display_name or 'default'}")
 
-        # Player key bindings
         self.player_bindings: List[KeyBindings] = [
             BINDINGS_WASD,
             BINDINGS_ARROWS,
         ]
 
-        # Cache keycode lookups
         self._keysym_to_keycode: Dict[int, int] = {}
         self._cache_keycodes()
 
-        # Keyboard state buffer
         self._keymap = KeyboardStateArray()
 
     def _cache_keycodes(self):
@@ -274,7 +223,7 @@ class KeyboardInput:
             KeySym.KP_0, KeySym.KP_1, KeySym.KP_2, KeySym.KP_3, KeySym.KP_4,
             KeySym.KP_5, KeySym.KP_6, KeySym.KP_7, KeySym.KP_8, KeySym.KP_9,
             KeySym.KP_Enter,
-            # Function keys for training mode (Cycle 5)
+
             KeySym.F1, KeySym.F2, KeySym.F3, KeySym.F4, KeySym.F5,
         ]
 
@@ -283,46 +232,31 @@ class KeyboardInput:
             if keycode:
                 self._keysym_to_keycode[keysym] = keycode
 
-    def poll(self):
+    # Prior art — MIT X11 (1987), GLFW 3 sticky keys (2013).
+    # PS1 merges newly pressed keycodes for one sample. Unverified — lead to check "GLFW 3 sticky keys".
+    def poll(self, events=()):
         """Poll current keyboard state."""
+        taps = [code for code, _, down in events
+                if down and not self._keymap.data[code // 8] & (1 << (code % 8))]
         _x11.XQueryKeymap(self.display, byref(self._keymap))
+        for code in taps:
+            self._keymap.data[code // 8] |= 1 << (code % 8)
 
     def is_key_pressed(self, keysym: int) -> bool:
         """Check if a key (by keysym) is currently pressed."""
         keycode = self._keysym_to_keycode.get(keysym)
         if keycode is None:
-            # Try to get it now
             keycode = _x11.XKeysymToKeycode(self.display, keysym)
             if keycode:
                 self._keysym_to_keycode[keysym] = keycode
             else:
                 return False
 
-        # Check bit in keymap
-        byte_idx = keycode // 8
-        bit_idx = keycode % 8
-
-        # Handle both bytes (Python 3) and ctypes array indexing
-        try:
-            byte_val = self._keymap.data[byte_idx]
-            if isinstance(byte_val, bytes):
-                byte_val = byte_val[0] if byte_val else 0
-            elif isinstance(byte_val, str):
-                byte_val = ord(byte_val)
-            return bool(byte_val & (1 << bit_idx))
-        except (IndexError, TypeError):
-            return False
+        byte_idx, bit_idx = divmod(keycode, 8)
+        return bool(self._keymap.data[byte_idx] & (1 << bit_idx))
 
     def get_input_state(self, player_id: int) -> InputState:
-        """
-        Get the current input state for a player.
-
-        Args:
-            player_id: Player index (0 or 1)
-
-        Returns:
-            InputState with current button states
-        """
+        """Get the current input state for a player."""
         if player_id >= len(self.player_bindings):
             return InputState()
 
@@ -342,14 +276,9 @@ class KeyboardInput:
         return state
 
     def update_fighter_input(self, fighter: Fighter):
-        """
-        Update a fighter's input state from keyboard.
-
-        Preserves the previous state for press detection.
-        """
+        """Update a fighter's input state from keyboard."""
         new_state = self.get_input_state(fighter.player_id)
 
-        # Copy previous state
         new_state._prev_jump = fighter.input.jump
         new_state._prev_attack = fighter.input.attack
         new_state._prev_special = fighter.input.special
@@ -380,11 +309,6 @@ class KeyboardInput:
         except:
             pass
 
-
-# =============================================================================
-# INPUT BUFFER (for fighting game input techniques)
-# =============================================================================
-
 @dataclass
 class BufferedInput:
     """A buffered input with timing."""
@@ -392,21 +316,11 @@ class BufferedInput:
     frame: int
     consumed: bool = False
 
-
 class InputBuffer:
-    """
-    Input buffer for fighting game techniques.
-
-    Stores recent inputs for combo detection and input leniency.
-    """
+    """Input buffer for fighting game techniques."""
 
     def __init__(self, buffer_frames: int = 8):
-        """
-        Initialize input buffer.
-
-        Args:
-            buffer_frames: Number of frames to buffer inputs
-        """
+        """Initialize input buffer."""
         self.buffer_frames = buffer_frames
         self.buffer: List[BufferedInput] = []
         self.current_frame = 0
@@ -420,7 +334,6 @@ class InputBuffer:
         self.current_frame = current_frame
         cutoff = current_frame - self.buffer_frames
 
-        # Remove old inputs
         self.buffer = [b for b in self.buffer
                        if b.frame >= cutoff and not b.consumed]
 
@@ -432,11 +345,7 @@ class InputBuffer:
         return False
 
     def consume(self, action: str) -> bool:
-        """
-        Consume a buffered input.
-
-        Returns True if the input was found and consumed.
-        """
+        """Consume a buffered input."""
         for inp in self.buffer:
             if inp.action == action and not inp.consumed:
                 inp.consumed = True
@@ -447,33 +356,15 @@ class InputBuffer:
         """Clear the buffer."""
         self.buffer = []
 
-
-# =============================================================================
-# INPUT MANAGER
-# =============================================================================
-
 class InputManager:
-    """
-    High-level input manager for the game.
-
-    Handles keyboard polling, gamepad support, input buffering,
-    and distributing inputs to fighters.
-    """
+    """High-level input manager for the game."""
 
     def __init__(self, display_name: str = None, use_buffer: bool = True,
                  enable_gamepad: bool = True):
-        """
-        Initialize input manager.
-
-        Args:
-            display_name: X11 display name
-            use_buffer: Whether to use input buffering
-            enable_gamepad: Whether to enable gamepad support
-        """
+        """Initialize input manager."""
         self.keyboard = KeyboardInput(display_name)
         self.use_buffer = use_buffer
 
-        # Gamepad support
         self.gamepad_manager = None
         self.gamepad_enabled = enable_gamepad
         self.player_uses_gamepad: Dict[int, bool] = {0: False, 1: False}
@@ -481,13 +372,11 @@ class InputManager:
         if enable_gamepad:
             self._init_gamepad()
 
-        # Input buffers per player
         self.buffers: List[InputBuffer] = [
             InputBuffer(),
             InputBuffer(),
         ]
 
-        # System keys
         self.quit_requested = False
         self.pause_requested = False
         self.debug_toggle = False
@@ -500,50 +389,38 @@ class InputManager:
             count = self.gamepad_manager.count
             if count > 0:
                 print(f"[INPUT] {count} gamepad(s) detected")
-                # By default, assign gamepad 0 to player 0, etc.
+
                 for i in range(min(count, 2)):
                     self.player_uses_gamepad[i] = True
         except Exception as e:
             print(f"[INPUT] Gamepad init failed: {e}")
             self.gamepad_manager = None
 
-    def poll(self):
+    def poll(self, events=()):
         """Poll keyboard and gamepad state."""
-        self.keyboard.poll()
+        self.keyboard.poll(events)
 
-        # Poll gamepads
         if self.gamepad_manager:
             self.gamepad_manager.poll()
 
-        # Check system keys (keyboard only)
         self.quit_requested = self.keyboard.is_key_pressed(KeySym.Escape)
         self.pause_requested = self.keyboard.is_key_pressed(KeySym.p)
         self.debug_toggle = self.keyboard.is_key_pressed(KeySym.Tab)
 
-        # Also allow gamepad start button to pause
         if self.gamepad_manager:
             gp = self.gamepad_manager.get_gamepad(0)
             if gp and gp.button_just_pressed('start'):
                 self.pause_requested = True
 
     def update_fighter(self, fighter: Fighter, current_frame: int):
-        """
-        Update a fighter's input from keyboard or gamepad.
-
-        Args:
-            fighter: The fighter to update
-            current_frame: Current game frame for buffering
-        """
+        """Update a fighter's input from keyboard or gamepad."""
         pid = fighter.player_id
 
-        # Get keyboard input first
         self.keyboard.update_fighter_input(fighter)
 
-        # Merge gamepad input if player uses gamepad
         if self.gamepad_manager and self.player_uses_gamepad.get(pid, False):
             gp_state = self.gamepad_manager.get_input_state(pid)
             if gp_state:
-                # Merge: OR the inputs (either keyboard or gamepad)
                 fighter.input.left = fighter.input.left or gp_state.left
                 fighter.input.right = fighter.input.right or gp_state.right
                 fighter.input.up = fighter.input.up or gp_state.up
@@ -558,7 +435,6 @@ class InputManager:
             buffer = self.buffers[pid]
             buffer.update(current_frame)
 
-            # Add newly pressed inputs to buffer
             if fighter.input.jump_pressed:
                 buffer.add_input('jump')
             if fighter.input.attack_pressed:
@@ -571,31 +447,13 @@ class InputManager:
                 buffer.add_input('grab')
 
     def get_buffered_action(self, player_id: int, action: str) -> bool:
-        """
-        Check if an action is buffered for a player.
-
-        Args:
-            player_id: Player index
-            action: Action name ('jump', 'attack', etc.)
-
-        Returns:
-            True if the action is buffered
-        """
+        """Check if an action is buffered for a player."""
         if not self.use_buffer or player_id >= len(self.buffers):
             return False
         return self.buffers[player_id].has_buffered(action)
 
     def consume_buffered(self, player_id: int, action: str) -> bool:
-        """
-        Consume a buffered action.
-
-        Args:
-            player_id: Player index
-            action: Action name
-
-        Returns:
-            True if the action was consumed
-        """
+        """Consume a buffered action."""
         if not self.use_buffer or player_id >= len(self.buffers):
             return False
         return self.buffers[player_id].consume(action)
@@ -632,15 +490,9 @@ class InputManager:
         except:
             pass
 
-
-# =============================================================================
-# CONVENIENCE FUNCTIONS
-# =============================================================================
-
 def create_input_manager(display_name: str = None) -> InputManager:
     """Create an input manager with default settings."""
     return InputManager(display_name, use_buffer=True)
-
 
 def print_controls():
     """Print the default control scheme."""
@@ -685,31 +537,26 @@ def print_controls():
     print("  T:  Reset positions")
     print()
 
-
 if __name__ == "__main__":
-    # Test keyboard input
     import time
 
-    print("Testing keyboard input on display :99")
+    print("Testing keyboard input on display :2")
     print("Press keys to see them detected (Escape to quit)")
     print_controls()
 
     try:
-        kb = KeyboardInput(":99")
+        kb = KeyboardInput(":2")
 
         while True:
             kb.poll()
 
-            # Check escape
             if kb.is_key_pressed(KeySym.Escape):
                 print("Escape pressed - quitting")
                 break
 
-            # Check P1 inputs
             p1 = kb.get_input_state(0)
             p2 = kb.get_input_state(1)
 
-            # Print if any input
             p1_active = any([p1.left, p1.right, p1.up, p1.down, p1.jump,
                             p1.attack, p1.special, p1.shield, p1.grab])
             p2_active = any([p2.left, p2.right, p2.up, p2.down, p2.jump,
@@ -723,10 +570,10 @@ if __name__ == "__main__":
                 print(f"P2: L={p2.left} R={p2.right} U={p2.up} D={p2.down} "
                       f"J={p2.jump} A={p2.attack} Sp={p2.special} Sh={p2.shield} G={p2.grab}")
 
-            time.sleep(0.05)  # 20 Hz polling for test
+            time.sleep(0.05)
 
         kb.close()
 
     except Exception as e:
         print(f"Error: {e}")
-        print("Make sure DISPLAY=:99 and Xvfb is running")
+        print("Make sure DISPLAY=:2 and Xvfb is running")

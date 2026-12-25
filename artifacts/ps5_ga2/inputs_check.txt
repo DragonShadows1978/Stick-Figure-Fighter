@@ -1,0 +1,5 @@
+Lead provisioning check, 2026-12-14 (PS5_G_A2):
+Gitignored inputs (checkpoints/, rde_data/, replays/ and the ignored tests/ files) were copied from WorkTree/sff_wt_ps2.
+Aggregate sha256 over checkpoints/char_variety, rde_data, replays and tests (excluding __pycache__), as files sorted by path:
+  sff_wt_ps2:    c2d2f0763ec7f2d8
+  sff_wt_ps5ga2: c2d2f0763ec7f2d8 (equal)

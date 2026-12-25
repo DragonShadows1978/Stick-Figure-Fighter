@@ -132,7 +132,7 @@ def test_theme_renders_everything(renderer, theme):
             loop.step()
             if frame == 40:
                 r.add_hit_effect(x=600, y=400, knockback_magnitude=12, angle=45, damage=25)
-                r.add_landing_dust(500, 510)
+                r.add_landing_dust(500, 550)
                 r.add_reflect_effect(700, 400)
                 r.add_frame_advantage_effect(650, 380, 3)
             r.render(game)

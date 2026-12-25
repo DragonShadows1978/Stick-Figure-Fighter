@@ -1,0 +1,14 @@
+artifacts/ps5/DELIVERY.sha256 195 total 193 in place 2 original tool versions checked at archived paths
+artifacts/ps5/baseline/instruments.sha256 9 total 7 in place 2 original tool versions checked at archived paths
+artifacts/ps5/a1/registration.sha256 29 total 27 in place 2 original tool versions checked at archived paths
+artifacts/ps5/a1/report_tools.sha256 8 total 6 in place 2 original tool versions checked at archived paths
+originals.sha256 211 distinct checks
+old artifacts/ps5/a1/r1_tools/common.py 49de4c9b917df302b666166cf0ba305f674e9df2383ff31eca930c2b5d0a566f current artifacts/ps5/tools/common.py 99d9f221e38fe51645ed1155b8ee551419977f61024a51967d971b67d4b777c1
+old artifacts/ps5/a1/r1_tools/vs_random.py 02a2404eb355e01563650183cc6c57e848d7cf61a0237410a238521f0178ab96 current artifacts/ps5/tools/vs_random.py 126827a2e8429d917cd8d1028df14d4bddc780b7cb2b7bc943ad874843eb1f7e
+R1 game unchanged vs delivery, all 60 other original Python sources unchanged
+Evaluation body byte identical
+Current default checkpoints/char_variety explicit retrained folder checkpoints/char_variety_ps5 mixed paths checkpoints/char_variety_ps5/rush_policy.npz checkpoints/char_variety/zone_policy.npz
+No char_variety hardcoding in game_engine.py main.py characters.py policy.py renderer.py fighter_rig.py
+85 pinned checkpoint files, new paths ['checkpoints/char_variety_ps5/flex_policy.npz', 'checkpoints/char_variety_ps5/rush_policy.npz']
+122 original inputs match
+A1 runtime files [PosixPath('artifacts/ps5/local/home/.config')]

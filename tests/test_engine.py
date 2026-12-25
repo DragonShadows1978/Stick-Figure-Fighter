@@ -233,3 +233,10 @@ def test_multi_frame_hitbox_hits_shield_once():
         a.input = InputState()
     # one hit = 15 shield damage, plus ~0.1/frame passive drain while held
     assert shield_before - b.shield_health < 17
+
+
+def test_weak_hit_on_a_heavy_fighter_still_ends_hitstun():
+    from engine import Fighter
+    f = Fighter(0, FighterStats(name="Heavy", weight=200), Vector2(300, 460))
+    f.apply_knockback(Vector2(0.5, 0), 0.1)
+    assert f.state == FighterState.HITSTUN and f.hitstun_frames >= 1

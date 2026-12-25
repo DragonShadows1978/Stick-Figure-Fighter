@@ -180,7 +180,9 @@ class Fighter:
         self.knockback_vector = scaled_kb
         self.velocity = scaled_kb.copy()
 
-        self.hitstun_frames = int(scaled_kb.magnitude() * self.config.hitstun_multiplier)
+        # At least one frame: the countdown is what ends HITSTUN, so a weak hit that
+        # rounded down to zero would leave the fighter stuck in it for good.
+        self.hitstun_frames = max(1, int(scaled_kb.magnitude() * self.config.hitstun_multiplier))
         self.state = FighterState.HITSTUN
         self.state_frame = 0
         self.grounded = False

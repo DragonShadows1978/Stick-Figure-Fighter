@@ -1,0 +1,1272 @@
+{
+  "rule": "PS5_G W4 (reelkit.events): starts shift weight, stops plant within 12 frames, turns pivot >= 3 frames",
+  "sources": {
+    "ps5g_match": "artifacts/ps5_walk/final/readings.json",
+    "merged_match": "proposed/match/readings.json",
+    "current_2ac8a88_match": "current/match/readings.json",
+    "ps5g_reel": "artifacts/ps5_walk/final/reel/reel_readings.json",
+    "merged_reel": "proposed/reel/reel_readings.json"
+  },
+  "summary": {
+    "RUSH": {
+      "ps5g": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 5,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged_failed": [
+        {
+          "kind": "stop",
+          "tick": 573,
+          "label": "out_of_tilt",
+          "final_plant": 588,
+          "plant_offset": 15,
+          "passed": false
+        }
+      ]
+    },
+    "ZONE": {
+      "ps5g": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 5,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged_failed": [
+        {
+          "kind": "stop",
+          "tick": 1227,
+          "label": "out_of_tilt",
+          "final_plant": 1243,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ]
+    },
+    "GRAB": {
+      "ps5g": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 5,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged_failed": [
+        {
+          "kind": "stop",
+          "tick": 1882,
+          "label": "out_of_tilt",
+          "final_plant": 1906,
+          "plant_offset": 24,
+          "passed": false
+        }
+      ]
+    },
+    "FLEX": {
+      "ps5g": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 5,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "merged_failed": [
+        {
+          "kind": "stop",
+          "tick": 2539,
+          "label": "out_of_tilt",
+          "final_plant": 2555,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "ps5g": {
+    "RUSH": [
+      {
+        "kind": "start",
+        "tick": 46,
+        "label": "start_walk_right",
+        "first_lift": 49,
+        "frames_before_lift": 3,
+        "feet_down": true,
+        "pelvis_shift_px": 7.199999999999989,
+        "lean_change_deg": 4.551266709183639,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 158,
+        "label": "stop",
+        "final_plant": 152,
+        "plant_offset": -6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 181,
+        "label": "turn_walk_left",
+        "first_lift": 186,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 16.79999999999916,
+        "lean_change_deg": 5.169142523358321,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 181,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 273,
+        "label": "stop",
+        "final_plant": 280,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 291,
+        "label": "walk_right",
+        "first_lift": 296,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 16.799999999786394,
+        "lean_change_deg": 7.31707064850213,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 291,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 331,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 393,
+        "label": "stop",
+        "final_plant": 400,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 411,
+        "label": "run_right",
+        "first_lift": 415,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 22.999999262745632,
+        "lean_change_deg": 4.507487301065553,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 411,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 497,
+        "label": "stop_from_run",
+        "final_plant": 505,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 516,
+        "label": "turn_walk_left",
+        "first_lift": 521,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 16.799999997389023,
+        "lean_change_deg": 5.108852718410033,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 516,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 596,
+        "label": "out_of_tilt",
+        "final_plant": 604,
+        "plant_offset": 8,
+        "passed": true
+      }
+    ],
+    "ZONE": [
+      {
+        "kind": "start",
+        "tick": 702,
+        "label": "start_walk_right",
+        "first_lift": 706,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 9.920000000000016,
+        "lean_change_deg": 4.947537168367354,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 812,
+        "label": "stop",
+        "final_plant": 806,
+        "plant_offset": -6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 837,
+        "label": "turn_walk_left",
+        "first_lift": 842,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 12.975999999999658,
+        "lean_change_deg": 3.34963027519636,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 837,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 927,
+        "label": "stop",
+        "final_plant": 937,
+        "plant_offset": 10,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 947,
+        "label": "walk_right",
+        "first_lift": 953,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 15.98079999994576,
+        "lean_change_deg": 7.185158680007104,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 947,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 987,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1047,
+        "label": "stop",
+        "final_plant": 1055,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1067,
+        "label": "run_right",
+        "first_lift": 1072,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 18.99999941023367,
+        "lean_change_deg": 8.53916198293963,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1067,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1151,
+        "label": "stop_from_run",
+        "final_plant": 1158,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1172,
+        "label": "turn_walk_left",
+        "first_lift": 1178,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 15.980799998622842,
+        "lean_change_deg": 4.770822951027683,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1172,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1256,
+        "label": "out_of_tilt",
+        "final_plant": 1265,
+        "plant_offset": 9,
+        "passed": true
+      }
+    ],
+    "GRAB": [
+      {
+        "kind": "start",
+        "tick": 1358,
+        "label": "start_walk_right",
+        "first_lift": 1362,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 8.287999999999954,
+        "lean_change_deg": 3.835887168367325,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1467,
+        "label": "stop",
+        "final_plant": 1478,
+        "plant_offset": 11,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1493,
+        "label": "turn_walk_left",
+        "first_lift": 1499,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 12.872319999999831,
+        "lean_change_deg": 3.3641214519667404,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1493,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1582,
+        "label": "stop",
+        "final_plant": 1590,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1603,
+        "label": "walk_right",
+        "first_lift": 1609,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 12.872319999978174,
+        "lean_change_deg": 5.867709200315673,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1603,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1643,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1702,
+        "label": "stop",
+        "final_plant": 1698,
+        "plant_offset": -4,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1723,
+        "label": "run_right",
+        "first_lift": 1727,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 11.999999758438832,
+        "lean_change_deg": 3.5130824225988624,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1723,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1806,
+        "label": "stop_from_run",
+        "final_plant": 1812,
+        "plant_offset": 6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1828,
+        "label": "turn_walk_left",
+        "first_lift": 1834,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 12.872319999222782,
+        "lean_change_deg": 3.4532243895385766,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1828,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1918,
+        "label": "out_of_tilt",
+        "final_plant": 1926,
+        "plant_offset": 8,
+        "passed": true
+      }
+    ],
+    "FLEX": [
+      {
+        "kind": "start",
+        "tick": 2014,
+        "label": "start_walk_right",
+        "first_lift": 2018,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 10.463999999999999,
+        "lean_change_deg": 5.318087168367356,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2124,
+        "label": "stop",
+        "final_plant": 2118,
+        "plant_offset": -6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2149,
+        "label": "turn_walk_left",
+        "first_lift": 2155,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 17.016959999999813,
+        "lean_change_deg": 5.12125691769335,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2149,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2239,
+        "label": "stop",
+        "final_plant": 2248,
+        "plant_offset": 9,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2259,
+        "label": "walk_right",
+        "first_lift": 2265,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 17.016959999934784,
+        "lean_change_deg": 7.624359991155035,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2259,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2299,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2359,
+        "label": "stop",
+        "final_plant": 2366,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2379,
+        "label": "run_right",
+        "first_lift": 2384,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 20.99999947427267,
+        "lean_change_deg": 8.902759235911358,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2379,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2464,
+        "label": "stop_from_run",
+        "final_plant": 2472,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2484,
+        "label": "turn_walk_left",
+        "first_lift": 2490,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 17.01695999842059,
+        "lean_change_deg": 5.2098364551628755,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2484,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2568,
+        "label": "out_of_tilt",
+        "final_plant": 2575,
+        "plant_offset": 7,
+        "passed": true
+      }
+    ]
+  },
+  "merged": {
+    "RUSH": [
+      {
+        "kind": "start",
+        "tick": 46,
+        "label": "start_walk_right",
+        "first_lift": 49,
+        "frames_before_lift": 3,
+        "feet_down": true,
+        "pelvis_shift_px": 7.199999999999989,
+        "lean_change_deg": 4.551266709183639,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 158,
+        "label": "stop",
+        "final_plant": 152,
+        "plant_offset": -6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 181,
+        "label": "turn_walk_left",
+        "first_lift": 186,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 16.79999999999916,
+        "lean_change_deg": 5.169142523358321,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 181,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 273,
+        "label": "stop",
+        "final_plant": 280,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 291,
+        "label": "walk_right",
+        "first_lift": 296,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 16.799999999786394,
+        "lean_change_deg": 7.31707064850213,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 291,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 331,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 393,
+        "label": "stop",
+        "final_plant": 400,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 411,
+        "label": "run_right",
+        "first_lift": 415,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 22.999999262745632,
+        "lean_change_deg": 4.507487301065553,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 411,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 497,
+        "label": "stop_from_run",
+        "final_plant": 505,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 516,
+        "label": "turn_walk_left",
+        "first_lift": 521,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 16.799999997389023,
+        "lean_change_deg": 5.108852718410033,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 516,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 573,
+        "label": "out_of_tilt",
+        "final_plant": 588,
+        "plant_offset": 15,
+        "passed": false
+      }
+    ],
+    "ZONE": [
+      {
+        "kind": "start",
+        "tick": 702,
+        "label": "start_walk_right",
+        "first_lift": 706,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 9.920000000000016,
+        "lean_change_deg": 4.947537168367354,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 812,
+        "label": "stop",
+        "final_plant": 806,
+        "plant_offset": -6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 837,
+        "label": "turn_walk_left",
+        "first_lift": 842,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 12.975999999999658,
+        "lean_change_deg": 3.34963027519636,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 837,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 927,
+        "label": "stop",
+        "final_plant": 937,
+        "plant_offset": 10,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 947,
+        "label": "walk_right",
+        "first_lift": 953,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 15.98079999994576,
+        "lean_change_deg": 7.185158680007104,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 947,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 987,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1047,
+        "label": "stop",
+        "final_plant": 1055,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1067,
+        "label": "run_right",
+        "first_lift": 1072,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 18.99999941023367,
+        "lean_change_deg": 8.53916198293963,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1067,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1151,
+        "label": "stop_from_run",
+        "final_plant": 1158,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1172,
+        "label": "turn_walk_left",
+        "first_lift": 1178,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 15.980799998622842,
+        "lean_change_deg": 4.770822951027683,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1172,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1227,
+        "label": "out_of_tilt",
+        "final_plant": 1243,
+        "plant_offset": 16,
+        "passed": false
+      }
+    ],
+    "GRAB": [
+      {
+        "kind": "start",
+        "tick": 1358,
+        "label": "start_walk_right",
+        "first_lift": 1362,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 8.287999999999954,
+        "lean_change_deg": 3.835887168367325,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1467,
+        "label": "stop",
+        "final_plant": 1478,
+        "plant_offset": 11,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1493,
+        "label": "turn_walk_left",
+        "first_lift": 1499,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 12.872319999999831,
+        "lean_change_deg": 3.3641214519667404,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1493,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1582,
+        "label": "stop",
+        "final_plant": 1590,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1603,
+        "label": "walk_right",
+        "first_lift": 1609,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 12.872319999978174,
+        "lean_change_deg": 5.867709200315673,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1603,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1643,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1702,
+        "label": "stop",
+        "final_plant": 1698,
+        "plant_offset": -4,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1723,
+        "label": "run_right",
+        "first_lift": 1727,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 11.999999758438832,
+        "lean_change_deg": 3.5130824225988624,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1723,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1806,
+        "label": "stop_from_run",
+        "final_plant": 1812,
+        "plant_offset": 6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 1828,
+        "label": "turn_walk_left",
+        "first_lift": 1834,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 12.872319999222782,
+        "lean_change_deg": 3.4532243895385766,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 1828,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 1882,
+        "label": "out_of_tilt",
+        "final_plant": 1906,
+        "plant_offset": 24,
+        "passed": false
+      }
+    ],
+    "FLEX": [
+      {
+        "kind": "start",
+        "tick": 2014,
+        "label": "start_walk_right",
+        "first_lift": 2018,
+        "frames_before_lift": 4,
+        "feet_down": true,
+        "pelvis_shift_px": 10.463999999999999,
+        "lean_change_deg": 5.318087168367356,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2124,
+        "label": "stop",
+        "final_plant": 2118,
+        "plant_offset": -6,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2149,
+        "label": "turn_walk_left",
+        "first_lift": 2155,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 17.016959999999813,
+        "lean_change_deg": 5.12125691769335,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2149,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2239,
+        "label": "stop",
+        "final_plant": 2248,
+        "plant_offset": 9,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2259,
+        "label": "walk_right",
+        "first_lift": 2265,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 17.016959999934784,
+        "lean_change_deg": 7.624359991155035,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2259,
+        "label": "walk_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2299,
+        "label": "turn_in_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2359,
+        "label": "stop",
+        "final_plant": 2366,
+        "plant_offset": 7,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2379,
+        "label": "run_right",
+        "first_lift": 2384,
+        "frames_before_lift": 5,
+        "feet_down": true,
+        "pelvis_shift_px": 20.99999947427267,
+        "lean_change_deg": 8.902759235911358,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2379,
+        "label": "run_right",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2464,
+        "label": "stop_from_run",
+        "final_plant": 2472,
+        "plant_offset": 8,
+        "passed": true
+      },
+      {
+        "kind": "start",
+        "tick": 2484,
+        "label": "turn_walk_left",
+        "first_lift": 2490,
+        "frames_before_lift": 6,
+        "feet_down": true,
+        "pelvis_shift_px": 17.01695999842059,
+        "lean_change_deg": 5.2098364551628755,
+        "passed": true
+      },
+      {
+        "kind": "turn",
+        "tick": 2484,
+        "label": "turn_walk_left",
+        "frames": 6,
+        "pivot_foot_planted": true,
+        "passed": true
+      },
+      {
+        "kind": "stop",
+        "tick": 2539,
+        "label": "out_of_tilt",
+        "final_plant": 2555,
+        "plant_offset": 16,
+        "passed": false
+      }
+    ]
+  }
+}

@@ -1345,7 +1345,7 @@ class SilhouetteTheme(Theme):
                 s.segment(px - math.cos(ang) * tl, py + math.sin(ang) * tl, px, py, 0.6, 3.4 * (1 - t) + 0.9)
             g.fill_shape(s, _mix(col, (255, 255, 255), 0.4), 1 - t * t, op=X.OP_ADD)
         elif e.effect_type == EffectType.LANDING_DUST:
-            fy = y + 40
+            fy = y
             dust = (150, 176, 220) if self._kind == "night" else (236, 150, 104)
             for side in (-1, 1):
                 for j, sc in enumerate((1.0, 0.7)):

@@ -1,0 +1,154 @@
+{
+  "source": "artifacts/ps4/final/traces/20261213.jsonl",
+  "source_sha256": "08805a68ed3a8827d1b6a61956dfd7e09a2f1b89cd390d0d5a158a776da30d6b",
+  "replay_sha256": "dff05d3191533c28f673176938d33d4c01d2d772a92d423e4ca3d16cbb2cc74e",
+  "changed_ticks": [
+    1
+  ],
+  "seed": 20261213,
+  "old_x": 484.0,
+  "new_x": 1070,
+  "results": {
+    "differences": [
+      {
+        "tick": 152,
+        "player": 1,
+        "position": {
+          "x": 1062.5657858982554,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING",
+        "left": 1037.5657858982554,
+        "right": 1087.5657858982554,
+        "probe": "edge",
+        "hurtbox": "main"
+      },
+      {
+        "tick": 153,
+        "player": 1,
+        "position": {
+          "x": 1064.9457858982555,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING",
+        "left": 1039.9457858982555,
+        "right": 1089.9457858982555,
+        "probe": "edge",
+        "hurtbox": "main"
+      },
+      {
+        "tick": 569,
+        "player": 1,
+        "position": {
+          "x": 1063.5173269736965,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING",
+        "left": 1038.5173269736965,
+        "right": 1088.5173269736965,
+        "probe": "edge",
+        "hurtbox": "main"
+      },
+      {
+        "tick": 946,
+        "player": 1,
+        "position": {
+          "x": 982.5126435226516,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING",
+        "left": 957.5126435226516,
+        "right": 1007.5126435226516,
+        "probe": "edge",
+        "hurtbox": "right"
+      },
+      {
+        "tick": 947,
+        "player": 1,
+        "position": {
+          "x": 984.5356435226516,
+          "y": 380.0
+        },
+        "state": "FighterState.ATTACKING",
+        "left": 959.5356435226516,
+        "right": 1009.5356435226516,
+        "probe": "edge",
+        "hurtbox": "right"
+      },
+      {
+        "tick": 1126,
+        "player": 1,
+        "position": {
+          "x": 1064.2459479594165,
+          "y": 510.0
+        },
+        "state": "FighterState.ATTACKING",
+        "left": 1039.2459479594165,
+        "right": 1089.2459479594165,
+        "probe": "edge",
+        "hurtbox": "main"
+      }
+    ],
+    "fighter_ticks": 7200,
+    "probe": {
+      "fighters": [
+        {
+          "edge": 1,
+          "height": 0,
+          "episodes": 1,
+          "air": 919,
+          "standing": {
+            "main": 2564,
+            "left": 45,
+            "right": 71,
+            "top": 0
+          }
+        },
+        {
+          "edge": 6,
+          "height": 0,
+          "episodes": 4,
+          "air": 728,
+          "standing": {
+            "main": 2824,
+            "left": 0,
+            "right": 42,
+            "top": 0
+          }
+        }
+      ],
+      "first": 1,
+      "misses": 7
+    },
+    "hurtbox": {
+      "fighters": [
+        {
+          "edge": 1,
+          "height": 0,
+          "episodes": 1,
+          "air": 919,
+          "standing": {
+            "main": 2564,
+            "left": 45,
+            "right": 71,
+            "top": 0
+          }
+        },
+        {
+          "edge": 0,
+          "height": 0,
+          "episodes": 0,
+          "air": 728,
+          "standing": {
+            "main": 2828,
+            "left": 0,
+            "right": 44,
+            "top": 0
+          }
+        }
+      ],
+      "first": 1,
+      "misses": 1
+    }
+  }
+}

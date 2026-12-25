@@ -1,0 +1,29 @@
+{
+  "cases": 104,
+  "samples": 3834,
+  "identical_all_iterations": true,
+  "canonical_cases_sha256": "3e8d14139d4a27404a9de6726d968918a4b37bf3ab5954209ebc535c268c9ca6",
+  "recorded": "final/p1_moves.json",
+  "delivery": "final/accepted/p1_moves.json",
+  "sources": [
+    {
+      "game_engine.py": "58e8ec4cf1ff68e408e2f618b1ef5d1b46bbe03a5e51fe423a576debc0bafac4",
+      "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20"
+    },
+    {
+      "game_engine.py": "aced59d56ff6863347390cb2fe5f27bf5f50c6802a4b4c7aead467904b763116",
+      "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20"
+    },
+    {
+      "game_engine.py": "37cac567fdfa6a1dda9a02d0c92ada075549b663c2c1530e5aadb7ab10f2fcf2",
+      "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20"
+    }
+  ],
+  "receipts": {
+    "artifacts/ps5/iteration1/p1_moves.json": "7e30649ff732198a13d8c3bb8d9bbc061959be2c87f0ef8a3c4d7eb1165466f9",
+    "artifacts/ps5/iteration2/p1_moves.json": "c1c2f18b5f6ddf6e62b7b1bd6763d9bf77e7f89f6e8cc5857340a9a320d8dc2c",
+    "artifacts/ps5/iteration3/p1_moves.json": "b1ae9d97424534f6370285a33e50e0a0b06091105615e28a61610dc2706b0ffc",
+    "artifacts/ps5/final/p1_moves.json": "7e30649ff732198a13d8c3bb8d9bbc061959be2c87f0ef8a3c4d7eb1165466f9",
+    "artifacts/ps5/final/accepted/p1_moves.json": "b1ae9d97424534f6370285a33e50e0a0b06091105615e28a61610dc2706b0ffc"
+  }
+}

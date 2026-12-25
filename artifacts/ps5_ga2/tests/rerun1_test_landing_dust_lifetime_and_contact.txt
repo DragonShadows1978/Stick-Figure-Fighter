@@ -1,0 +1,9 @@
+# command: python3 -m pytest -q -p no:cacheprovider tests/test_ps1.py::test_landing_dust_lifetime_and_contact
+# cwd: /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps5ga2
+# DISPLAY=:2
+# start: 2026-12-14T22:03:12-05:00
+# loadavg before: (23.85498046875, 28.05078125, 30.822265625)
+# loadavg after: (23.85498046875, 28.05078125, 30.822265625)
+.                                                                        [100%]
+1 passed in 1.43s
+# exit code: 0

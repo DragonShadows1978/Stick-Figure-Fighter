@@ -1,0 +1,3 @@
+[AudioSystem] sounddevice not available - audio disabled
+{'seed': 20261213, 'fighters': ('RUSH', 'ZONE'), 'weights': ['checkpoints/char_variety/rush_policy.npz', 'checkpoints/char_variety/zone_policy.npz'], 'stage': 'Battlefield', 'ticks': 3600, 'rematches_after': [], 'states': Counter({'ATTACKING': 6599, 'IDLE': 358, 'WALKING': 112, 'FALLING': 57, 'HITSTUN': 53, 'JUMPING': 20, 'LANDING': 1}), 'actions_sha256': 'c13d277d0e03c2dc843dd70c3f83aa318951ee929430bdcc0084d057152dcb1e', 'trace_sha256': '89f6fd9cd85cc8c86d3b206687ff2db17c822e80cb39f0fc767ff5672f454fdb'}
+S2 equal ticks 3600 of 3600

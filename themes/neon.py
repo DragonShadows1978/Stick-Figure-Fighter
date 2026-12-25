@@ -634,7 +634,7 @@ class NeonTheme(Theme):
                           x + math.cos(ang) * r1, y - math.sin(ang) * r1, 3.2 * (1 - t) + 0.6, 0.4)
             g.fill_shape(s, _mix(col, (255, 255, 255), 0.4), 1 - t, op=X.OP_ADD)
         elif e.effect_type == EffectType.LANDING_DUST:
-            fy = y + 40
+            fy = y
             for k in range(2):
                 tt = min(1.0, t * (1.2 + k * 0.5))
                 g.stamp(self.spr_ring, x, fy, (90, 220, 255), 0.7 * (1 - tt), scale_x=(0.2 + tt * 0.8),

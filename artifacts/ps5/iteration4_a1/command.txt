@@ -1,0 +1,3 @@
+source artifacts/ps5/tools/env.sh
+timeout 360s bash "$T/suite.sh" "$A/iteration4_a1"
+DISPLAY=:2 PYTHONDONTWRITEBYTECODE=1 timeout 300s python3 -m pytest -q -p no:cacheprovider tests test_characters.py test_effects_comprehensive.py test_visual_effects.py --junitxml=artifacts/ps5/iteration4_a1/tests.xml

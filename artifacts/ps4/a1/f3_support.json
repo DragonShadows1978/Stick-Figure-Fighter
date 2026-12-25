@@ -1,0 +1,1046 @@
+{
+  "baseline": {
+    "fighter_ticks": 151200,
+    "fighters": [
+      {
+        "edge": 19873,
+        "episodes": 249,
+        "height": 17748
+      },
+      {
+        "edge": 19484,
+        "episodes": 176,
+        "height": 13164
+      }
+    ],
+    "misses": 70269,
+    "seeds": [
+      {
+        "seed": 20261213,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 830,
+            "episodes": 15,
+            "height": 539,
+            "height_span": [
+              0,
+              538
+            ]
+          },
+          {
+            "edge": 316,
+            "episodes": 5,
+            "height": 70,
+            "height_span": [
+              0,
+              69
+            ]
+          }
+        ],
+        "misses": 1755,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261213.txt",
+        "sha256": "4893b2d349a5ba5b36cedf37ef3c200f5506aa2ad0388887b91531823bb5b745"
+      },
+      {
+        "seed": 20261214,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 776,
+            "episodes": 10,
+            "height": 55,
+            "height_span": [
+              0,
+              54
+            ]
+          },
+          {
+            "edge": 432,
+            "episodes": 5,
+            "height": 418,
+            "height_span": [
+              0,
+              417
+            ]
+          }
+        ],
+        "misses": 1681,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261214.txt",
+        "sha256": "67e0069d54a4c780a4e48dba9d62469dd89a68e8215662a1125c310c5f3ee0ce"
+      },
+      {
+        "seed": 20261215,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 803,
+            "episodes": 13,
+            "height": 115,
+            "height_span": [
+              0,
+              114
+            ]
+          },
+          {
+            "edge": 1300,
+            "episodes": 9,
+            "height": 98,
+            "height_span": [
+              0,
+              97
+            ]
+          }
+        ],
+        "misses": 2316,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261215.txt",
+        "sha256": "8ad97b8b0459a145262db6bf921b1eb188cac850e4933c01f443fa25a78e66e3"
+      },
+      {
+        "seed": 20261216,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 815,
+            "episodes": 15,
+            "height": 356,
+            "height_span": [
+              0,
+              355
+            ]
+          },
+          {
+            "edge": 1816,
+            "episodes": 18,
+            "height": 79,
+            "height_span": [
+              0,
+              78
+            ]
+          }
+        ],
+        "misses": 3066,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261216.txt",
+        "sha256": "18b75c2165df7d58d7ba772ef652f7ce9becbec8c41a9156a6e3159dabbd5b98"
+      },
+      {
+        "seed": 20261217,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1165,
+            "episodes": 17,
+            "height": 290,
+            "height_span": [
+              0,
+              289
+            ]
+          },
+          {
+            "edge": 221,
+            "episodes": 5,
+            "height": 748,
+            "height_span": [
+              0,
+              747
+            ]
+          }
+        ],
+        "misses": 2424,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261217.txt",
+        "sha256": "ce46ea03d1ce3f3153f1b33bb9c8ace7f67410767a50db6c7b17c096905dfbad"
+      },
+      {
+        "seed": 20261218,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1127,
+            "episodes": 10,
+            "height": 89,
+            "height_span": [
+              0,
+              88
+            ]
+          },
+          {
+            "edge": 38,
+            "episodes": 1,
+            "height": 350,
+            "height_span": [
+              0,
+              349
+            ]
+          }
+        ],
+        "misses": 1604,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261218.txt",
+        "sha256": "d4e076f1eedf56efdae85fc7350f81f72e5cdbe803cfa9829d85848acaeea18f"
+      },
+      {
+        "seed": 20261219,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1606,
+            "episodes": 12,
+            "height": 89,
+            "height_span": [
+              0,
+              88
+            ]
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 3237,
+            "height_span": [
+              0,
+              3236
+            ]
+          }
+        ],
+        "misses": 4932,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261219.txt",
+        "sha256": "1f7db230531a39bfc12fdc5ff8d24e52573e798c00dc10f0663e4e2ede1ba28e"
+      },
+      {
+        "seed": 20261220,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 3600,
+            "height_span": [
+              0,
+              3599
+            ]
+          },
+          {
+            "edge": 1679,
+            "episodes": 13,
+            "height": 220,
+            "height_span": [
+              0,
+              219
+            ]
+          }
+        ],
+        "misses": 5499,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261220.txt",
+        "sha256": "61528543e57f66c53f3b86583ff257b08add1b22db67335c6a84f4e00df0027c"
+      },
+      {
+        "seed": 20261221,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 3600,
+            "height_span": [
+              0,
+              3599
+            ]
+          },
+          {
+            "edge": 1597,
+            "episodes": 18,
+            "height": 166,
+            "height_span": [
+              0,
+              165
+            ]
+          }
+        ],
+        "misses": 5363,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261221.txt",
+        "sha256": "abe33045a585551acd2b946707d155b5c8e33b401ca7487052d29e23946096ac"
+      },
+      {
+        "seed": 20261222,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 644,
+            "episodes": 15,
+            "height": 1719,
+            "height_span": [
+              0,
+              1718
+            ]
+          },
+          {
+            "edge": 814,
+            "episodes": 8,
+            "height": 267,
+            "height_span": [
+              0,
+              266
+            ]
+          }
+        ],
+        "misses": 3444,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261222.txt",
+        "sha256": "7e4b82df4f983bf7b29095be64c378114cd8884001707d2ef817c44ffcbcb9cc"
+      },
+      {
+        "seed": 20261223,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1442,
+            "episodes": 19,
+            "height": 1274,
+            "height_span": [
+              0,
+              1273
+            ]
+          },
+          {
+            "edge": 1574,
+            "episodes": 14,
+            "height": 151,
+            "height_span": [
+              0,
+              150
+            ]
+          }
+        ],
+        "misses": 4441,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261223.txt",
+        "sha256": "9879c7f19ac1a82750eb084b9e5edd44c378d7fe17d6f401b463987457bbb30c"
+      },
+      {
+        "seed": 20261224,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1744,
+            "episodes": 23,
+            "height": 93,
+            "height_span": [
+              0,
+              92
+            ]
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 3600,
+            "height_span": [
+              0,
+              3599
+            ]
+          }
+        ],
+        "misses": 5437,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261224.txt",
+        "sha256": "72a6779d28e81319043f9c5f4ff57a6c41c21a5b9976d3fc94222986ac0e0f26"
+      },
+      {
+        "seed": 20261225,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1694,
+            "episodes": 20,
+            "height": 516,
+            "height_span": [
+              0,
+              515
+            ]
+          },
+          {
+            "edge": 1149,
+            "episodes": 5,
+            "height": 47,
+            "height_span": [
+              0,
+              46
+            ]
+          }
+        ],
+        "misses": 3406,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261225.txt",
+        "sha256": "140c7fafd311f4b9472ce7947362843a4b962e746414ae80efb1fed5f8e370fe"
+      },
+      {
+        "seed": 20261226,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 2054,
+            "episodes": 14,
+            "height": 62,
+            "height_span": [
+              0,
+              61
+            ]
+          },
+          {
+            "edge": 180,
+            "episodes": 3,
+            "height": 1409,
+            "height_span": [
+              0,
+              1408
+            ]
+          }
+        ],
+        "misses": 3705,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261226.txt",
+        "sha256": "89f07125c4b882e942c7da0e874f59371e25d72b55d6d8a53f4f2c5c0de97a34"
+      },
+      {
+        "seed": 20261227,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1530,
+            "episodes": 13,
+            "height": 43,
+            "height_span": [
+              0,
+              42
+            ]
+          },
+          {
+            "edge": 1741,
+            "episodes": 16,
+            "height": 105,
+            "height_span": [
+              0,
+              104
+            ]
+          }
+        ],
+        "misses": 3419,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261227.txt",
+        "sha256": "915a846b7c27a6397168100a138df6ea02f79def5b0fc5cb73630172adc7eaf5"
+      },
+      {
+        "seed": 20261228,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 200,
+            "episodes": 4,
+            "height": 784,
+            "height_span": [
+              0,
+              783
+            ]
+          },
+          {
+            "edge": 1475,
+            "episodes": 11,
+            "height": 1149,
+            "height_span": [
+              0,
+              1148
+            ]
+          }
+        ],
+        "misses": 3608,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261228.txt",
+        "sha256": "07a89cf597c13f1889274a53fab45f3af018fd0923f0c4f24783b4281e6f0f90"
+      },
+      {
+        "seed": 20261229,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1612,
+            "episodes": 19,
+            "height": 64,
+            "height_span": [
+              0,
+              63
+            ]
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 79,
+            "height_span": [
+              0,
+              78
+            ]
+          }
+        ],
+        "misses": 1755,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261229.txt",
+        "sha256": "4d2a4d869e10fe3509ca05e00a1f581aaff5b561faac6c30244d6b4326fb2178"
+      },
+      {
+        "seed": 20261230,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 3600,
+            "height_span": [
+              0,
+              3599
+            ]
+          },
+          {
+            "edge": 1325,
+            "episodes": 9,
+            "height": 224,
+            "height_span": [
+              0,
+              223
+            ]
+          }
+        ],
+        "misses": 5149,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261230.txt",
+        "sha256": "874c2ba1d68b3d67ae0c8afc6424abb1b4315535c3f4e20c28b9ff1665289124"
+      },
+      {
+        "seed": 20261231,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 412,
+            "episodes": 7,
+            "height": 137,
+            "height_span": [
+              0,
+              136
+            ]
+          },
+          {
+            "edge": 1786,
+            "episodes": 16,
+            "height": 68,
+            "height_span": [
+              0,
+              67
+            ]
+          }
+        ],
+        "misses": 2403,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261231.txt",
+        "sha256": "ed37083d8bdcfd37734f89c5276ba28318ea61331e4c606cd10e9d39e787d68a"
+      },
+      {
+        "seed": 20261232,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 1027,
+            "episodes": 19,
+            "height": 468,
+            "height_span": [
+              0,
+              467
+            ]
+          },
+          {
+            "edge": 565,
+            "episodes": 7,
+            "height": 458,
+            "height_span": [
+              0,
+              457
+            ]
+          }
+        ],
+        "misses": 2518,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261232.txt",
+        "sha256": "7fc50373e748a586e28e16c3ca2e56b99a540f5cb5ddc9c9e89a84ec46e35387"
+      },
+      {
+        "seed": 20261233,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 392,
+            "episodes": 4,
+            "height": 255,
+            "height_span": [
+              0,
+              254
+            ]
+          },
+          {
+            "edge": 1476,
+            "episodes": 13,
+            "height": 221,
+            "height_span": [
+              0,
+              220
+            ]
+          }
+        ],
+        "misses": 2344,
+        "stdout": "artifacts/ps4/a1/probe_v2/baseline/20261233.txt",
+        "sha256": "9c64325c194472f6bc2c713917da5d70e54f23c2cf4e68ebfbb2cd9292023dcc"
+      }
+    ]
+  },
+  "final": {
+    "fighter_ticks": 151200,
+    "fighters": [
+      {
+        "edge": 0,
+        "episodes": 0,
+        "height": 0
+      },
+      {
+        "edge": 0,
+        "episodes": 0,
+        "height": 0
+      }
+    ],
+    "misses": 0,
+    "seeds": [
+      {
+        "seed": 20261213,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261213.txt",
+        "sha256": "08805a68ed3a8827d1b6a61956dfd7e09a2f1b89cd390d0d5a158a776da30d6b"
+      },
+      {
+        "seed": 20261214,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261214.txt",
+        "sha256": "bc51dc65a93c47b64cedd675d463f7bca7cf48476e0f9b52553c2e8c96d79790"
+      },
+      {
+        "seed": 20261215,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261215.txt",
+        "sha256": "c73fb016d15000e0dd4bcae3e247ee5ec7a1d3afbe6defdd5c3769fd9b815002"
+      },
+      {
+        "seed": 20261216,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261216.txt",
+        "sha256": "f60bc27200dd9874393682a30146acbb673c3baec91117b8c3e6ec188cfb948c"
+      },
+      {
+        "seed": 20261217,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261217.txt",
+        "sha256": "0da617bc7b271818fcb81a479e9b94b8e86d1bc7d2de3b973d589dd0f05becf6"
+      },
+      {
+        "seed": 20261218,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261218.txt",
+        "sha256": "991e8a2fe8161707f2f9c93364222b41302b2b88cd0fb0afa4d3b2d6fa9cd02d"
+      },
+      {
+        "seed": 20261219,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261219.txt",
+        "sha256": "45e0d4b8cb6bf80605646dc622644bd36d830a808d69779fd495f9cce78a8300"
+      },
+      {
+        "seed": 20261220,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261220.txt",
+        "sha256": "a5f498549ebe14c752dca4f9e588fe572e0565255abc2a8c2ba653a84428e4f5"
+      },
+      {
+        "seed": 20261221,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261221.txt",
+        "sha256": "cd361c30c7896bf7db2eea4996cec746d9032f4b19928677c1dc2c0693e3bd16"
+      },
+      {
+        "seed": 20261222,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261222.txt",
+        "sha256": "9631071e4cff12cd91a1cc248cb14f9be5a3c54ccfc29b48c1ee91551f797671"
+      },
+      {
+        "seed": 20261223,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261223.txt",
+        "sha256": "086d5e6b73458f97a56c585b3b46c734fc146e45bde57a7e825ead09ca53677a"
+      },
+      {
+        "seed": 20261224,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261224.txt",
+        "sha256": "61e4e10b9c09b24d44b876bb13fea5a650f83472ec998fe7a4a60d603e06d998"
+      },
+      {
+        "seed": 20261225,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261225.txt",
+        "sha256": "9d1fcae4d2a421066bda137b79d5d6315e368c70ed89b4c1c5f430bf56bcfdc6"
+      },
+      {
+        "seed": 20261226,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261226.txt",
+        "sha256": "a3efa6d6e56bdc82a40fc407dd022497b1f8a63c1a69dd3ecb2bedb615de0969"
+      },
+      {
+        "seed": 20261227,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261227.txt",
+        "sha256": "4df4f10e4dde692e64ff3c1798e8983dae51a64d41b74dd90b5e0a7d0eee97ac"
+      },
+      {
+        "seed": 20261228,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261228.txt",
+        "sha256": "45f1ed1cdf51bb963da52e0c89d4ff40ae89ed20c8e55b76a366c3b10ebed560"
+      },
+      {
+        "seed": 20261229,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261229.txt",
+        "sha256": "0e47f0429d5db9aefb66a08f8313a366e538cb924b3ecc86e81f7517354cdcae"
+      },
+      {
+        "seed": 20261230,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261230.txt",
+        "sha256": "220ebbdc89c0f93728c0b7bb2693f37dd195532c6780178bde3a8afedb73a7d0"
+      },
+      {
+        "seed": 20261231,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261231.txt",
+        "sha256": "b43cce2e5b5f4b3ca5584a18998b0116a4fea715588bbc3d677755b52655e087"
+      },
+      {
+        "seed": 20261232,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261232.txt",
+        "sha256": "68a12c458405129f10ed362b48fa28627f961465b3702761c4dd33a5640614d8"
+      },
+      {
+        "seed": 20261233,
+        "ticks": 3600,
+        "fighters": [
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          },
+          {
+            "edge": 0,
+            "episodes": 0,
+            "height": 0,
+            "height_span": []
+          }
+        ],
+        "misses": 0,
+        "stdout": "artifacts/ps4/a1/probe_v2/final/20261233.txt",
+        "sha256": "40a94413cc4c3ff33b2a9e5be27625a8c126c341e7772b0da88e999a7749e994"
+      }
+    ]
+  }
+}

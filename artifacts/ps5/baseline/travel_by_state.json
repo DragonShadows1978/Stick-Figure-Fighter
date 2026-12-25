@@ -1,0 +1,3846 @@
+{
+  "distance_px": 317235.04623168043,
+  "by_state_px": {
+    "ATTACKING": 293703.24108536605,
+    "IDLE": 16168.271492540418,
+    "WALKING": 7306.393542499964,
+    "LANDING": 13.848215495199298,
+    "HITSTUN": 43.29189577881198
+  },
+  "by_attack_px": {
+    "FORWARD_TILT": 175503.9635953788,
+    "DOWN_TILT": 24856.969971759718,
+    "UP_TILT": 57118.54695203937,
+    "JAB": 32544.610947141784,
+    "UP_AIR": 300.8409530906774,
+    "DOWN_AIR": 432.29734338955166,
+    "NEUTRAL_AIR": 862.8004098681342,
+    "FORWARD_AIR": 2083.2109126958867
+  },
+  "samples": {
+    "ATTACKING": 111292,
+    "IDLE": 6617,
+    "WALKING": 2156,
+    "LANDING": 42,
+    "HITSTUN": 57
+  },
+  "attack_px": 293703.24108536605,
+  "walk_run_px": 7306.393542499964,
+  "attack_share": 0.9258221768816525,
+  "walk_run_share": 0.023031482899792916,
+  "players": {
+    "RUSH": {
+      "distance_px": 189507.5296720328,
+      "by_state_px": {
+        "ATTACKING": 173591.34075869818,
+        "IDLE": 10774.173921944675,
+        "WALKING": 5096.1827249999915,
+        "LANDING": 5.810370611138978,
+        "HITSTUN": 40.02189577881143
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 106168.0,
+        "DOWN_TILT": 11245.643557587377,
+        "UP_TILT": 31585.02353880278,
+        "JAB": 22785.034712239598,
+        "UP_AIR": 53.36807279926893,
+        "DOWN_AIR": 184.5219857051444,
+        "NEUTRAL_AIR": 271.22392620304527,
+        "FORWARD_AIR": 1298.5249653613123
+      },
+      "samples": {
+        "ATTACKING": 55387,
+        "IDLE": 3827,
+        "WALKING": 1344,
+        "LANDING": 17,
+        "HITSTUN": 31
+      },
+      "attack_px": 173591.34075869818,
+      "walk_run_px": 5096.1827249999915,
+      "attack_share": 0.9160128943642523,
+      "walk_run_share": 0.02689171630182501
+    },
+    "ZONE": {
+      "distance_px": 127727.51655964764,
+      "by_state_px": {
+        "ATTACKING": 120111.90032666786,
+        "IDLE": 5394.0975705957435,
+        "WALKING": 2210.2108174999726,
+        "LANDING": 8.03784488406032,
+        "HITSTUN": 3.2700000000005502
+      },
+      "by_attack_px": {
+        "DOWN_TILT": 13611.326414172343,
+        "UP_AIR": 247.47288029140844,
+        "FORWARD_TILT": 69335.9635953788,
+        "JAB": 9759.576234902186,
+        "UP_TILT": 25533.523413236588,
+        "FORWARD_AIR": 784.6859473345744,
+        "DOWN_AIR": 247.77535768440725,
+        "NEUTRAL_AIR": 591.576483665089
+      },
+      "samples": {
+        "ATTACKING": 55905,
+        "IDLE": 2790,
+        "WALKING": 812,
+        "LANDING": 25,
+        "HITSTUN": 26
+      },
+      "attack_px": 120111.90032666786,
+      "walk_run_px": 2210.2108174999726,
+      "attack_share": 0.9403760721408582,
+      "walk_run_share": 0.017304108597992064
+    }
+  },
+  "with_landing": {
+    "distance_px": 317644.3110632159,
+    "by_state_px": {
+      "ATTACKING": 294047.9493020992,
+      "IDLE": 16168.271492540418,
+      "WALKING": 7306.393542499964,
+      "LANDING": 74.59966888196894,
+      "HITSTUN": 47.09705719435317
+    },
+    "by_attack_px": {
+      "FORWARD_TILT": 175508.26659152695,
+      "DOWN_TILT": 24856.969971759718,
+      "UP_TILT": 57118.54695203937,
+      "JAB": 32544.610947141784,
+      "UP_AIR": 340.5017220621597,
+      "DOWN_AIR": 483.19999882256656,
+      "NEUTRAL_AIR": 941.5776324453066,
+      "FORWARD_AIR": 2254.275486299198
+    },
+    "samples": {
+      "ATTACKING": 111728,
+      "IDLE": 6617,
+      "WALKING": 2156,
+      "LANDING": 152,
+      "HITSTUN": 64
+    },
+    "attack_px": 294047.9493020992,
+    "walk_run_px": 7306.393542499964,
+    "attack_share": 0.9257145148227739,
+    "walk_run_share": 0.023001808274305546,
+    "players": {
+      "RUSH": {
+        "distance_px": 189700.7758433392,
+        "by_state_px": {
+          "ATTACKING": 173761.04117858427,
+          "IDLE": 10774.173921944675,
+          "WALKING": 5096.1827249999915,
+          "LANDING": 25.64596061588213,
+          "HITSTUN": 43.73205719435259
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 106168.0,
+          "DOWN_TILT": 11245.643557587377,
+          "UP_TILT": 31585.02353880278,
+          "JAB": 22785.034712239598,
+          "UP_AIR": 60.3040371212893,
+          "DOWN_AIR": 209.6777325237005,
+          "NEUTRAL_AIR": 299.0180942949111,
+          "FORWARD_AIR": 1408.3395060149714
+        },
+        "samples": {
+          "ATTACKING": 55605,
+          "IDLE": 3827,
+          "WALKING": 1344,
+          "LANDING": 48,
+          "HITSTUN": 35
+        },
+        "attack_px": 173761.04117858427,
+        "walk_run_px": 5096.1827249999915,
+        "attack_share": 0.9159743306589403,
+        "walk_run_share": 0.02686432199522778
+      },
+      "ZONE": {
+        "distance_px": 127943.53521987668,
+        "by_state_px": {
+          "ATTACKING": 120286.90812351488,
+          "IDLE": 5394.0975705957435,
+          "WALKING": 2210.2108174999726,
+          "HITSTUN": 3.3650000000005775,
+          "LANDING": 48.95370826608681
+        },
+        "by_attack_px": {
+          "DOWN_TILT": 13611.326414172343,
+          "UP_AIR": 280.1976849408704,
+          "FORWARD_TILT": 69340.26659152695,
+          "JAB": 9759.576234902186,
+          "UP_TILT": 25533.523413236588,
+          "FORWARD_AIR": 845.9359802842266,
+          "DOWN_AIR": 273.52226629886604,
+          "NEUTRAL_AIR": 642.5595381503955
+        },
+        "samples": {
+          "ATTACKING": 56123,
+          "IDLE": 2790,
+          "WALKING": 812,
+          "HITSTUN": 29,
+          "LANDING": 104
+        },
+        "attack_px": 120286.90812351488,
+        "walk_run_px": 2210.2108174999726,
+        "attack_share": 0.9401562018494835,
+        "walk_run_share": 0.017274892503959863
+      }
+    }
+  },
+  "seeds": [
+    {
+      "seed": 20261213,
+      "distance_px": 13254.696640739256,
+      "by_state_px": {
+        "ATTACKING": 12237.53387011067,
+        "IDLE": 682.9409580799968,
+        "WALKING": 333.91999999999814,
+        "LANDING": 0.3018125485901919
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 6471.6000000000095,
+        "DOWN_TILT": 1000.8370770244121,
+        "UP_TILT": 2795.720424989062,
+        "JAB": 1703.858515371116,
+        "UP_AIR": 20.652488333950146,
+        "DOWN_AIR": 30.966822681968836,
+        "NEUTRAL_AIR": 18.70488049824155,
+        "FORWARD_AIR": 195.19366121181707
+      },
+      "samples": {
+        "ATTACKING": 5109,
+        "IDLE": 313,
+        "WALKING": 98,
+        "LANDING": 1
+      },
+      "attack_px": 12237.53387011067,
+      "walk_run_px": 333.91999999999814,
+      "attack_share": 0.9232601998975772,
+      "walk_run_share": 0.02519257958523707,
+      "players": {
+        "RUSH": {
+          "distance_px": 7630.619004254585,
+          "by_state_px": {
+            "ATTACKING": 6984.240396312095,
+            "IDLE": 431.17860794248986,
+            "WALKING": 215.19999999999982
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 3764.0,
+            "DOWN_TILT": 517.6810182836198,
+            "UP_TILT": 1299.1446638883262,
+            "JAB": 1220.678684818743,
+            "UP_AIR": 4.365309539967939,
+            "DOWN_AIR": 30.966822681968836,
+            "NEUTRAL_AIR": 18.70488049824155,
+            "FORWARD_AIR": 128.69901660123548
+          },
+          "samples": {
+            "ATTACKING": 2435,
+            "IDLE": 173,
+            "WALKING": 55
+          },
+          "attack_px": 6984.240396312095,
+          "walk_run_px": 215.19999999999982,
+          "attack_share": 0.9152914583230941,
+          "walk_run_share": 0.028202168117686298
+        },
+        "ZONE": {
+          "distance_px": 5624.0776364846715,
+          "by_state_px": {
+            "ATTACKING": 5253.293473798576,
+            "IDLE": 251.76235013750698,
+            "WALKING": 118.71999999999832,
+            "LANDING": 0.3018125485901919
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 483.1560587407924,
+            "UP_AIR": 16.287178793982207,
+            "FORWARD_TILT": 2707.6000000000095,
+            "JAB": 483.1798305523731,
+            "UP_TILT": 1496.5757611007357,
+            "FORWARD_AIR": 66.49464461058159,
+            "DOWN_AIR": 0.0
+          },
+          "samples": {
+            "ATTACKING": 2674,
+            "IDLE": 140,
+            "WALKING": 43,
+            "LANDING": 1
+          },
+          "attack_px": 5253.293473798576,
+          "walk_run_px": 118.71999999999832,
+          "attack_share": 0.9340720049309537,
+          "walk_run_share": 0.021109239180809786
+        }
+      },
+      "with_landing": {
+        "distance_px": 13279.876892607788,
+        "by_state_px": {
+          "ATTACKING": 12261.902310656777,
+          "IDLE": 682.9409580799968,
+          "WALKING": 333.91999999999814,
+          "LANDING": 1.1136238710167845,
+          "HITSTUN": 0.0
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 6471.6000000000095,
+          "DOWN_TILT": 1000.8370770244121,
+          "UP_TILT": 2795.720424989062,
+          "JAB": 1703.858515371116,
+          "UP_AIR": 25.252474854716638,
+          "DOWN_AIR": 35.03493412265004,
+          "NEUTRAL_AIR": 23.128759562455173,
+          "FORWARD_AIR": 206.47012473226027
+        },
+        "samples": {
+          "ATTACKING": 5137,
+          "IDLE": 313,
+          "WALKING": 98,
+          "LANDING": 4,
+          "HITSTUN": 1
+        },
+        "attack_px": 12261.902310656777,
+        "walk_run_px": 333.91999999999814,
+        "attack_share": 0.9233445768975717,
+        "walk_run_share": 0.02514481140904807,
+        "players": {
+          "RUSH": {
+            "distance_px": 7649.60341991994,
+            "by_state_px": {
+              "ATTACKING": 7003.155616040786,
+              "IDLE": 431.17860794248986,
+              "WALKING": 215.19999999999982,
+              "LANDING": 0.06919593666452784
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 3764.0,
+              "DOWN_TILT": 517.6810182836198,
+              "UP_TILT": 1299.1446638883262,
+              "JAB": 1220.678684818743,
+              "UP_AIR": 6.547964309951908,
+              "DOWN_AIR": 35.03493412265004,
+              "NEUTRAL_AIR": 23.128759562455173,
+              "FORWARD_AIR": 136.93959105504666
+            },
+            "samples": {
+              "ATTACKING": 2452,
+              "IDLE": 173,
+              "WALKING": 55,
+              "LANDING": 1
+            },
+            "attack_px": 7003.155616040786,
+            "walk_run_px": 215.19999999999982,
+            "attack_share": 0.9154926381940569,
+            "walk_run_share": 0.028132177341325764
+          },
+          "ZONE": {
+            "distance_px": 5630.273472687847,
+            "by_state_px": {
+              "ATTACKING": 5258.746694615989,
+              "IDLE": 251.76235013750698,
+              "WALKING": 118.71999999999832,
+              "HITSTUN": 0.0,
+              "LANDING": 1.0444279343522567
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 483.1560587407924,
+              "UP_AIR": 18.70451054476473,
+              "FORWARD_TILT": 2707.6000000000095,
+              "JAB": 483.1798305523731,
+              "UP_TILT": 1496.5757611007357,
+              "FORWARD_AIR": 69.53053367721361,
+              "DOWN_AIR": 0.0
+            },
+            "samples": {
+              "ATTACKING": 2685,
+              "IDLE": 140,
+              "WALKING": 43,
+              "HITSTUN": 1,
+              "LANDING": 3
+            },
+            "attack_px": 5258.746694615989,
+            "walk_run_px": 118.71999999999832,
+            "attack_share": 0.9340126585548439,
+            "walk_run_share": 0.021086009511954017
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261214,
+      "distance_px": 16062.785876340833,
+      "by_state_px": {
+        "WALKING": 309.4329999999986,
+        "ATTACKING": 14945.643813677661,
+        "IDLE": 807.7090626631734
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 8825.200000000035,
+        "DOWN_TILT": 1531.215864617931,
+        "DOWN_AIR": 11.082972143556276,
+        "UP_TILT": 2759.626485154031,
+        "NEUTRAL_AIR": 4.792545109303944,
+        "JAB": 1749.0235421080615,
+        "FORWARD_AIR": 31.619908757888652,
+        "UP_AIR": 33.08249578672758
+      },
+      "samples": {
+        "WALKING": 91,
+        "ATTACKING": 5487,
+        "IDLE": 322
+      },
+      "attack_px": 14945.643813677661,
+      "walk_run_px": 309.4329999999986,
+      "attack_share": 0.9304515374068062,
+      "walk_run_share": 0.019263968428774737,
+      "players": {
+        "RUSH": {
+          "distance_px": 9720.408540578865,
+          "by_state_px": {
+            "WALKING": 208.28999999999974,
+            "ATTACKING": 8990.029272979178,
+            "IDLE": 522.0892675996871
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5720.0,
+            "DOWN_TILT": 648.9342752691122,
+            "DOWN_AIR": 11.082972143556276,
+            "UP_TILT": 1616.5483339043626,
+            "NEUTRAL_AIR": 2.0098423984606484,
+            "JAB": 934.5739763108937,
+            "FORWARD_AIR": 30.324239581351094,
+            "UP_AIR": 26.555633371442127
+          },
+          "samples": {
+            "WALKING": 54,
+            "ATTACKING": 2771,
+            "IDLE": 179
+          },
+          "attack_px": 8990.029272979178,
+          "walk_run_px": 208.28999999999974,
+          "attack_share": 0.9248612581919122,
+          "walk_run_share": 0.021428111702349886
+        },
+        "ZONE": {
+          "distance_px": 6342.377335761968,
+          "by_state_px": {
+            "IDLE": 285.6197950634863,
+            "ATTACKING": 5955.614540698483,
+            "WALKING": 101.14299999999884
+          },
+          "by_attack_px": {
+            "JAB": 814.4495657971678,
+            "FORWARD_TILT": 3105.2000000000353,
+            "DOWN_TILT": 882.2815893488187,
+            "UP_TILT": 1143.078151249668,
+            "UP_AIR": 6.52686241528545,
+            "FORWARD_AIR": 1.295669176537558,
+            "NEUTRAL_AIR": 2.782702710843296
+          },
+          "samples": {
+            "IDLE": 143,
+            "ATTACKING": 2716,
+            "WALKING": 37
+          },
+          "attack_px": 5955.614540698483,
+          "walk_run_px": 101.14299999999884,
+          "attack_share": 0.9390192707578758,
+          "walk_run_share": 0.015947174796695943
+        }
+      },
+      "with_landing": {
+        "distance_px": 16071.95617643617,
+        "by_state_px": {
+          "WALKING": 309.4329999999986,
+          "ATTACKING": 14954.262241975404,
+          "IDLE": 807.7090626631734,
+          "LANDING": 0.5518717975934067
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 8825.200000000035,
+          "DOWN_TILT": 1531.215864617931,
+          "DOWN_AIR": 12.670776403112882,
+          "UP_TILT": 2759.626485154031,
+          "NEUTRAL_AIR": 5.203546275695658,
+          "JAB": 1749.0235421080615,
+          "FORWARD_AIR": 34.33337520469746,
+          "UP_AIR": 36.98865221171411
+        },
+        "samples": {
+          "WALKING": 91,
+          "ATTACKING": 5502,
+          "IDLE": 322,
+          "LANDING": 4
+        },
+        "attack_px": 14954.262241975404,
+        "walk_run_px": 309.4329999999986,
+        "attack_share": 0.9304568826475854,
+        "walk_run_share": 0.01925297683760938,
+        "players": {
+          "RUSH": {
+            "distance_px": 9727.07544224384,
+            "by_state_px": {
+              "WALKING": 208.28999999999974,
+              "ATTACKING": 8996.696174644154,
+              "IDLE": 522.0892675996871
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5720.0,
+              "DOWN_TILT": 648.9342752691122,
+              "DOWN_AIR": 12.670776403112882,
+              "UP_TILT": 1616.5483339043626,
+              "NEUTRAL_AIR": 2.1644456598806983,
+              "JAB": 934.5739763108937,
+              "FORWARD_AIR": 32.974292904185916,
+              "UP_AIR": 28.8300741926073
+            },
+            "samples": {
+              "WALKING": 54,
+              "ATTACKING": 2781,
+              "IDLE": 179
+            },
+            "attack_px": 8996.696174644154,
+            "walk_run_px": 208.28999999999974,
+            "attack_share": 0.92491275800867,
+            "walk_run_share": 0.021413424953549184
+          },
+          "ZONE": {
+            "distance_px": 6344.880734192329,
+            "by_state_px": {
+              "IDLE": 285.6197950634863,
+              "ATTACKING": 5957.56606733125,
+              "WALKING": 101.14299999999884,
+              "LANDING": 0.5518717975934067
+            },
+            "by_attack_px": {
+              "JAB": 814.4495657971678,
+              "FORWARD_TILT": 3105.2000000000353,
+              "DOWN_TILT": 882.2815893488187,
+              "UP_TILT": 1143.078151249668,
+              "UP_AIR": 8.158578019106812,
+              "FORWARD_AIR": 1.3590823005115453,
+              "NEUTRAL_AIR": 3.0391006158149594
+            },
+            "samples": {
+              "IDLE": 143,
+              "ATTACKING": 2721,
+              "WALKING": 37,
+              "LANDING": 4
+            },
+            "attack_px": 5957.56606733125,
+            "walk_run_px": 101.14299999999884,
+            "attack_share": 0.9389563518863555,
+            "walk_run_share": 0.01594088277419352
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261215,
+      "distance_px": 14371.356761232666,
+      "by_state_px": {
+        "IDLE": 711.9040971776498,
+        "ATTACKING": 13320.224697722695,
+        "WALKING": 338.79102499999914,
+        "LANDING": 0.43694133232133936
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 7838.400000000037,
+        "DOWN_TILT": 1258.098260902464,
+        "UP_TILT": 2645.920166931455,
+        "JAB": 1483.281548226143,
+        "FORWARD_AIR": 58.03527663227021,
+        "NEUTRAL_AIR": 32.95747493845897,
+        "DOWN_AIR": 2.4134845578910245,
+        "UP_AIR": 1.1184855338975694
+      },
+      "samples": {
+        "IDLE": 301,
+        "ATTACKING": 5213,
+        "WALKING": 98,
+        "LANDING": 2
+      },
+      "attack_px": 13320.224697722695,
+      "walk_run_px": 338.79102499999914,
+      "attack_share": 0.9268592325015935,
+      "walk_run_share": 0.023574045974135305,
+      "players": {
+        "RUSH": {
+          "distance_px": 8579.641697142346,
+          "by_state_px": {
+            "IDLE": 475.4537209665301,
+            "ATTACKING": 7842.116951175816,
+            "WALKING": 262.0710249999996,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 4708.0,
+            "DOWN_TILT": 647.5166647314455,
+            "UP_TILT": 1439.0348549469336,
+            "JAB": 980.1094697752567,
+            "FORWARD_AIR": 35.073150377572915,
+            "NEUTRAL_AIR": 32.382811344642846,
+            "DOWN_AIR": 0.0
+          },
+          "samples": {
+            "IDLE": 173,
+            "ATTACKING": 2488,
+            "WALKING": 70,
+            "LANDING": 1
+          },
+          "attack_px": 7842.116951175816,
+          "walk_run_px": 262.0710249999996,
+          "attack_share": 0.9140378150975489,
+          "walk_run_share": 0.030545684103252077
+        },
+        "ZONE": {
+          "distance_px": 5791.715064090319,
+          "by_state_px": {
+            "ATTACKING": 5478.107746546879,
+            "IDLE": 236.45037621111965,
+            "WALKING": 76.71999999999952,
+            "LANDING": 0.43694133232133936
+          },
+          "by_attack_px": {
+            "UP_TILT": 1206.8853119845212,
+            "FORWARD_TILT": 3130.400000000037,
+            "JAB": 503.1720784508864,
+            "DOWN_TILT": 610.5815961710184,
+            "FORWARD_AIR": 22.962126254697296,
+            "UP_AIR": 1.1184855338975694,
+            "NEUTRAL_AIR": 0.5746635938161262,
+            "DOWN_AIR": 2.4134845578910245
+          },
+          "samples": {
+            "ATTACKING": 2725,
+            "IDLE": 128,
+            "WALKING": 28,
+            "LANDING": 1
+          },
+          "attack_px": 5478.107746546879,
+          "walk_run_px": 76.71999999999952,
+          "attack_share": 0.9458524264275598,
+          "walk_run_share": 0.013246508012052835
+        }
+      },
+      "with_landing": {
+        "distance_px": 14387.57559751271,
+        "by_state_px": {
+          "IDLE": 711.9040971776498,
+          "ATTACKING": 13332.72434450614,
+          "WALKING": 338.79102499999914,
+          "HITSTUN": 0.3202457991941401,
+          "LANDING": 3.8358850297271374
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 7838.400000000037,
+          "DOWN_TILT": 1258.098260902464,
+          "UP_TILT": 2645.920166931455,
+          "JAB": 1483.281548226143,
+          "FORWARD_AIR": 66.20995977223134,
+          "NEUTRAL_AIR": 34.67563514219137,
+          "DOWN_AIR": 4.971658191820211,
+          "UP_AIR": 1.167115339719203
+        },
+        "samples": {
+          "IDLE": 301,
+          "ATTACKING": 5230,
+          "WALKING": 98,
+          "HITSTUN": 1,
+          "LANDING": 9
+        },
+        "attack_px": 13332.72434450614,
+        "walk_run_px": 338.79102499999914,
+        "attack_share": 0.9266831825933945,
+        "walk_run_share": 0.02354747140710548,
+        "players": {
+          "RUSH": {
+            "distance_px": 8589.908881005065,
+            "by_state_px": {
+              "IDLE": 475.4537209665301,
+              "ATTACKING": 7850.312423011222,
+              "WALKING": 262.0710249999996,
+              "HITSTUN": 0.3202457991941401,
+              "LANDING": 1.7514662281205915
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 4708.0,
+              "DOWN_TILT": 647.5166647314455,
+              "UP_TILT": 1439.0348549469336,
+              "JAB": 980.1094697752567,
+              "FORWARD_AIR": 41.57027799523945,
+              "NEUTRAL_AIR": 34.08115556238158,
+              "DOWN_AIR": 0.0
+            },
+            "samples": {
+              "IDLE": 173,
+              "ATTACKING": 2497,
+              "WALKING": 70,
+              "HITSTUN": 1,
+              "LANDING": 4
+            },
+            "attack_px": 7850.312423011222,
+            "walk_run_px": 262.0710249999996,
+            "attack_share": 0.9138993826081998,
+            "walk_run_share": 0.030509174035538305
+          },
+          "ZONE": {
+            "distance_px": 5797.666716507643,
+            "by_state_px": {
+              "ATTACKING": 5482.411921494918,
+              "IDLE": 236.45037621111965,
+              "WALKING": 76.71999999999952,
+              "LANDING": 2.084418801606546
+            },
+            "by_attack_px": {
+              "UP_TILT": 1206.8853119845212,
+              "FORWARD_TILT": 3130.400000000037,
+              "DOWN_AIR": 4.971658191820211,
+              "JAB": 503.1720784508864,
+              "DOWN_TILT": 610.5815961710184,
+              "FORWARD_AIR": 24.639681776991893,
+              "UP_AIR": 1.167115339719203,
+              "NEUTRAL_AIR": 0.5944795798097857
+            },
+            "samples": {
+              "ATTACKING": 2733,
+              "IDLE": 128,
+              "WALKING": 28,
+              "LANDING": 5
+            },
+            "attack_px": 5482.411921494918,
+            "walk_run_px": 76.71999999999952,
+            "attack_share": 0.9456238500024323,
+            "walk_run_share": 0.01323290967753551
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261216,
+      "distance_px": 14241.46975419758,
+      "by_state_px": {
+        "WALKING": 246.23999999999847,
+        "ATTACKING": 13304.010465632986,
+        "IDLE": 689.5606923068576,
+        "LANDING": 0.6585962577385374,
+        "HITSTUN": 1.0000000000002274
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 8297.200000000044,
+        "JAB": 1180.4300329485036,
+        "UP_TILT": 2464.4366010098656,
+        "FORWARD_AIR": 69.54423973911219,
+        "NEUTRAL_AIR": 45.95081230085066,
+        "DOWN_AIR": 34.907261663006466,
+        "DOWN_TILT": 1184.7765548461757,
+        "UP_AIR": 26.764963125327313
+      },
+      "samples": {
+        "WALKING": 75,
+        "ATTACKING": 5113,
+        "IDLE": 295,
+        "LANDING": 2,
+        "HITSTUN": 12
+      },
+      "attack_px": 13304.010465632986,
+      "walk_run_px": 246.23999999999847,
+      "attack_share": 0.9341739788979094,
+      "walk_run_share": 0.01729035024123271,
+      "players": {
+        "RUSH": {
+          "distance_px": 8871.088852291281,
+          "by_state_px": {
+            "WALKING": 148.37999999999977,
+            "ATTACKING": 8239.948587689847,
+            "IDLE": 482.76026460143476
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5052.0,
+            "JAB": 862.834329848461,
+            "UP_TILT": 1498.6200524502515,
+            "FORWARD_AIR": 25.090113732610234,
+            "NEUTRAL_AIR": 14.89159749552823,
+            "DOWN_AIR": 34.907261663006466,
+            "DOWN_TILT": 751.6052324999957
+          },
+          "samples": {
+            "WALKING": 39,
+            "ATTACKING": 2722,
+            "IDLE": 181
+          },
+          "attack_px": 8239.948587689847,
+          "walk_run_px": 148.37999999999977,
+          "attack_share": 0.9288542505761941,
+          "walk_run_share": 0.016726244373223162
+        },
+        "ZONE": {
+          "distance_px": 5370.380901906299,
+          "by_state_px": {
+            "IDLE": 206.8004277054228,
+            "ATTACKING": 5064.061877943139,
+            "WALKING": 97.8599999999987,
+            "LANDING": 0.6585962577385374,
+            "HITSTUN": 1.0000000000002274
+          },
+          "by_attack_px": {
+            "JAB": 317.59570310004244,
+            "UP_TILT": 965.816548559614,
+            "FORWARD_TILT": 3245.2000000000444,
+            "NEUTRAL_AIR": 31.059214805322426,
+            "DOWN_TILT": 433.1713223461799,
+            "FORWARD_AIR": 44.45412600650195,
+            "UP_AIR": 26.764963125327313
+          },
+          "samples": {
+            "IDLE": 114,
+            "ATTACKING": 2391,
+            "WALKING": 36,
+            "LANDING": 2,
+            "HITSTUN": 12
+          },
+          "attack_px": 5064.061877943139,
+          "walk_run_px": 97.8599999999987,
+          "attack_share": 0.9429613970483122,
+          "walk_run_share": 0.01822217116206074
+        }
+      },
+      "with_landing": {
+        "distance_px": 14258.403262750951,
+        "by_state_px": {
+          "WALKING": 246.23999999999847,
+          "ATTACKING": 13318.724311696704,
+          "IDLE": 689.5606923068576,
+          "LANDING": 2.8782587473908734,
+          "HITSTUN": 1.0000000000002274
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 8297.200000000044,
+          "JAB": 1180.4300329485036,
+          "UP_TILT": 2464.4366010098656,
+          "FORWARD_AIR": 75.57302544109507,
+          "NEUTRAL_AIR": 48.44216312789581,
+          "DOWN_AIR": 36.712741702881885,
+          "DOWN_TILT": 1184.7765548461757,
+          "UP_AIR": 31.153192620140146
+        },
+        "samples": {
+          "WALKING": 75,
+          "ATTACKING": 5138,
+          "IDLE": 295,
+          "LANDING": 7,
+          "HITSTUN": 13
+        },
+        "attack_px": 13318.724311696704,
+        "walk_run_px": 246.23999999999847,
+        "attack_share": 0.9340964809496523,
+        "walk_run_share": 0.017269815943786824,
+        "players": {
+          "RUSH": {
+            "distance_px": 8877.393044520133,
+            "by_state_px": {
+              "WALKING": 148.37999999999977,
+              "ATTACKING": 8246.1322401483,
+              "IDLE": 482.76026460143476,
+              "LANDING": 0.12053977039920483
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5052.0,
+              "JAB": 862.834329848461,
+              "UP_TILT": 1498.6200524502515,
+              "FORWARD_AIR": 28.332832905061537,
+              "NEUTRAL_AIR": 16.02705074165283,
+              "DOWN_AIR": 36.712741702881885,
+              "DOWN_TILT": 751.6052324999957
+            },
+            "samples": {
+              "WALKING": 39,
+              "ATTACKING": 2733,
+              "IDLE": 181,
+              "LANDING": 1
+            },
+            "attack_px": 8246.1322401483,
+            "walk_run_px": 148.37999999999977,
+            "attack_share": 0.9288911957366245,
+            "walk_run_share": 0.01671436639741802
+          },
+          "ZONE": {
+            "distance_px": 5381.010218230818,
+            "by_state_px": {
+              "IDLE": 206.8004277054228,
+              "ATTACKING": 5072.592071548404,
+              "WALKING": 97.8599999999987,
+              "LANDING": 2.7577189769916686,
+              "HITSTUN": 1.0000000000002274
+            },
+            "by_attack_px": {
+              "JAB": 317.59570310004244,
+              "UP_TILT": 965.816548559614,
+              "FORWARD_TILT": 3245.2000000000444,
+              "NEUTRAL_AIR": 32.41511238624298,
+              "DOWN_TILT": 433.1713223461799,
+              "FORWARD_AIR": 47.24019253603353,
+              "UP_AIR": 31.153192620140146
+            },
+            "samples": {
+              "IDLE": 114,
+              "ATTACKING": 2405,
+              "WALKING": 36,
+              "LANDING": 6,
+              "HITSTUN": 13
+            },
+            "attack_px": 5072.592071548404,
+            "walk_run_px": 97.8599999999987,
+            "attack_share": 0.9426839693339559,
+            "walk_run_share": 0.018186176206922974
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261217,
+      "distance_px": 15658.4140146874,
+      "by_state_px": {
+        "ATTACKING": 14572.053886494963,
+        "IDLE": 824.0263138658263,
+        "WALKING": 261.2341674999984,
+        "LANDING": 1.099646826612684
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 9220.400000000065,
+        "JAB": 1567.4088001318548,
+        "UP_TILT": 2657.9027977263913,
+        "DOWN_TILT": 909.7742798155854,
+        "UP_AIR": 25.76961164180932,
+        "DOWN_AIR": 54.2331584402574,
+        "FORWARD_AIR": 55.718980015438376,
+        "NEUTRAL_AIR": 80.84625872347317
+      },
+      "samples": {
+        "ATTACKING": 5488,
+        "IDLE": 336,
+        "WALKING": 79,
+        "LANDING": 2
+      },
+      "attack_px": 14572.053886494963,
+      "walk_run_px": 261.2341674999984,
+      "attack_share": 0.9306213178950662,
+      "walk_run_share": 0.01668330951365598,
+      "players": {
+        "RUSH": {
+          "distance_px": 9811.938794607218,
+          "by_state_px": {
+            "ATTACKING": 9066.35840395629,
+            "IDLE": 586.2903906509289,
+            "WALKING": 159.28999999999985
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5656.0,
+            "JAB": 1146.0623630954146,
+            "UP_TILT": 1614.788163639755,
+            "DOWN_TILT": 583.8177824999976,
+            "UP_AIR": 13.237608127480712,
+            "DOWN_AIR": 12.194529061607682,
+            "FORWARD_AIR": 40.25795753208132
+          },
+          "samples": {
+            "ATTACKING": 2901,
+            "IDLE": 207,
+            "WALKING": 41
+          },
+          "attack_px": 9066.35840395629,
+          "walk_run_px": 159.28999999999985,
+          "attack_share": 0.9240129391083534,
+          "walk_run_share": 0.01623430428322157
+        },
+        "ZONE": {
+          "distance_px": 5846.475220080181,
+          "by_state_px": {
+            "IDLE": 237.7359232148974,
+            "ATTACKING": 5505.695482538673,
+            "WALKING": 101.94416749999857,
+            "LANDING": 1.099646826612684
+          },
+          "by_attack_px": {
+            "JAB": 421.3464370364402,
+            "UP_TILT": 1043.1146340866362,
+            "FORWARD_TILT": 3564.400000000065,
+            "DOWN_TILT": 325.95649731558774,
+            "NEUTRAL_AIR": 80.84625872347317,
+            "UP_AIR": 12.532003514328608,
+            "DOWN_AIR": 42.038629378649716,
+            "FORWARD_AIR": 15.461022483357056
+          },
+          "samples": {
+            "IDLE": 129,
+            "ATTACKING": 2587,
+            "WALKING": 38,
+            "LANDING": 2
+          },
+          "attack_px": 5505.695482538673,
+          "walk_run_px": 101.94416749999857,
+          "attack_share": 0.9417119333079402,
+          "walk_run_share": 0.017436859588468495
+        }
+      },
+      "with_landing": {
+        "distance_px": 15676.071707299785,
+        "by_state_px": {
+          "ATTACKING": 14588.902667065267,
+          "IDLE": 824.0263138658263,
+          "WALKING": 261.2341674999984,
+          "LANDING": 1.9085588686920119
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 9220.400000000065,
+          "JAB": 1567.4088001318548,
+          "UP_TILT": 2657.9027977263913,
+          "DOWN_TILT": 909.7742798155854,
+          "DOWN_AIR": 59.0880602962726,
+          "UP_AIR": 28.178033575534187,
+          "FORWARD_AIR": 60.787889226089476,
+          "NEUTRAL_AIR": 85.36280629339046
+        },
+        "samples": {
+          "ATTACKING": 5511,
+          "IDLE": 336,
+          "WALKING": 79,
+          "LANDING": 4
+        },
+        "attack_px": 14588.902667065267,
+        "walk_run_px": 261.2341674999984,
+        "attack_share": 0.9306478650688832,
+        "walk_run_share": 0.016664517257748382,
+        "players": {
+          "RUSH": {
+            "distance_px": 9818.856941341986,
+            "by_state_px": {
+              "ATTACKING": 9073.276550691058,
+              "IDLE": 586.2903906509289,
+              "WALKING": 159.28999999999985
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5656.0,
+              "JAB": 1146.0623630954146,
+              "UP_TILT": 1614.788163639755,
+              "DOWN_TILT": 583.8177824999976,
+              "DOWN_AIR": 13.768405445263511,
+              "UP_AIR": 14.255885675748459,
+              "FORWARD_AIR": 44.583950334929284
+            },
+            "samples": {
+              "ATTACKING": 2910,
+              "IDLE": 207,
+              "WALKING": 41
+            },
+            "attack_px": 9073.276550691058,
+            "walk_run_px": 159.28999999999985,
+            "attack_share": 0.9240664778899379,
+            "walk_run_share": 0.016222865955945884
+          },
+          "ZONE": {
+            "distance_px": 5857.214765957797,
+            "by_state_px": {
+              "IDLE": 237.7359232148974,
+              "ATTACKING": 5515.626116374209,
+              "WALKING": 101.94416749999857,
+              "LANDING": 1.9085588686920119
+            },
+            "by_attack_px": {
+              "JAB": 421.3464370364402,
+              "UP_TILT": 1043.1146340866362,
+              "FORWARD_TILT": 3564.400000000065,
+              "DOWN_TILT": 325.95649731558774,
+              "NEUTRAL_AIR": 85.36280629339046,
+              "UP_AIR": 13.922147899785728,
+              "DOWN_AIR": 45.31965485100909,
+              "FORWARD_AIR": 16.203938891160192
+            },
+            "samples": {
+              "IDLE": 129,
+              "ATTACKING": 2601,
+              "WALKING": 38,
+              "LANDING": 4
+            },
+            "attack_px": 5515.626116374209,
+            "walk_run_px": 101.94416749999857,
+            "attack_share": 0.9416807026491661,
+            "walk_run_share": 0.017404888086484264
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261218,
+      "distance_px": 17368.53393510956,
+      "by_state_px": {
+        "IDLE": 928.4667746138214,
+        "WALKING": 437.7210249999978,
+        "ATTACKING": 16000.537980431905,
+        "LANDING": 1.8081550638371482
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 9471.600000000113,
+        "UP_TILT": 2874.108402815622,
+        "JAB": 1809.7378634865727,
+        "FORWARD_AIR": 40.371876176195144,
+        "NEUTRAL_AIR": 4.073324237971292,
+        "DOWN_TILT": 1764.9979763006254,
+        "UP_AIR": 0.0,
+        "DOWN_AIR": 35.64853741471984
+      },
+      "samples": {
+        "IDLE": 346,
+        "WALKING": 127,
+        "ATTACKING": 5733,
+        "LANDING": 1
+      },
+      "attack_px": 16000.537980431905,
+      "walk_run_px": 437.7210249999978,
+      "attack_share": 0.9212371084520654,
+      "walk_run_share": 0.025201955826286995,
+      "players": {
+        "RUSH": {
+          "distance_px": 9962.689232883731,
+          "by_state_px": {
+            "IDLE": 604.4599691162026,
+            "WALKING": 326.14102499999956,
+            "ATTACKING": 9030.280083703692,
+            "LANDING": 1.8081550638371482
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5168.0,
+            "UP_TILT": 1787.5384428156144,
+            "JAB": 1309.4776911377548,
+            "FORWARD_AIR": 16.217943012391913,
+            "NEUTRAL_AIR": 4.073324237971292,
+            "DOWN_TILT": 744.9726824999968,
+            "UP_AIR": 0.0
+          },
+          "samples": {
+            "IDLE": 201,
+            "WALKING": 87,
+            "ATTACKING": 2782,
+            "LANDING": 1
+          },
+          "attack_px": 9030.280083703692,
+          "walk_run_px": 326.14102499999956,
+          "attack_share": 0.9064098932141287,
+          "walk_run_share": 0.03273624393738085
+        },
+        "ZONE": {
+          "distance_px": 7405.84470222583,
+          "by_state_px": {
+            "ATTACKING": 6970.2578967282125,
+            "IDLE": 324.00680549761876,
+            "WALKING": 111.57999999999822
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 1020.0252938006287,
+            "FORWARD_TILT": 4303.600000000113,
+            "UP_TILT": 1086.5699600000075,
+            "JAB": 500.26017234881783,
+            "DOWN_AIR": 35.64853741471984,
+            "NEUTRAL_AIR": 0.0,
+            "FORWARD_AIR": 24.15393316380323
+          },
+          "samples": {
+            "ATTACKING": 2951,
+            "IDLE": 145,
+            "WALKING": 40
+          },
+          "attack_px": 6970.2578967282125,
+          "walk_run_px": 111.57999999999822,
+          "attack_share": 0.9411833729963712,
+          "walk_run_share": 0.015066478502643029
+        }
+      },
+      "with_landing": {
+        "distance_px": 17383.598097233113,
+        "by_state_px": {
+          "IDLE": 928.4667746138214,
+          "WALKING": 437.7210249999978,
+          "ATTACKING": 16010.024334573147,
+          "LANDING": 7.385963046145207
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 9471.600000000113,
+          "UP_TILT": 2874.108402815622,
+          "JAB": 1809.7378634865727,
+          "FORWARD_AIR": 44.62595339518805,
+          "NEUTRAL_AIR": 4.480656661768421,
+          "DOWN_TILT": 1764.9979763006254,
+          "UP_AIR": 0.0,
+          "DOWN_AIR": 40.473481913173146
+        },
+        "samples": {
+          "IDLE": 346,
+          "WALKING": 127,
+          "ATTACKING": 5743,
+          "LANDING": 8
+        },
+        "attack_px": 16010.024334573147,
+        "walk_run_px": 437.7210249999978,
+        "attack_share": 0.9209844961338244,
+        "walk_run_share": 0.02518011648403608,
+        "players": {
+          "RUSH": {
+            "distance_px": 9969.2560546999,
+            "by_state_px": {
+              "IDLE": 604.4599691162026,
+              "WALKING": 326.14102499999956,
+              "ATTACKING": 9034.078852876348,
+              "LANDING": 4.576207707348658
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5168.0,
+              "UP_TILT": 1787.5384428156144,
+              "JAB": 1309.4776911377548,
+              "FORWARD_AIR": 19.609379761248988,
+              "NEUTRAL_AIR": 4.480656661768421,
+              "DOWN_TILT": 744.9726824999968,
+              "UP_AIR": 0.0
+            },
+            "samples": {
+              "IDLE": 201,
+              "WALKING": 87,
+              "ATTACKING": 2787,
+              "LANDING": 4
+            },
+            "attack_px": 9034.078852876348,
+            "walk_run_px": 326.14102499999956,
+            "attack_share": 0.9061938828040561,
+            "walk_run_share": 0.03271468033427066
+          },
+          "ZONE": {
+            "distance_px": 7414.342042533213,
+            "by_state_px": {
+              "ATTACKING": 6975.9454816968,
+              "IDLE": 324.00680549761876,
+              "WALKING": 111.57999999999822,
+              "LANDING": 2.809755338796549
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 1020.0252938006287,
+              "FORWARD_TILT": 4303.600000000113,
+              "UP_TILT": 1086.5699600000075,
+              "JAB": 500.26017234881783,
+              "DOWN_AIR": 40.473481913173146,
+              "NEUTRAL_AIR": 0.0,
+              "FORWARD_AIR": 25.01657363393906
+            },
+            "samples": {
+              "ATTACKING": 2956,
+              "IDLE": 145,
+              "WALKING": 40,
+              "LANDING": 4
+            },
+            "attack_px": 6975.9454816968,
+            "walk_run_px": 111.57999999999822,
+            "attack_share": 0.940871818656126,
+            "walk_run_share": 0.015049211293450843
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261219,
+      "distance_px": 13750.755655622104,
+      "by_state_px": {
+        "ATTACKING": 12762.832580560535,
+        "IDLE": 638.295550061571,
+        "WALKING": 349.6275249999984
+      },
+      "by_attack_px": {
+        "DOWN_TILT": 814.6028451702035,
+        "JAB": 1663.2787562530352,
+        "FORWARD_TILT": 7134.000000000088,
+        "UP_TILT": 2947.510195203862,
+        "DOWN_AIR": 19.92036193554759,
+        "FORWARD_AIR": 126.13732349006796,
+        "NEUTRAL_AIR": 15.393820278558792,
+        "UP_AIR": 41.98927822901442
+      },
+      "samples": {
+        "ATTACKING": 5241,
+        "IDLE": 285,
+        "WALKING": 103
+      },
+      "attack_px": 12762.832580560535,
+      "walk_run_px": 349.6275249999984,
+      "attack_share": 0.9281549974558926,
+      "walk_run_share": 0.02542605902949417,
+      "players": {
+        "RUSH": {
+          "distance_px": 6380.9740282177945,
+          "by_state_px": {
+            "ATTACKING": 5804.238036144297,
+            "IDLE": 330.2114670734974,
+            "WALKING": 246.5245249999997
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 328.47611731211634,
+            "JAB": 916.7802499999968,
+            "FORWARD_TILT": 3284.0,
+            "UP_TILT": 1124.8411954031167,
+            "DOWN_AIR": 13.040232245369452,
+            "FORWARD_AIR": 121.70642090512536,
+            "NEUTRAL_AIR": 15.393820278558792
+          },
+          "samples": {
+            "ATTACKING": 2185,
+            "IDLE": 140,
+            "WALKING": 65
+          },
+          "attack_px": 5804.238036144297,
+          "walk_run_px": 246.5245249999997,
+          "attack_share": 0.9096163078672521,
+          "walk_run_share": 0.03863430941887942
+        },
+        "ZONE": {
+          "distance_px": 7369.78162740431,
+          "by_state_px": {
+            "ATTACKING": 6958.594544416237,
+            "IDLE": 308.08408298807365,
+            "WALKING": 103.1029999999987
+          },
+          "by_attack_px": {
+            "UP_TILT": 1822.6689998007455,
+            "FORWARD_TILT": 3850.000000000088,
+            "DOWN_TILT": 486.1267278580872,
+            "JAB": 746.4985062530383,
+            "FORWARD_AIR": 4.430902584942601,
+            "DOWN_AIR": 6.880129690178137,
+            "UP_AIR": 41.98927822901442
+          },
+          "samples": {
+            "ATTACKING": 3056,
+            "IDLE": 145,
+            "WALKING": 38
+          },
+          "attack_px": 6958.594544416237,
+          "walk_run_px": 103.1029999999987,
+          "attack_share": 0.9442063410048561,
+          "walk_run_share": 0.013989966760563613
+        }
+      },
+      "with_landing": {
+        "distance_px": 13765.2955806076,
+        "by_state_px": {
+          "ATTACKING": 12776.64505145562,
+          "IDLE": 638.295550061571,
+          "WALKING": 349.6275249999984,
+          "LANDING": 0.727454090410447
+        },
+        "by_attack_px": {
+          "DOWN_TILT": 814.6028451702035,
+          "JAB": 1663.2787562530352,
+          "FORWARD_TILT": 7134.000000000088,
+          "UP_TILT": 2947.510195203862,
+          "DOWN_AIR": 22.844394922698484,
+          "FORWARD_AIR": 134.29503875940594,
+          "NEUTRAL_AIR": 16.374989657610854,
+          "UP_AIR": 43.738831488556684
+        },
+        "samples": {
+          "ATTACKING": 5264,
+          "IDLE": 285,
+          "WALKING": 103,
+          "LANDING": 2
+        },
+        "attack_px": 12776.64505145562,
+        "walk_run_px": 349.6275249999984,
+        "attack_share": 0.9281780385054149,
+        "walk_run_share": 0.025399202142273637,
+        "players": {
+          "RUSH": {
+            "distance_px": 6391.730150058294,
+            "by_state_px": {
+              "ATTACKING": 5814.994157984797,
+              "IDLE": 330.2114670734974,
+              "WALKING": 246.5245249999997
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 328.47611731211634,
+              "JAB": 916.7802499999968,
+              "FORWARD_TILT": 3284.0,
+              "UP_TILT": 1124.8411954031167,
+              "DOWN_AIR": 15.19980637805611,
+              "FORWARD_AIR": 129.3217992338852,
+              "NEUTRAL_AIR": 16.374989657610854
+            },
+            "samples": {
+              "ATTACKING": 2204,
+              "IDLE": 140,
+              "WALKING": 65
+            },
+            "attack_px": 5814.994157984797,
+            "walk_run_px": 246.5245249999997,
+            "attack_share": 0.9097684072178427,
+            "walk_run_share": 0.03856929488766846
+          },
+          "ZONE": {
+            "distance_px": 7373.565430549304,
+            "by_state_px": {
+              "ATTACKING": 6961.650893470822,
+              "IDLE": 308.08408298807365,
+              "WALKING": 103.1029999999987,
+              "LANDING": 0.727454090410447
+            },
+            "by_attack_px": {
+              "UP_TILT": 1822.6689998007455,
+              "FORWARD_TILT": 3850.000000000088,
+              "DOWN_TILT": 486.1267278580872,
+              "JAB": 746.4985062530383,
+              "FORWARD_AIR": 4.973239525520739,
+              "DOWN_AIR": 7.6445885446423745,
+              "UP_AIR": 43.738831488556684
+            },
+            "samples": {
+              "ATTACKING": 3060,
+              "IDLE": 145,
+              "WALKING": 38,
+              "LANDING": 2
+            },
+            "attack_px": 6961.650893470822,
+            "walk_run_px": 103.1029999999987,
+            "attack_share": 0.9441363149268486,
+            "walk_run_share": 0.013982787698992168
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261220,
+      "distance_px": 13352.881630377276,
+      "by_state_px": {
+        "ATTACKING": 12314.292447299034,
+        "IDLE": 674.1626981458637,
+        "WALKING": 360.6829999999988,
+        "LANDING": 3.74348493238017
+      },
+      "by_attack_px": {
+        "DOWN_TILT": 741.3201280323847,
+        "JAB": 2004.1684210012172,
+        "UP_TILT": 2236.9246845066114,
+        "FORWARD_TILT": 7097.199999999997,
+        "FORWARD_AIR": 214.96138595368356,
+        "DOWN_AIR": 5.993104289053406,
+        "NEUTRAL_AIR": 8.27985818464498,
+        "UP_AIR": 5.444865331357391
+      },
+      "samples": {
+        "ATTACKING": 4851,
+        "IDLE": 292,
+        "WALKING": 104,
+        "LANDING": 2
+      },
+      "attack_px": 12314.292447299034,
+      "walk_run_px": 360.6829999999988,
+      "attack_share": 0.9222198464850094,
+      "walk_run_share": 0.027011622658247737,
+      "players": {
+        "RUSH": {
+          "distance_px": 8261.707125340343,
+          "by_state_px": {
+            "ATTACKING": 7529.722110440655,
+            "IDLE": 462.6815299673084,
+            "WALKING": 265.5599999999997,
+            "LANDING": 3.74348493238017
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 295.10435149999796,
+            "JAB": 1481.457655887959,
+            "UP_TILT": 1098.3654555137496,
+            "FORWARD_TILT": 4580.0,
+            "FORWARD_AIR": 70.25744420229123,
+            "DOWN_AIR": 4.53720333667178
+          },
+          "samples": {
+            "ATTACKING": 2427,
+            "IDLE": 169,
+            "WALKING": 69,
+            "LANDING": 2
+          },
+          "attack_px": 7529.722110440655,
+          "walk_run_px": 265.5599999999997,
+          "attack_share": 0.9114002706953216,
+          "walk_run_share": 0.032143477851626204
+        },
+        "ZONE": {
+          "distance_px": 5091.1745050369345,
+          "by_state_px": {
+            "ATTACKING": 4784.57033685838,
+            "IDLE": 211.48116817855535,
+            "WALKING": 95.12299999999908
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 2517.199999999997,
+            "JAB": 522.7107651132583,
+            "DOWN_TILT": 446.2157765323867,
+            "UP_TILT": 1138.5592289928618,
+            "FORWARD_AIR": 144.70394175139234,
+            "NEUTRAL_AIR": 8.27985818464498,
+            "DOWN_AIR": 1.4559009523816258,
+            "UP_AIR": 5.444865331357391
+          },
+          "samples": {
+            "ATTACKING": 2424,
+            "IDLE": 123,
+            "WALKING": 35
+          },
+          "attack_px": 4784.57033685838,
+          "walk_run_px": 95.12299999999908,
+          "attack_share": 0.9397773209550729,
+          "walk_run_share": 0.018683900916358197
+        }
+      },
+      "with_landing": {
+        "distance_px": 13389.634653110961,
+        "by_state_px": {
+          "ATTACKING": 12337.316667040435,
+          "IDLE": 674.1626981458637,
+          "WALKING": 360.6829999999988,
+          "LANDING": 17.472287924663647
+        },
+        "by_attack_px": {
+          "DOWN_TILT": 741.3201280323847,
+          "JAB": 2004.1684210012172,
+          "UP_TILT": 2236.9246845066114,
+          "FORWARD_TILT": 7098.060599229627,
+          "FORWARD_AIR": 233.43852155300107,
+          "DOWN_AIR": 7.602565464769441,
+          "NEUTRAL_AIR": 9.26790885510843,
+          "UP_AIR": 6.53383839762887
+        },
+        "samples": {
+          "ATTACKING": 4877,
+          "IDLE": 292,
+          "WALKING": 104,
+          "LANDING": 12
+        },
+        "attack_px": 12337.316667040435,
+        "walk_run_px": 360.6829999999988,
+        "attack_share": 0.9214080134870574,
+        "walk_run_share": 0.026937478829282123,
+        "players": {
+          "RUSH": {
+            "distance_px": 8277.81580252981,
+            "by_state_px": {
+              "ATTACKING": 7536.800988224731,
+              "IDLE": 462.6815299673084,
+              "WALKING": 265.5599999999997,
+              "LANDING": 12.773284337772225
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 295.10435149999796,
+              "JAB": 1481.457655887959,
+              "UP_TILT": 1098.3654555137496,
+              "FORWARD_TILT": 4580.0,
+              "FORWARD_AIR": 75.82392087414138,
+              "DOWN_AIR": 6.049604448895707
+            },
+            "samples": {
+              "ATTACKING": 2438,
+              "IDLE": 169,
+              "WALKING": 69,
+              "LANDING": 6
+            },
+            "attack_px": 7536.800988224731,
+            "walk_run_px": 265.5599999999997,
+            "attack_share": 0.9104818430390036,
+            "walk_run_share": 0.03208092645874544
+          },
+          "ZONE": {
+            "distance_px": 5111.8188505811495,
+            "by_state_px": {
+              "ATTACKING": 4800.515678815704,
+              "IDLE": 211.48116817855535,
+              "WALKING": 95.12299999999908,
+              "LANDING": 4.699003586891422
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 2518.060599229627,
+              "JAB": 522.7107651132583,
+              "DOWN_TILT": 446.2157765323867,
+              "UP_TILT": 1138.5592289928618,
+              "FORWARD_AIR": 157.6146006788597,
+              "NEUTRAL_AIR": 9.26790885510843,
+              "DOWN_AIR": 1.5529610158737341,
+              "UP_AIR": 6.53383839762887
+            },
+            "samples": {
+              "ATTACKING": 2439,
+              "IDLE": 123,
+              "WALKING": 35,
+              "LANDING": 6
+            },
+            "attack_px": 4800.515678815704,
+            "walk_run_px": 95.12299999999908,
+            "attack_share": 0.9391012903890257,
+            "walk_run_share": 0.018608445013497454
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261221,
+      "distance_px": 14715.647732155521,
+      "by_state_px": {
+        "ATTACKING": 13604.11087336942,
+        "IDLE": 722.6585216036868,
+        "WALKING": 388.37504999999857,
+        "LANDING": 0.5032871824155336
+      },
+      "by_attack_px": {
+        "JAB": 1252.7050213945874,
+        "FORWARD_TILT": 8369.600000000051,
+        "UP_TILT": 2338.4703776442543,
+        "DOWN_TILT": 1489.7185208824294,
+        "FORWARD_AIR": 132.09298482611294,
+        "NEUTRAL_AIR": 21.463473076863863,
+        "DOWN_AIR": 0.060495545054664035
+      },
+      "samples": {
+        "ATTACKING": 5168,
+        "IDLE": 292,
+        "WALKING": 114,
+        "LANDING": 2
+      },
+      "attack_px": 13604.11087336942,
+      "walk_run_px": 388.37504999999857,
+      "attack_share": 0.9244656518681638,
+      "walk_run_share": 0.026391977918263886,
+      "players": {
+        "RUSH": {
+          "distance_px": 8973.987332631632,
+          "by_state_px": {
+            "ATTACKING": 8170.081992902603,
+            "IDLE": 510.140109114108,
+            "WALKING": 293.5064999999995,
+            "LANDING": 0.25873061492166016
+          },
+          "by_attack_px": {
+            "JAB": 903.8439966955232,
+            "FORWARD_TILT": 5060.0,
+            "UP_TILT": 1276.1132389808881,
+            "DOWN_TILT": 842.6671620627986,
+            "FORWARD_AIR": 76.84871604056801,
+            "NEUTRAL_AIR": 10.608879122867108
+          },
+          "samples": {
+            "ATTACKING": 2657,
+            "IDLE": 186,
+            "WALKING": 78,
+            "LANDING": 1
+          },
+          "attack_px": 8170.081992902603,
+          "walk_run_px": 293.5064999999995,
+          "attack_share": 0.9104182667156403,
+          "walk_run_share": 0.03270636441983125
+        },
+        "ZONE": {
+          "distance_px": 5741.660399523888,
+          "by_state_px": {
+            "ATTACKING": 5434.028880466816,
+            "IDLE": 212.51841248957885,
+            "WALKING": 94.86854999999906,
+            "LANDING": 0.24455656749387344
+          },
+          "by_attack_px": {
+            "UP_TILT": 1062.3571386633662,
+            "FORWARD_TILT": 3309.6000000000513,
+            "NEUTRAL_AIR": 10.854593953996755,
+            "DOWN_TILT": 647.0513588196307,
+            "JAB": 348.8610246990643,
+            "FORWARD_AIR": 55.24426878554493,
+            "DOWN_AIR": 0.060495545054664035
+          },
+          "samples": {
+            "ATTACKING": 2511,
+            "IDLE": 106,
+            "WALKING": 36,
+            "LANDING": 1
+          },
+          "attack_px": 5434.028880466816,
+          "walk_run_px": 94.86854999999906,
+          "attack_share": 0.9464211573567497,
+          "walk_run_share": 0.016522842418173284
+        }
+      },
+      "with_landing": {
+        "distance_px": 14733.728238876707,
+        "by_state_px": {
+          "ATTACKING": 13616.030099163316,
+          "IDLE": 722.6585216036868,
+          "WALKING": 388.37504999999857,
+          "LANDING": 6.664568109706579
+        },
+        "by_attack_px": {
+          "JAB": 1252.7050213945874,
+          "FORWARD_TILT": 8369.600000000051,
+          "UP_TILT": 2338.4703776442543,
+          "DOWN_TILT": 1489.7185208824294,
+          "FORWARD_AIR": 140.65664204242705,
+          "NEUTRAL_AIR": 24.78879388191831,
+          "DOWN_AIR": 0.09074331758199605
+        },
+        "samples": {
+          "ATTACKING": 5189,
+          "IDLE": 292,
+          "WALKING": 114,
+          "LANDING": 9
+        },
+        "attack_px": 13616.030099163316,
+        "walk_run_px": 388.37504999999857,
+        "attack_share": 0.9241401686258736,
+        "walk_run_share": 0.026359590980864198,
+        "players": {
+          "RUSH": {
+            "distance_px": 8982.721607427226,
+            "by_state_px": {
+              "ATTACKING": 8177.414089056259,
+              "IDLE": 510.140109114108,
+              "WALKING": 293.5064999999995,
+              "LANDING": 1.6609092568589858
+            },
+            "by_attack_px": {
+              "JAB": 903.8439966955232,
+              "FORWARD_TILT": 5060.0,
+              "UP_TILT": 1276.1132389808881,
+              "DOWN_TILT": 842.6671620627986,
+              "FORWARD_AIR": 82.21157921282054,
+              "NEUTRAL_AIR": 12.578112104270645
+            },
+            "samples": {
+              "ATTACKING": 2668,
+              "IDLE": 186,
+              "WALKING": 78,
+              "LANDING": 3
+            },
+            "attack_px": 8177.414089056259,
+            "walk_run_px": 293.5064999999995,
+            "attack_share": 0.9103492734646135,
+            "walk_run_share": 0.03267456265786064
+          },
+          "ZONE": {
+            "distance_px": 5751.006631449481,
+            "by_state_px": {
+              "ATTACKING": 5438.616010107055,
+              "IDLE": 212.51841248957885,
+              "LANDING": 5.003658852847593,
+              "WALKING": 94.86854999999906
+            },
+            "by_attack_px": {
+              "UP_TILT": 1062.3571386633662,
+              "FORWARD_TILT": 3309.6000000000513,
+              "NEUTRAL_AIR": 12.210681777647665,
+              "DOWN_TILT": 647.0513588196307,
+              "JAB": 348.8610246990643,
+              "FORWARD_AIR": 58.44506282960651,
+              "DOWN_AIR": 0.09074331758199605
+            },
+            "samples": {
+              "ATTACKING": 2521,
+              "IDLE": 106,
+              "LANDING": 6,
+              "WALKING": 36
+            },
+            "attack_px": 5438.616010107055,
+            "walk_run_px": 94.86854999999906,
+            "attack_share": 0.9456807057682542,
+            "walk_run_share": 0.016495990368226795
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261222,
+      "distance_px": 15818.135620481879,
+      "by_state_px": {
+        "ATTACKING": 14647.041330931343,
+        "IDLE": 796.0002645505374,
+        "WALKING": 375.09402499999817
+      },
+      "by_attack_px": {
+        "UP_TILT": 3043.2298611737897,
+        "FORWARD_TILT": 8653.200000000052,
+        "JAB": 1680.4693241550071,
+        "FORWARD_AIR": 69.74820521344196,
+        "DOWN_TILT": 1122.8007808881262,
+        "DOWN_AIR": 27.639856572930057,
+        "NEUTRAL_AIR": 48.978405396524636,
+        "UP_AIR": 0.9748975314071231
+      },
+      "samples": {
+        "ATTACKING": 5452,
+        "IDLE": 318,
+        "WALKING": 113
+      },
+      "attack_px": 14647.041330931343,
+      "walk_run_px": 375.09402499999817,
+      "attack_share": 0.9259650873119231,
+      "walk_run_share": 0.023712909915522107,
+      "players": {
+        "RUSH": {
+          "distance_px": 9275.258166826325,
+          "by_state_px": {
+            "ATTACKING": 8498.287710731584,
+            "IDLE": 518.1394310947413,
+            "WALKING": 258.8310249999996
+          },
+          "by_attack_px": {
+            "UP_TILT": 1492.185985317396,
+            "FORWARD_TILT": 5296.0,
+            "JAB": 1047.1046479465847,
+            "FORWARD_AIR": 53.87336165065943,
+            "DOWN_TILT": 553.9398999999988,
+            "DOWN_AIR": 10.938428268580083,
+            "NEUTRAL_AIR": 44.24538754840967
+          },
+          "samples": {
+            "ATTACKING": 2670,
+            "IDLE": 180,
+            "WALKING": 70
+          },
+          "attack_px": 8498.287710731584,
+          "walk_run_px": 258.8310249999996,
+          "attack_share": 0.9162319320799462,
+          "walk_run_share": 0.027905533230948625
+        },
+        "ZONE": {
+          "distance_px": 6542.877453655554,
+          "by_state_px": {
+            "ATTACKING": 6148.753620199759,
+            "IDLE": 277.86083345579607,
+            "WALKING": 116.26299999999856
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 3357.2000000000517,
+            "UP_TILT": 1551.0438758563937,
+            "DOWN_TILT": 568.8608808881274,
+            "JAB": 633.3646762084223,
+            "DOWN_AIR": 16.701428304349974,
+            "FORWARD_AIR": 15.87484356278253,
+            "UP_AIR": 0.9748975314071231,
+            "NEUTRAL_AIR": 4.733017848114969
+          },
+          "samples": {
+            "ATTACKING": 2782,
+            "IDLE": 138,
+            "WALKING": 43
+          },
+          "attack_px": 6148.753620199759,
+          "walk_run_px": 116.26299999999856,
+          "attack_share": 0.9397629198701262,
+          "walk_run_share": 0.017769398987450325
+        }
+      },
+      "with_landing": {
+        "distance_px": 15832.718616882752,
+        "by_state_px": {
+          "ATTACKING": 14660.976348649352,
+          "IDLE": 796.0002645505374,
+          "WALKING": 375.09402499999817,
+          "LANDING": 0.647978682864732
+        },
+        "by_attack_px": {
+          "UP_TILT": 3043.2298611737897,
+          "FORWARD_TILT": 8653.200000000052,
+          "JAB": 1680.4693241550071,
+          "FORWARD_AIR": 75.82465784095527,
+          "DOWN_TILT": 1122.8007808881262,
+          "DOWN_AIR": 31.813592789861445,
+          "NEUTRAL_AIR": 52.588242152288956,
+          "UP_AIR": 1.049889649207671
+        },
+        "samples": {
+          "ATTACKING": 5473,
+          "IDLE": 318,
+          "WALKING": 113,
+          "LANDING": 1
+        },
+        "attack_px": 14660.976348649352,
+        "walk_run_px": 375.09402499999817,
+        "attack_share": 0.925992351876705,
+        "walk_run_share": 0.023691068734085108,
+        "players": {
+          "RUSH": {
+            "distance_px": 9284.538462851275,
+            "by_state_px": {
+              "ATTACKING": 8507.568006756534,
+              "IDLE": 518.1394310947413,
+              "WALKING": 258.8310249999996
+            },
+            "by_attack_px": {
+              "UP_TILT": 1492.185985317396,
+              "FORWARD_TILT": 5296.0,
+              "JAB": 1047.1046479465847,
+              "FORWARD_AIR": 59.237714714501834,
+              "DOWN_TILT": 553.9398999999988,
+              "DOWN_AIR": 11.485349682009087,
+              "NEUTRAL_AIR": 47.61440909608717
+            },
+            "samples": {
+              "ATTACKING": 2681,
+              "IDLE": 180,
+              "WALKING": 70
+            },
+            "attack_px": 8507.568006756534,
+            "walk_run_px": 258.8310249999996,
+            "attack_share": 0.9163156618712381,
+            "walk_run_share": 0.027877640448754498
+          },
+          "ZONE": {
+            "distance_px": 6548.180154031478,
+            "by_state_px": {
+              "ATTACKING": 6153.4083418928185,
+              "IDLE": 277.86083345579607,
+              "WALKING": 116.26299999999856,
+              "LANDING": 0.647978682864732
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 3357.2000000000517,
+              "UP_TILT": 1551.0438758563937,
+              "DOWN_TILT": 568.8608808881274,
+              "JAB": 633.3646762084223,
+              "DOWN_AIR": 20.32824310785236,
+              "FORWARD_AIR": 16.586943126453434,
+              "UP_AIR": 1.049889649207671,
+              "NEUTRAL_AIR": 4.973833056201784
+            },
+            "samples": {
+              "ATTACKING": 2792,
+              "IDLE": 138,
+              "WALKING": 43,
+              "LANDING": 1
+            },
+            "attack_px": 6153.4083418928185,
+            "walk_run_px": 116.26299999999856,
+            "attack_share": 0.9397127441743317,
+            "walk_run_share": 0.017755009371331915
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261223,
+      "distance_px": 16190.633937473442,
+      "by_state_px": {
+        "IDLE": 846.0956930173472,
+        "ATTACKING": 14958.151744456096,
+        "WALKING": 386.3864999999979,
+        "LANDING": 0.0
+      },
+      "by_attack_px": {
+        "UP_TILT": 2666.598975046883,
+        "JAB": 1897.9347336928126,
+        "FORWARD_TILT": 8692.242396918587,
+        "DOWN_TILT": 1469.4054645416456,
+        "FORWARD_AIR": 169.24655491924466,
+        "DOWN_AIR": 38.827041761116334,
+        "NEUTRAL_AIR": 23.896577575685797
+      },
+      "samples": {
+        "IDLE": 344,
+        "ATTACKING": 5441,
+        "WALKING": 114,
+        "LANDING": 1
+      },
+      "attack_px": 14958.151744456096,
+      "walk_run_px": 386.3864999999979,
+      "attack_share": 0.9238768415259672,
+      "walk_run_share": 0.02386481600981053,
+      "players": {
+        "RUSH": {
+          "distance_px": 9555.373755579367,
+          "by_state_px": {
+            "IDLE": 553.9954965276509,
+            "ATTACKING": 8732.451759051717,
+            "WALKING": 268.9264999999996,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "UP_TILT": 1779.0434250468807,
+            "JAB": 1460.8893389791383,
+            "FORWARD_TILT": 5116.0,
+            "DOWN_TILT": 306.8644499999989,
+            "FORWARD_AIR": 58.755727732878654,
+            "DOWN_AIR": 8.89309735079587,
+            "NEUTRAL_AIR": 2.005719942030055
+          },
+          "samples": {
+            "IDLE": 201,
+            "ATTACKING": 2737,
+            "WALKING": 71,
+            "LANDING": 1
+          },
+          "attack_px": 8732.451759051717,
+          "walk_run_px": 268.9264999999996,
+          "attack_share": 0.9138786176681841,
+          "walk_run_share": 0.028144006386246676
+        },
+        "ZONE": {
+          "distance_px": 6635.260181894073,
+          "by_state_px": {
+            "ATTACKING": 6225.699985404378,
+            "IDLE": 292.1001964896964,
+            "WALKING": 117.45999999999833
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 3576.2423969185866,
+            "JAB": 437.04539471367434,
+            "UP_TILT": 887.5555500000022,
+            "DOWN_TILT": 1162.5410145416467,
+            "FORWARD_AIR": 110.490827186366,
+            "NEUTRAL_AIR": 21.89085763365574,
+            "DOWN_AIR": 29.933944410320464
+          },
+          "samples": {
+            "ATTACKING": 2704,
+            "IDLE": 143,
+            "WALKING": 43
+          },
+          "attack_px": 6225.699985404378,
+          "walk_run_px": 117.45999999999833,
+          "attack_share": 0.9382751866147947,
+          "walk_run_share": 0.01770239550221657
+        }
+      },
+      "with_landing": {
+        "distance_px": 16213.09411267419,
+        "by_state_px": {
+          "IDLE": 846.0956930173472,
+          "ATTACKING": 14979.69330917424,
+          "WALKING": 386.3864999999979,
+          "LANDING": 0.9186104826039241
+        },
+        "by_attack_px": {
+          "UP_TILT": 2666.598975046883,
+          "JAB": 1897.9347336928126,
+          "FORWARD_TILT": 8693.102996148216,
+          "DOWN_TILT": 1469.4054645416456,
+          "FORWARD_AIR": 182.00583185997635,
+          "DOWN_AIR": 43.64689617000096,
+          "NEUTRAL_AIR": 26.49603841903894,
+          "UP_AIR": 0.5023732955435207
+        },
+        "samples": {
+          "IDLE": 344,
+          "ATTACKING": 5464,
+          "WALKING": 114,
+          "LANDING": 4
+        },
+        "attack_px": 14979.69330917424,
+        "walk_run_px": 386.3864999999979,
+        "attack_share": 0.9239256372085222,
+        "walk_run_share": 0.023831755821237706,
+        "players": {
+          "RUSH": {
+            "distance_px": 9564.490075143029,
+            "by_state_px": {
+              "IDLE": 553.9954965276509,
+              "ATTACKING": 8741.504582412166,
+              "WALKING": 268.9264999999996,
+              "LANDING": 0.0634962032119688
+            },
+            "by_attack_px": {
+              "UP_TILT": 1779.0434250468807,
+              "JAB": 1460.8893389791383,
+              "FORWARD_TILT": 5116.0,
+              "DOWN_TILT": 306.8644499999989,
+              "FORWARD_AIR": 63.962301350800374,
+              "DOWN_AIR": 12.572203764820358,
+              "NEUTRAL_AIR": 2.1728632705325595
+            },
+            "samples": {
+              "IDLE": 201,
+              "ATTACKING": 2745,
+              "WALKING": 71,
+              "LANDING": 2
+            },
+            "attack_px": 8741.504582412166,
+            "walk_run_px": 268.9264999999996,
+            "attack_share": 0.9139540648518519,
+            "walk_run_share": 0.02811718114475413
+          },
+          "ZONE": {
+            "distance_px": 6648.604037531159,
+            "by_state_px": {
+              "ATTACKING": 6238.188726762072,
+              "IDLE": 292.1001964896964,
+              "WALKING": 117.45999999999833,
+              "LANDING": 0.8551142793919553
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 3577.1029961482163,
+              "JAB": 437.04539471367434,
+              "UP_TILT": 887.5555500000022,
+              "DOWN_TILT": 1162.5410145416467,
+              "FORWARD_AIR": 118.04353050917598,
+              "NEUTRAL_AIR": 24.32317514850638,
+              "UP_AIR": 0.5023732955435207,
+              "DOWN_AIR": 31.0746924051806
+            },
+            "samples": {
+              "ATTACKING": 2719,
+              "IDLE": 143,
+              "WALKING": 43,
+              "LANDING": 2
+            },
+            "attack_px": 6238.188726762072,
+            "walk_run_px": 117.45999999999833,
+            "attack_share": 0.9382704536994074,
+            "walk_run_share": 0.017666866508659618
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261224,
+      "distance_px": 15509.52932412598,
+      "by_state_px": {
+        "WALKING": 341.95357499999824,
+        "ATTACKING": 14365.830254410661,
+        "IDLE": 794.2548650850773,
+        "HITSTUN": 7.490629630244143
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 9312.000000000106,
+        "NEUTRAL_AIR": 0.056944245538261384,
+        "FORWARD_AIR": 88.08556985126859,
+        "DOWN_TILT": 1277.0759967411113,
+        "UP_TILT": 2355.74522270419,
+        "JAB": 1326.882314341163,
+        "DOWN_AIR": 0.43641506479070813,
+        "UP_AIR": 5.547791462436749
+      },
+      "samples": {
+        "WALKING": 102,
+        "ATTACKING": 5574,
+        "IDLE": 343,
+        "HITSTUN": 8
+      },
+      "attack_px": 14365.830254410661,
+      "walk_run_px": 341.95357499999824,
+      "attack_share": 0.9262582992808023,
+      "walk_run_share": 0.022047965986180473,
+      "players": {
+        "RUSH": {
+          "distance_px": 8078.892832021419,
+          "by_state_px": {
+            "WALKING": 243.8510249999996,
+            "ATTACKING": 7371.926358531654,
+            "IDLE": 455.6248188595212,
+            "HITSTUN": 7.490629630244143
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5140.0,
+            "NEUTRAL_AIR": 0.056944245538261384,
+            "FORWARD_AIR": 69.44430188602485,
+            "DOWN_TILT": 485.20889999999804,
+            "UP_TILT": 896.7497614052211,
+            "JAB": 780.4664509949005
+          },
+          "samples": {
+            "WALKING": 66,
+            "ATTACKING": 2402,
+            "IDLE": 170,
+            "HITSTUN": 8
+          },
+          "attack_px": 7371.926358531654,
+          "walk_run_px": 243.8510249999996,
+          "attack_share": 0.9124921584938421,
+          "walk_run_share": 0.030183718248306762
+        },
+        "ZONE": {
+          "distance_px": 7430.6364921045615,
+          "by_state_px": {
+            "ATTACKING": 6993.903895879007,
+            "IDLE": 338.6300462255561,
+            "WALKING": 98.10254999999864
+          },
+          "by_attack_px": {
+            "UP_TILT": 1458.9954612989688,
+            "FORWARD_TILT": 4172.0000000001055,
+            "DOWN_AIR": 0.43641506479070813,
+            "DOWN_TILT": 791.8670967411134,
+            "JAB": 546.4158633462625,
+            "FORWARD_AIR": 18.641267965243742,
+            "UP_AIR": 5.547791462436749
+          },
+          "samples": {
+            "ATTACKING": 3172,
+            "IDLE": 173,
+            "WALKING": 36
+          },
+          "attack_px": 6993.903895879007,
+          "walk_run_px": 98.10254999999864,
+          "attack_share": 0.9412254122927954,
+          "walk_run_share": 0.013202442362001925
+        }
+      },
+      "with_landing": {
+        "distance_px": 15522.333707627335,
+        "by_state_px": {
+          "WALKING": 341.95357499999824,
+          "ATTACKING": 14375.08355581927,
+          "IDLE": 794.2548650850773,
+          "HITSTUN": 8.489458334024675,
+          "LANDING": 2.552253388963379
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 9312.000000000106,
+          "NEUTRAL_AIR": 0.08541636830739208,
+          "FORWARD_AIR": 96.15235028186783,
+          "DOWN_TILT": 1277.0759967411113,
+          "UP_TILT": 2355.74522270419,
+          "JAB": 1326.882314341163,
+          "DOWN_AIR": 0.48490562754523125,
+          "UP_AIR": 6.657349754924098
+        },
+        "samples": {
+          "WALKING": 102,
+          "ATTACKING": 5591,
+          "IDLE": 343,
+          "HITSTUN": 9,
+          "LANDING": 2
+        },
+        "attack_px": 14375.08355581927,
+        "walk_run_px": 341.95357499999824,
+        "attack_share": 0.9260903564233817,
+        "walk_run_share": 0.02202977860422945,
+        "players": {
+          "RUSH": {
+            "distance_px": 8088.705245249481,
+            "by_state_px": {
+              "WALKING": 243.8510249999996,
+              "ATTACKING": 7378.587667395388,
+              "IDLE": 455.6248188595212,
+              "HITSTUN": 8.489458334024675,
+              "LANDING": 2.1522756605473887
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5140.0,
+              "NEUTRAL_AIR": 0.08541636830739208,
+              "FORWARD_AIR": 76.07713862698995,
+              "DOWN_TILT": 485.20889999999804,
+              "UP_TILT": 896.7497614052211,
+              "JAB": 780.4664509949005
+            },
+            "samples": {
+              "WALKING": 66,
+              "ATTACKING": 2416,
+              "IDLE": 170,
+              "HITSTUN": 9,
+              "LANDING": 1
+            },
+            "attack_px": 7378.587667395388,
+            "walk_run_px": 243.8510249999996,
+            "attack_share": 0.912208745859401,
+            "walk_run_share": 0.03014710236143343
+          },
+          "ZONE": {
+            "distance_px": 7433.628462377854,
+            "by_state_px": {
+              "ATTACKING": 6996.495888423883,
+              "IDLE": 338.6300462255561,
+              "WALKING": 98.10254999999864,
+              "LANDING": 0.39997772841599044
+            },
+            "by_attack_px": {
+              "UP_TILT": 1458.9954612989688,
+              "FORWARD_TILT": 4172.0000000001055,
+              "DOWN_AIR": 0.48490562754523125,
+              "DOWN_TILT": 791.8670967411134,
+              "JAB": 546.4158633462625,
+              "FORWARD_AIR": 20.075211654877876,
+              "UP_AIR": 6.657349754924098
+            },
+            "samples": {
+              "ATTACKING": 3175,
+              "IDLE": 173,
+              "WALKING": 36,
+              "LANDING": 1
+            },
+            "attack_px": 6996.495888423883,
+            "walk_run_px": 98.10254999999864,
+            "attack_share": 0.9411952620222639,
+            "walk_run_share": 0.013197128494718689
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261225,
+      "distance_px": 17160.26251957361,
+      "by_state_px": {
+        "IDLE": 929.7760170368904,
+        "WALKING": 346.00904999999835,
+        "ATTACKING": 15884.477452536721,
+        "LANDING": 0.0
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 10169.600000000104,
+        "JAB": 1818.6965144288438,
+        "UP_TILT": 2353.60054261739,
+        "DOWN_TILT": 1400.425694743144,
+        "FORWARD_AIR": 119.29564963304983,
+        "UP_AIR": 1.8329569349776875,
+        "NEUTRAL_AIR": 18.73426959624794,
+        "DOWN_AIR": 2.2918245828445833
+      },
+      "samples": {
+        "IDLE": 347,
+        "WALKING": 102,
+        "ATTACKING": 5616,
+        "LANDING": 1
+      },
+      "attack_px": 15884.477452536721,
+      "walk_run_px": 346.00904999999835,
+      "attack_share": 0.9256546882320895,
+      "walk_run_share": 0.020163389085996093,
+      "players": {
+        "RUSH": {
+          "distance_px": 10047.766845722057,
+          "by_state_px": {
+            "IDLE": 615.6537694006735,
+            "WALKING": 231.9464999999998,
+            "ATTACKING": 9200.166576321384,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5992.0,
+            "JAB": 1338.9440811451323,
+            "UP_TILT": 1187.6517666623845,
+            "DOWN_TILT": 570.0739758366454,
+            "FORWARD_AIR": 109.66379574224914,
+            "UP_AIR": 1.8329569349776875
+          },
+          "samples": {
+            "IDLE": 203,
+            "WALKING": 60,
+            "ATTACKING": 2684,
+            "LANDING": 1
+          },
+          "attack_px": 9200.166576321384,
+          "walk_run_px": 231.9464999999998,
+          "attack_share": 0.9156429202214672,
+          "walk_run_share": 0.0230843831829909
+        },
+        "ZONE": {
+          "distance_px": 7112.495673851552,
+          "by_state_px": {
+            "WALKING": 114.06254999999857,
+            "ATTACKING": 6684.310876215337,
+            "IDLE": 314.12224763621685
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 830.3517189064986,
+            "UP_TILT": 1165.9487759550057,
+            "FORWARD_TILT": 4177.600000000105,
+            "JAB": 479.7524332837114,
+            "FORWARD_AIR": 9.631853890800699,
+            "NEUTRAL_AIR": 18.73426959624794,
+            "DOWN_AIR": 2.2918245828445833
+          },
+          "samples": {
+            "WALKING": 42,
+            "ATTACKING": 2932,
+            "IDLE": 144
+          },
+          "attack_px": 6684.310876215337,
+          "walk_run_px": 114.06254999999857,
+          "attack_share": 0.9397982343651332,
+          "walk_run_share": 0.016036923638398717
+        }
+      },
+      "with_landing": {
+        "distance_px": 17178.724197106036,
+        "by_state_px": {
+          "IDLE": 929.7760170368904,
+          "WALKING": 346.00904999999835,
+          "ATTACKING": 15899.343320854003,
+          "LANDING": 3.595809215144186
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 10169.600000000104,
+          "JAB": 1818.6965144288438,
+          "UP_TILT": 2353.60054261739,
+          "DOWN_TILT": 1400.425694743144,
+          "FORWARD_AIR": 131.50042343975747,
+          "UP_AIR": 2.06412064668109,
+          "NEUTRAL_AIR": 21.076053295778934,
+          "DOWN_AIR": 2.3799716821847596
+        },
+        "samples": {
+          "IDLE": 347,
+          "WALKING": 102,
+          "ATTACKING": 5629,
+          "LANDING": 7
+        },
+        "attack_px": 15899.343320854003,
+        "walk_run_px": 346.00904999999835,
+        "attack_share": 0.9255252682578395,
+        "walk_run_share": 0.020141719840771864,
+        "players": {
+          "RUSH": {
+            "distance_px": 10058.718331886512,
+            "by_state_px": {
+              "IDLE": 615.6537694006735,
+              "WALKING": 231.9464999999998,
+              "ATTACKING": 9210.38143881807,
+              "LANDING": 0.7366236677685265
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5992.0,
+              "JAB": 1338.9440811451323,
+              "UP_TILT": 1187.6517666623845,
+              "DOWN_TILT": 570.0739758366454,
+              "FORWARD_AIR": 119.64749452723322,
+              "UP_AIR": 2.06412064668109
+            },
+            "samples": {
+              "IDLE": 203,
+              "WALKING": 60,
+              "ATTACKING": 2692,
+              "LANDING": 5
+            },
+            "attack_px": 9210.38143881807,
+            "walk_run_px": 231.9464999999998,
+            "attack_share": 0.9156615321080042,
+            "walk_run_share": 0.023059249930950022
+          },
+          "ZONE": {
+            "distance_px": 7120.005865219523,
+            "by_state_px": {
+              "WALKING": 114.06254999999857,
+              "ATTACKING": 6688.961882035932,
+              "IDLE": 314.12224763621685,
+              "LANDING": 2.8591855473756596
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 830.3517189064986,
+              "UP_TILT": 1165.9487759550057,
+              "FORWARD_TILT": 4177.600000000105,
+              "JAB": 479.7524332837114,
+              "FORWARD_AIR": 11.852928912524249,
+              "NEUTRAL_AIR": 21.076053295778934,
+              "DOWN_AIR": 2.3799716821847596
+            },
+            "samples": {
+              "WALKING": 42,
+              "ATTACKING": 2937,
+              "IDLE": 144,
+              "LANDING": 2
+            },
+            "attack_px": 6688.961882035932,
+            "walk_run_px": 114.06254999999857,
+            "attack_share": 0.9394601645921115,
+            "walk_run_share": 0.01602000787066512
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261226,
+      "distance_px": 14535.605095169883,
+      "by_state_px": {
+        "ATTACKING": 13383.87019350625,
+        "IDLE": 716.0318318391052,
+        "WALKING": 424.4235249999977,
+        "HITSTUN": 11.279544824530376
+      },
+      "by_attack_px": {
+        "JAB": 1455.0279605666678,
+        "FORWARD_TILT": 7285.200000000028,
+        "UP_TILT": 3218.05139971146,
+        "FORWARD_AIR": 118.01081954323462,
+        "DOWN_TILT": 1285.6051597250964,
+        "DOWN_AIR": 7.342743079856859,
+        "NEUTRAL_AIR": 14.632110879753554
+      },
+      "samples": {
+        "ATTACKING": 5240,
+        "IDLE": 307,
+        "WALKING": 130,
+        "HITSTUN": 11
+      },
+      "attack_px": 13383.87019350625,
+      "walk_run_px": 424.4235249999977,
+      "attack_share": 0.9207645712632666,
+      "walk_run_share": 0.02919888936312887,
+      "players": {
+        "RUSH": {
+          "distance_px": 8046.957289640407,
+          "by_state_px": {
+            "ATTACKING": 7336.6231757586775,
+            "IDLE": 421.68004405720006,
+            "WALKING": 277.3745249999995,
+            "HITSTUN": 11.279544824530376
+          },
+          "by_attack_px": {
+            "JAB": 850.8545383237592,
+            "FORWARD_TILT": 4292.0,
+            "UP_TILT": 1823.4774082847243,
+            "FORWARD_AIR": 71.7480097947294,
+            "DOWN_TILT": 291.5847424750906,
+            "DOWN_AIR": 5.890306518122657,
+            "NEUTRAL_AIR": 1.0681703622228724
+          },
+          "samples": {
+            "ATTACKING": 2496,
+            "IDLE": 163,
+            "WALKING": 75,
+            "HITSTUN": 11
+          },
+          "attack_px": 7336.6231757586775,
+          "walk_run_px": 277.3745249999995,
+          "attack_share": 0.9117263720541665,
+          "walk_run_share": 0.03446949138863821
+        },
+        "ZONE": {
+          "distance_px": 6488.6478055294765,
+          "by_state_px": {
+            "IDLE": 294.3517877819051,
+            "ATTACKING": 6047.247017747573,
+            "WALKING": 147.04899999999822
+          },
+          "by_attack_px": {
+            "UP_TILT": 1394.5739914267356,
+            "FORWARD_TILT": 2993.200000000028,
+            "JAB": 604.1734222429086,
+            "DOWN_TILT": 994.0204172500058,
+            "FORWARD_AIR": 46.26280974850522,
+            "DOWN_AIR": 1.4524365617342028,
+            "NEUTRAL_AIR": 13.563940517530682
+          },
+          "samples": {
+            "IDLE": 144,
+            "ATTACKING": 2744,
+            "WALKING": 55
+          },
+          "attack_px": 6047.247017747573,
+          "walk_run_px": 147.04899999999822,
+          "attack_share": 0.9319733785819364,
+          "walk_run_share": 0.022662502944710058
+        }
+      },
+      "with_landing": {
+        "distance_px": 14553.739098957989,
+        "by_state_px": {
+          "ATTACKING": 13399.275609947641,
+          "IDLE": 716.0318318391052,
+          "WALKING": 424.4235249999977,
+          "HITSTUN": 12.341321626760418,
+          "LANDING": 1.6668105444855428
+        },
+        "by_attack_px": {
+          "JAB": 1455.0279605666678,
+          "FORWARD_TILT": 7286.060599229658,
+          "UP_TILT": 3218.05139971146,
+          "FORWARD_AIR": 128.04169768381064,
+          "DOWN_TILT": 1285.6051597250964,
+          "DOWN_AIR": 10.176986671249324,
+          "NEUTRAL_AIR": 16.311806359546267
+        },
+        "samples": {
+          "ATTACKING": 5262,
+          "IDLE": 307,
+          "WALKING": 130,
+          "HITSTUN": 12,
+          "LANDING": 3
+        },
+        "attack_px": 13399.275609947641,
+        "walk_run_px": 424.4235249999977,
+        "attack_share": 0.9206758152554071,
+        "walk_run_share": 0.02916250745695897,
+        "players": {
+          "RUSH": {
+            "distance_px": 8056.1123996872175,
+            "by_state_px": {
+              "ATTACKING": 7344.716509003258,
+              "IDLE": 421.68004405720006,
+              "WALKING": 277.3745249999995,
+              "HITSTUN": 12.341321626760418
+            },
+            "by_attack_px": {
+              "JAB": 850.8545383237592,
+              "FORWARD_TILT": 4292.0,
+              "UP_TILT": 1823.4774082847243,
+              "FORWARD_AIR": 76.87178977661802,
+              "DOWN_TILT": 291.5847424750906,
+              "DOWN_AIR": 8.681831387111174,
+              "NEUTRAL_AIR": 1.2461987559266845
+            },
+            "samples": {
+              "ATTACKING": 2510,
+              "IDLE": 163,
+              "WALKING": 75,
+              "HITSTUN": 12
+            },
+            "attack_px": 7344.716509003258,
+            "walk_run_px": 277.3745249999995,
+            "attack_share": 0.9116948901170272,
+            "walk_run_share": 0.03443031964285512
+          },
+          "ZONE": {
+            "distance_px": 6497.626699270772,
+            "by_state_px": {
+              "IDLE": 294.3517877819051,
+              "ATTACKING": 6054.559100944383,
+              "WALKING": 147.04899999999822,
+              "LANDING": 1.6668105444855428
+            },
+            "by_attack_px": {
+              "UP_TILT": 1394.5739914267356,
+              "FORWARD_TILT": 2994.060599229658,
+              "JAB": 604.1734222429086,
+              "DOWN_TILT": 994.0204172500058,
+              "FORWARD_AIR": 51.16990790719262,
+              "DOWN_AIR": 1.49515528413815,
+              "NEUTRAL_AIR": 15.065607603619583
+            },
+            "samples": {
+              "IDLE": 144,
+              "ATTACKING": 2752,
+              "WALKING": 55,
+              "LANDING": 3
+            },
+            "attack_px": 6054.559100944383,
+            "walk_run_px": 147.04899999999822,
+            "attack_share": 0.9318108566661556,
+            "walk_run_share": 0.022631186247818992
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261227,
+      "distance_px": 14190.039554889257,
+      "by_state_px": {
+        "ATTACKING": 13074.047795672454,
+        "IDLE": 749.1522024523315,
+        "WALKING": 364.27052499999843,
+        "LANDING": 0.2990317644730567,
+        "HITSTUN": 2.270000000000323
+      },
+      "by_attack_px": {
+        "DOWN_TILT": 1116.6899206357466,
+        "UP_TILT": 3204.595427560974,
+        "FORWARD_TILT": 7459.200000000022,
+        "JAB": 1077.105640173144,
+        "DOWN_AIR": 99.55684975373129,
+        "NEUTRAL_AIR": 47.65495534803165,
+        "FORWARD_AIR": 33.20684191614157,
+        "UP_AIR": 36.03816028455367
+      },
+      "samples": {
+        "ATTACKING": 5168,
+        "IDLE": 317,
+        "WALKING": 106,
+        "LANDING": 4,
+        "HITSTUN": 14
+      },
+      "attack_px": 13074.047795672454,
+      "walk_run_px": 364.27052499999843,
+      "attack_share": 0.9213538655124973,
+      "walk_run_share": 0.025670860436360587,
+      "players": {
+        "RUSH": {
+          "distance_px": 8776.331852162186,
+          "by_state_px": {
+            "ATTACKING": 7982.6426491731545,
+            "IDLE": 523.7646779890315,
+            "WALKING": 269.9245249999997
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 652.2228065728589,
+            "UP_TILT": 1854.2331453939091,
+            "FORWARD_TILT": 4564.0,
+            "JAB": 817.7592941880898,
+            "DOWN_AIR": 29.910517451578812,
+            "NEUTRAL_AIR": 31.310043650579246,
+            "FORWARD_AIR": 33.20684191614157
+          },
+          "samples": {
+            "ATTACKING": 2638,
+            "IDLE": 185,
+            "WALKING": 71
+          },
+          "attack_px": 7982.6426491731545,
+          "walk_run_px": 269.9245249999997,
+          "attack_share": 0.9095648140522975,
+          "walk_run_share": 0.03075596155055367
+        },
+        "ZONE": {
+          "distance_px": 5413.707702727072,
+          "by_state_px": {
+            "ATTACKING": 5091.4051464993,
+            "IDLE": 225.3875244633,
+            "WALKING": 94.34599999999875,
+            "LANDING": 0.2990317644730567,
+            "HITSTUN": 2.270000000000323
+          },
+          "by_attack_px": {
+            "UP_TILT": 1350.3622821670647,
+            "DOWN_TILT": 464.46711406288784,
+            "NEUTRAL_AIR": 16.344911697452403,
+            "FORWARD_TILT": 2895.2000000000216,
+            "DOWN_AIR": 69.64633230215247,
+            "JAB": 259.3463459850541,
+            "UP_AIR": 36.03816028455367
+          },
+          "samples": {
+            "ATTACKING": 2530,
+            "IDLE": 132,
+            "WALKING": 35,
+            "LANDING": 4,
+            "HITSTUN": 14
+          },
+          "attack_px": 5091.4051464993,
+          "walk_run_px": 94.34599999999875,
+          "attack_share": 0.9404654676746924,
+          "walk_run_share": 0.017427243061621783
+        }
+      },
+      "with_landing": {
+        "distance_px": 14207.075246076249,
+        "by_state_px": {
+          "ATTACKING": 13088.932828459696,
+          "IDLE": 749.1522024523315,
+          "WALKING": 364.27052499999843,
+          "LANDING": 2.3546901642230864,
+          "HITSTUN": 2.36500000000035
+        },
+        "by_attack_px": {
+          "DOWN_TILT": 1116.6899206357466,
+          "UP_TILT": 3204.595427560974,
+          "FORWARD_TILT": 7459.200000000022,
+          "JAB": 1077.105640173144,
+          "DOWN_AIR": 103.68209338803615,
+          "NEUTRAL_AIR": 51.96617771696265,
+          "FORWARD_AIR": 36.62817774452873,
+          "UP_AIR": 39.06539124017229
+        },
+        "samples": {
+          "ATTACKING": 5190,
+          "IDLE": 317,
+          "WALKING": 106,
+          "LANDING": 10,
+          "HITSTUN": 15
+        },
+        "attack_px": 13088.932828459696,
+        "walk_run_px": 364.27052499999843,
+        "attack_share": 0.9212967906307553,
+        "walk_run_share": 0.025640078530632385,
+        "players": {
+          "RUSH": {
+            "distance_px": 8784.153226067489,
+            "by_state_px": {
+              "ATTACKING": 7989.673295510663,
+              "IDLE": 523.7646779890315,
+              "WALKING": 269.9245249999997,
+              "LANDING": 0.7907275677944767
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 652.2228065728589,
+              "UP_TILT": 1854.2331453939091,
+              "FORWARD_TILT": 4564.0,
+              "JAB": 817.7592941880898,
+              "DOWN_AIR": 31.38885210825333,
+              "NEUTRAL_AIR": 33.441019503025814,
+              "FORWARD_AIR": 36.62817774452873
+            },
+            "samples": {
+              "ATTACKING": 2648,
+              "IDLE": 185,
+              "WALKING": 71,
+              "LANDING": 3
+            },
+            "attack_px": 7989.673295510663,
+            "walk_run_px": 269.9245249999997,
+            "attack_share": 0.9095553196636916,
+            "walk_run_share": 0.030728576568881207
+          },
+          "ZONE": {
+            "distance_px": 5422.922020008761,
+            "by_state_px": {
+              "ATTACKING": 5099.259532949033,
+              "IDLE": 225.3875244633,
+              "WALKING": 94.34599999999875,
+              "LANDING": 1.5639625964286097,
+              "HITSTUN": 2.36500000000035
+            },
+            "by_attack_px": {
+              "UP_TILT": 1350.3622821670647,
+              "DOWN_TILT": 464.46711406288784,
+              "NEUTRAL_AIR": 18.525158213936834,
+              "FORWARD_TILT": 2895.2000000000216,
+              "DOWN_AIR": 72.29324127978282,
+              "JAB": 259.3463459850541,
+              "UP_AIR": 39.06539124017229
+            },
+            "samples": {
+              "ATTACKING": 2542,
+              "IDLE": 132,
+              "WALKING": 35,
+              "LANDING": 7,
+              "HITSTUN": 15
+            },
+            "attack_px": 5099.259532949033,
+            "walk_run_px": 94.34599999999875,
+            "attack_share": 0.9403158507783217,
+            "walk_run_share": 0.017397631692267324
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261228,
+      "distance_px": 14651.865795821646,
+      "by_state_px": {
+        "WALKING": 359.676499999998,
+        "ATTACKING": 13523.948996214673,
+        "IDLE": 767.9129191077848,
+        "LANDING": 0.32738049919169043
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 7648.400000000031,
+        "JAB": 1750.9032705656557,
+        "DOWN_TILT": 1214.330759000134,
+        "UP_TILT": 2769.1730811081693,
+        "FORWARD_AIR": 86.28763564562473,
+        "NEUTRAL_AIR": 54.854249894981876
+      },
+      "samples": {
+        "WALKING": 107,
+        "ATTACKING": 5093,
+        "IDLE": 312,
+        "LANDING": 5
+      },
+      "attack_px": 13523.948996214673,
+      "walk_run_px": 359.676499999998,
+      "attack_share": 0.923018896342292,
+      "walk_run_share": 0.024548170520546874,
+      "players": {
+        "RUSH": {
+          "distance_px": 8735.6298637925,
+          "by_state_px": {
+            "WALKING": 245.0164999999996,
+            "ATTACKING": 7972.49418524936,
+            "IDLE": 518.1191785431398,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 4616.0,
+            "JAB": 1238.0595981791935,
+            "DOWN_TILT": 419.30029641524595,
+            "UP_TILT": 1618.9725580618897,
+            "FORWARD_AIR": 73.8513569039145,
+            "NEUTRAL_AIR": 6.310375689142575
+          },
+          "samples": {
+            "WALKING": 65,
+            "ATTACKING": 2582,
+            "IDLE": 185,
+            "LANDING": 3
+          },
+          "attack_px": 7972.49418524936,
+          "walk_run_px": 245.0164999999996,
+          "attack_share": 0.9126410241228067,
+          "walk_run_share": 0.028047948896684112
+        },
+        "ZONE": {
+          "distance_px": 5916.235932029148,
+          "by_state_px": {
+            "ATTACKING": 5551.454810965313,
+            "IDLE": 249.79374056464496,
+            "WALKING": 114.65999999999838,
+            "LANDING": 0.32738049919169043
+          },
+          "by_attack_px": {
+            "UP_TILT": 1150.2005230462796,
+            "FORWARD_TILT": 3032.4000000000306,
+            "NEUTRAL_AIR": 48.5438742058393,
+            "DOWN_TILT": 795.0304625848883,
+            "FORWARD_AIR": 12.436278741710225,
+            "JAB": 512.8436723864622
+          },
+          "samples": {
+            "ATTACKING": 2511,
+            "IDLE": 127,
+            "WALKING": 42,
+            "LANDING": 2
+          },
+          "attack_px": 5551.454810965313,
+          "walk_run_px": 114.65999999999838,
+          "attack_share": 0.9383423640884582,
+          "walk_run_share": 0.019380565839042248
+        }
+      },
+      "with_landing": {
+        "distance_px": 14666.371661551786,
+        "by_state_px": {
+          "WALKING": 359.676499999998,
+          "ATTACKING": 13535.630415873602,
+          "IDLE": 767.9129191077848,
+          "LANDING": 3.151826570401454
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 7648.400000000031,
+          "JAB": 1750.9032705656557,
+          "DOWN_TILT": 1214.330759000134,
+          "UP_TILT": 2769.1730811081693,
+          "FORWARD_AIR": 92.20276357802788,
+          "NEUTRAL_AIR": 60.620541621509005
+        },
+        "samples": {
+          "WALKING": 107,
+          "ATTACKING": 5111,
+          "IDLE": 312,
+          "LANDING": 14
+        },
+        "attack_px": 13535.630415873602,
+        "walk_run_px": 359.676499999998,
+        "attack_share": 0.9229024552376205,
+        "walk_run_share": 0.024523891000450902,
+        "players": {
+          "RUSH": {
+            "distance_px": 8741.860481640444,
+            "by_state_px": {
+              "WALKING": 245.0164999999996,
+              "ATTACKING": 7978.500789794857,
+              "IDLE": 518.1191785431398,
+              "LANDING": 0.22401330244713336
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 4616.0,
+              "JAB": 1238.0595981791935,
+              "DOWN_TILT": 419.30029641524595,
+              "UP_TILT": 1618.9725580618897,
+              "FORWARD_AIR": 77.75450288636341,
+              "NEUTRAL_AIR": 8.4138342521901
+            },
+            "samples": {
+              "WALKING": 65,
+              "ATTACKING": 2591,
+              "IDLE": 185,
+              "LANDING": 6
+            },
+            "attack_px": 7978.500789794857,
+            "walk_run_px": 245.0164999999996,
+            "attack_share": 0.912677662443963,
+            "walk_run_share": 0.028027958180593306
+          },
+          "ZONE": {
+            "distance_px": 5924.511179911344,
+            "by_state_px": {
+              "ATTACKING": 5557.129626078746,
+              "IDLE": 249.79374056464496,
+              "WALKING": 114.65999999999838,
+              "LANDING": 2.9278132679543205
+            },
+            "by_attack_px": {
+              "UP_TILT": 1150.2005230462796,
+              "FORWARD_TILT": 3032.4000000000306,
+              "NEUTRAL_AIR": 52.206707369318906,
+              "DOWN_TILT": 795.0304625848883,
+              "FORWARD_AIR": 14.448260691664473,
+              "JAB": 512.8436723864622
+            },
+            "samples": {
+              "ATTACKING": 2520,
+              "IDLE": 127,
+              "WALKING": 42,
+              "LANDING": 8
+            },
+            "attack_px": 5557.129626078746,
+            "walk_run_px": 114.65999999999838,
+            "attack_share": 0.9379895585177889,
+            "walk_run_share": 0.019353495422336966
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261229,
+      "distance_px": 15401.81651927242,
+      "by_state_px": {
+        "ATTACKING": 14260.42869148849,
+        "IDLE": 781.2266111822225,
+        "WALKING": 359.22999999999826,
+        "LANDING": 0.9312166017083428
+      },
+      "by_attack_px": {
+        "DOWN_TILT": 1457.7531474075004,
+        "FORWARD_TILT": 8499.20000000003,
+        "FORWARD_AIR": 39.629131235618615,
+        "JAB": 1237.4362610076614,
+        "UP_TILT": 2931.040512541094,
+        "DOWN_AIR": 21.2888097438597,
+        "NEUTRAL_AIR": 69.65562824601602,
+        "UP_AIR": 4.425201306555834
+      },
+      "samples": {
+        "ATTACKING": 5195,
+        "IDLE": 301,
+        "WALKING": 103,
+        "LANDING": 2
+      },
+      "attack_px": 14260.42869148849,
+      "walk_run_px": 359.22999999999826,
+      "attack_share": 0.9258926486784399,
+      "walk_run_share": 0.023323872190691975,
+      "players": {
+        "RUSH": {
+          "distance_px": 9699.25213314811,
+          "by_state_px": {
+            "ATTACKING": 8887.937171618567,
+            "IDLE": 543.6449615295427,
+            "WALKING": 267.6699999999996
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 598.8897828562469,
+            "FORWARD_TILT": 5464.0,
+            "FORWARD_AIR": 32.410217580674725,
+            "JAB": 1020.6389817120074,
+            "UP_TILT": 1765.0226816988506,
+            "DOWN_AIR": 6.9755077707729924
+          },
+          "samples": {
+            "ATTACKING": 2734,
+            "IDLE": 182,
+            "WALKING": 70
+          },
+          "attack_px": 8887.937171618567,
+          "walk_run_px": 267.6699999999996,
+          "attack_share": 0.9163528331471251,
+          "walk_run_share": 0.02759697307849253
+        },
+        "ZONE": {
+          "distance_px": 5702.564386124312,
+          "by_state_px": {
+            "IDLE": 237.58164965267986,
+            "ATTACKING": 5372.491519869925,
+            "WALKING": 91.55999999999864,
+            "LANDING": 0.9312166017083428
+          },
+          "by_attack_px": {
+            "UP_TILT": 1166.0178308422433,
+            "FORWARD_TILT": 3035.2000000000307,
+            "DOWN_TILT": 858.8633645512534,
+            "NEUTRAL_AIR": 69.65562824601602,
+            "DOWN_AIR": 14.313301973086709,
+            "JAB": 216.797279295654,
+            "FORWARD_AIR": 7.21891365494389,
+            "UP_AIR": 4.425201306555834
+          },
+          "samples": {
+            "IDLE": 119,
+            "ATTACKING": 2461,
+            "WALKING": 33,
+            "LANDING": 2
+          },
+          "attack_px": 5372.491519869925,
+          "walk_run_px": 91.55999999999864,
+          "attack_share": 0.9421185200367869,
+          "walk_run_share": 0.016055934453416392
+        }
+      },
+      "with_landing": {
+        "distance_px": 15423.945984428841,
+        "by_state_px": {
+          "ATTACKING": 14279.454625032115,
+          "IDLE": 781.2266111822225,
+          "WALKING": 359.22999999999826,
+          "LANDING": 4.0347482145050435
+        },
+        "by_attack_px": {
+          "DOWN_TILT": 1457.7531474075004,
+          "FORWARD_TILT": 8500.06059922966,
+          "FORWARD_AIR": 45.52009273792771,
+          "JAB": 1237.4362610076614,
+          "UP_TILT": 2931.040512541094,
+          "DOWN_AIR": 24.225461850976842,
+          "NEUTRAL_AIR": 77.29437899755192,
+          "UP_AIR": 6.124171259586092
+        },
+        "samples": {
+          "ATTACKING": 5216,
+          "IDLE": 301,
+          "WALKING": 103,
+          "LANDING": 11
+        },
+        "attack_px": 14279.454625032115,
+        "walk_run_px": 359.22999999999826,
+        "attack_share": 0.9257977588515843,
+        "walk_run_share": 0.023290408327587307,
+        "players": {
+          "RUSH": {
+            "distance_px": 9705.10465118167,
+            "by_state_px": {
+              "ATTACKING": 8893.494247205273,
+              "IDLE": 543.6449615295427,
+              "WALKING": 267.6699999999996,
+              "LANDING": 0.29544244685325793
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 598.8897828562469,
+              "FORWARD_TILT": 5464.0,
+              "FORWARD_AIR": 36.22341622469003,
+              "JAB": 1020.6389817120074,
+              "UP_TILT": 1765.0226816988506,
+              "DOWN_AIR": 8.71938471346624
+            },
+            "samples": {
+              "ATTACKING": 2741,
+              "IDLE": 182,
+              "WALKING": 70,
+              "LANDING": 1
+            },
+            "attack_px": 8893.494247205273,
+            "walk_run_px": 267.6699999999996,
+            "attack_share": 0.916372833354499,
+            "walk_run_share": 0.027580331137120585
+          },
+          "ZONE": {
+            "distance_px": 5718.84133324717,
+            "by_state_px": {
+              "IDLE": 237.58164965267986,
+              "ATTACKING": 5385.96037782684,
+              "WALKING": 91.55999999999864,
+              "LANDING": 3.7393057676517856
+            },
+            "by_attack_px": {
+              "UP_TILT": 1166.0178308422433,
+              "FORWARD_TILT": 3036.0605992296605,
+              "DOWN_TILT": 858.8633645512534,
+              "NEUTRAL_AIR": 77.29437899755192,
+              "DOWN_AIR": 15.506077137510601,
+              "JAB": 216.797279295654,
+              "FORWARD_AIR": 9.296676513237685,
+              "UP_AIR": 6.124171259586092
+            },
+            "samples": {
+              "IDLE": 119,
+              "ATTACKING": 2475,
+              "WALKING": 33,
+              "LANDING": 10
+            },
+            "attack_px": 5385.96037782684,
+            "walk_run_px": 91.55999999999864,
+            "attack_share": 0.9417922379687147,
+            "walk_run_share": 0.01601023610634266
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261230,
+      "distance_px": 15575.608254380015,
+      "by_state_px": {
+        "ATTACKING": 14434.476553159604,
+        "IDLE": 796.7624548963756,
+        "WALKING": 323.1175249999982,
+        "HITSTUN": 21.251721324036907,
+        "LANDING": 0.0
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 9199.721198459272,
+        "UP_TILT": 3020.814423785757,
+        "DOWN_TILT": 510.77554478497484,
+        "NEUTRAL_AIR": 20.021349224826054,
+        "JAB": 1598.6742090007053,
+        "FORWARD_AIR": 45.7131972133908,
+        "UP_AIR": 26.26012952303188,
+        "DOWN_AIR": 12.496501167546683
+      },
+      "samples": {
+        "ATTACKING": 5242,
+        "IDLE": 304,
+        "WALKING": 98,
+        "HITSTUN": 12,
+        "LANDING": 3
+      },
+      "attack_px": 14434.476553159604,
+      "walk_run_px": 323.1175249999982,
+      "attack_share": 0.9267359782948115,
+      "walk_run_share": 0.020745098343696103,
+      "players": {
+        "RUSH": {
+          "distance_px": 10620.545270510114,
+          "by_state_px": {
+            "ATTACKING": 9787.909441235886,
+            "IDLE": 600.189582950191,
+            "WALKING": 211.19452499999966,
+            "HITSTUN": 21.251721324036907
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 6468.0,
+            "UP_TILT": 1851.5231249999993,
+            "DOWN_TILT": 222.19295839696974,
+            "NEUTRAL_AIR": 0.9145235625895793,
+            "JAB": 1205.8177186836765,
+            "FORWARD_AIR": 32.084550767277165,
+            "UP_AIR": 7.3765648254004645
+          },
+          "samples": {
+            "ATTACKING": 2906,
+            "IDLE": 193,
+            "WALKING": 57,
+            "HITSTUN": 12
+          },
+          "attack_px": 9787.909441235886,
+          "walk_run_px": 211.19452499999966,
+          "attack_share": 0.9216014048180564,
+          "walk_run_share": 0.019885469118654374
+        },
+        "ZONE": {
+          "distance_px": 4955.062983869901,
+          "by_state_px": {
+            "ATTACKING": 4646.567111923718,
+            "IDLE": 196.57287194618465,
+            "WALKING": 111.92299999999852,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "UP_TILT": 1169.2912987857576,
+            "FORWARD_TILT": 2731.7211984592714,
+            "JAB": 392.85649031702883,
+            "UP_AIR": 18.883564697631414,
+            "DOWN_TILT": 288.5825863880051,
+            "FORWARD_AIR": 13.628646446113635,
+            "NEUTRAL_AIR": 19.106825662236474,
+            "DOWN_AIR": 12.496501167546683
+          },
+          "samples": {
+            "ATTACKING": 2336,
+            "IDLE": 111,
+            "WALKING": 41,
+            "LANDING": 3
+          },
+          "attack_px": 4646.567111923718,
+          "walk_run_px": 111.92299999999852,
+          "attack_share": 0.9377412814023914,
+          "walk_run_share": 0.022587603904196337
+        }
+      },
+      "with_landing": {
+        "distance_px": 15592.43587518042,
+        "by_state_px": {
+          "ATTACKING": 14447.722543302432,
+          "IDLE": 796.7624548963756,
+          "WALKING": 323.1175249999982,
+          "LANDING": 2.252320547240174,
+          "HITSTUN": 22.581031434373358
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 9200.581797688901,
+          "UP_TILT": 3020.814423785757,
+          "DOWN_TILT": 510.77554478497484,
+          "NEUTRAL_AIR": 22.2068703135227,
+          "JAB": 1598.6742090007053,
+          "FORWARD_AIR": 49.36565801020902,
+          "UP_AIR": 30.43589649054138,
+          "DOWN_AIR": 14.86814322770988
+        },
+        "samples": {
+          "ATTACKING": 5263,
+          "IDLE": 304,
+          "WALKING": 98,
+          "LANDING": 10,
+          "HITSTUN": 13
+        },
+        "attack_px": 14447.722543302432,
+        "walk_run_px": 323.1175249999982,
+        "attack_share": 0.9265853429803032,
+        "walk_run_share": 0.02072270988231718,
+        "players": {
+          "RUSH": {
+            "distance_px": 10625.507689198708,
+            "by_state_px": {
+              "ATTACKING": 9791.187704165077,
+              "IDLE": 600.189582950191,
+              "WALKING": 211.19452499999966,
+              "LANDING": 0.35484564906812466,
+              "HITSTUN": 22.581031434373358
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 6468.0,
+              "UP_TILT": 1851.5231249999993,
+              "DOWN_TILT": 222.19295839696974,
+              "NEUTRAL_AIR": 1.0381969373463562,
+              "JAB": 1205.8177186836765,
+              "FORWARD_AIR": 34.00971285079913,
+              "UP_AIR": 8.605992296300542
+            },
+            "samples": {
+              "ATTACKING": 2913,
+              "IDLE": 193,
+              "WALKING": 57,
+              "LANDING": 1,
+              "HITSTUN": 13
+            },
+            "attack_px": 9791.187704165077,
+            "walk_run_px": 211.19452499999966,
+            "attack_share": 0.9214795180204185,
+            "walk_run_share": 0.01987618203078316
+          },
+          "ZONE": {
+            "distance_px": 4966.928185981711,
+            "by_state_px": {
+              "ATTACKING": 4656.534839137355,
+              "IDLE": 196.57287194618465,
+              "WALKING": 111.92299999999852,
+              "LANDING": 1.8974748981720495
+            },
+            "by_attack_px": {
+              "UP_TILT": 1169.2912987857576,
+              "FORWARD_TILT": 2732.581797688902,
+              "JAB": 392.85649031702883,
+              "UP_AIR": 21.82990419424084,
+              "DOWN_TILT": 288.5825863880051,
+              "FORWARD_AIR": 15.355945159409885,
+              "NEUTRAL_AIR": 21.168673376176343,
+              "DOWN_AIR": 14.86814322770988
+            },
+            "samples": {
+              "ATTACKING": 2350,
+              "IDLE": 111,
+              "WALKING": 41,
+              "LANDING": 9
+            },
+            "attack_px": 4656.534839137355,
+            "walk_run_px": 111.92299999999852,
+            "attack_share": 0.9375079857767248,
+            "walk_run_share": 0.022533645708001513
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261231,
+      "distance_px": 15784.265145061556,
+      "by_state_px": {
+        "ATTACKING": 14645.297109465353,
+        "IDLE": 806.0135626265869,
+        "WALKING": 331.45999999999873,
+        "LANDING": 1.4944729696168224
+      },
+      "by_attack_px": {
+        "DOWN_TILT": 1656.7239896582073,
+        "UP_TILT": 2329.02287793942,
+        "FORWARD_TILT": 8858.000000000045,
+        "JAB": 1369.6874603507601,
+        "FORWARD_AIR": 210.6897128603258,
+        "DOWN_AIR": 15.185107213113497,
+        "NEUTRAL_AIR": 186.9641889989016,
+        "UP_AIR": 19.023772444454835
+      },
+      "samples": {
+        "ATTACKING": 5378,
+        "IDLE": 316,
+        "WALKING": 95,
+        "LANDING": 4
+      },
+      "attack_px": 14645.297109465353,
+      "walk_run_px": 331.45999999999873,
+      "attack_share": 0.9278415545399937,
+      "walk_run_share": 0.02099939382377285,
+      "players": {
+        "RUSH": {
+          "distance_px": 10113.066154512331,
+          "by_state_px": {
+            "ATTACKING": 9289.455194634218,
+            "IDLE": 579.2309598781128,
+            "WALKING": 244.37999999999977
+          },
+          "by_attack_px": {
+            "DOWN_TILT": 970.6644583752459,
+            "UP_TILT": 1462.0807074999993,
+            "FORWARD_TILT": 5596.0,
+            "JAB": 1073.787468933073,
+            "FORWARD_AIR": 130.5778242264775,
+            "DOWN_AIR": 15.185107213113497,
+            "NEUTRAL_AIR": 41.15962838631424
+          },
+          "samples": {
+            "ATTACKING": 2820,
+            "IDLE": 193,
+            "WALKING": 63
+          },
+          "attack_px": 9289.455194634218,
+          "walk_run_px": 244.37999999999977,
+          "attack_share": 0.9185597179634163,
+          "walk_run_share": 0.02416477814603836
+        },
+        "ZONE": {
+          "distance_px": 5671.198990549225,
+          "by_state_px": {
+            "ATTACKING": 5355.841914831135,
+            "IDLE": 226.78260274847406,
+            "WALKING": 87.07999999999896,
+            "LANDING": 1.4944729696168224
+          },
+          "by_attack_px": {
+            "UP_TILT": 866.9421704394206,
+            "FORWARD_TILT": 3262.0000000000455,
+            "JAB": 295.89999141768726,
+            "NEUTRAL_AIR": 145.80456061258735,
+            "DOWN_TILT": 686.0595312829614,
+            "FORWARD_AIR": 80.11188863384831,
+            "UP_AIR": 19.023772444454835
+          },
+          "samples": {
+            "ATTACKING": 2558,
+            "IDLE": 123,
+            "WALKING": 32,
+            "LANDING": 4
+          },
+          "attack_px": 5355.841914831135,
+          "walk_run_px": 87.07999999999896,
+          "attack_share": 0.9443932268566811,
+          "walk_run_share": 0.015354777736615047
+        }
+      },
+      "with_landing": {
+        "distance_px": 15818.383975808396,
+        "by_state_px": {
+          "ATTACKING": 14675.95939772067,
+          "IDLE": 806.0135626265869,
+          "WALKING": 331.45999999999873,
+          "LANDING": 4.951015461140287
+        },
+        "by_attack_px": {
+          "DOWN_TILT": 1656.7239896582073,
+          "UP_TILT": 2329.02287793942,
+          "FORWARD_TILT": 8858.000000000045,
+          "JAB": 1369.6874603507601,
+          "FORWARD_AIR": 225.04232651026194,
+          "DOWN_AIR": 17.393842367180184,
+          "NEUTRAL_AIR": 200.1592345242908,
+          "UP_AIR": 19.929666370381256
+        },
+        "samples": {
+          "ATTACKING": 5403,
+          "IDLE": 316,
+          "WALKING": 95,
+          "LANDING": 10
+        },
+        "attack_px": 14675.95939772067,
+        "walk_run_px": 331.45999999999873,
+        "attack_share": 0.9277786795519141,
+        "walk_run_share": 0.020954100021020605,
+        "players": {
+          "RUSH": {
+            "distance_px": 10127.822061022534,
+            "by_state_px": {
+              "ATTACKING": 9304.211101144421,
+              "IDLE": 579.2309598781128,
+              "WALKING": 244.37999999999977
+            },
+            "by_attack_px": {
+              "DOWN_TILT": 970.6644583752459,
+              "UP_TILT": 1462.0807074999993,
+              "FORWARD_TILT": 5596.0,
+              "JAB": 1073.787468933073,
+              "FORWARD_AIR": 140.61263865476013,
+              "DOWN_AIR": 17.393842367180184,
+              "NEUTRAL_AIR": 43.67198531417
+            },
+            "samples": {
+              "ATTACKING": 2831,
+              "IDLE": 193,
+              "WALKING": 63
+            },
+            "attack_px": 9304.211101144421,
+            "walk_run_px": 244.37999999999977,
+            "attack_share": 0.9186783737988621,
+            "walk_run_share": 0.024129570852208126
+          },
+          "ZONE": {
+            "distance_px": 5690.5619147858615,
+            "by_state_px": {
+              "ATTACKING": 5371.748296576248,
+              "IDLE": 226.78260274847406,
+              "WALKING": 87.07999999999896,
+              "LANDING": 4.951015461140287
+            },
+            "by_attack_px": {
+              "UP_TILT": 866.9421704394206,
+              "FORWARD_TILT": 3262.0000000000455,
+              "JAB": 295.89999141768726,
+              "NEUTRAL_AIR": 156.4872492101208,
+              "DOWN_TILT": 686.0595312829614,
+              "FORWARD_AIR": 84.42968785550181,
+              "UP_AIR": 19.929666370381256
+            },
+            "samples": {
+              "ATTACKING": 2572,
+              "IDLE": 123,
+              "WALKING": 32,
+              "LANDING": 10
+            },
+            "attack_px": 5371.748296576248,
+            "walk_run_px": 87.07999999999896,
+            "attack_share": 0.9439750198690862,
+            "walk_run_share": 0.015302530980945458
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261232,
+      "distance_px": 14168.155057889164,
+      "by_state_px": {
+        "ATTACKING": 13173.252031374379,
+        "IDLE": 710.5848328517951,
+        "WALKING": 284.04452499999843,
+        "LANDING": 0.27366866299109915
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 7921.600000000048,
+        "JAB": 1691.2737227615423,
+        "UP_TILT": 2674.3246739951364,
+        "DOWN_TILT": 715.6095452832136,
+        "FORWARD_AIR": 88.39332559272441,
+        "NEUTRAL_AIR": 52.52473137732272,
+        "UP_AIR": 29.074358049212265,
+        "DOWN_AIR": 0.45167431507752553
+      },
+      "samples": {
+        "ATTACKING": 5149,
+        "IDLE": 301,
+        "WALKING": 85,
+        "LANDING": 3
+      },
+      "attack_px": 13173.252031374379,
+      "walk_run_px": 284.04452499999843,
+      "attack_share": 0.9297789286996263,
+      "walk_run_share": 0.020048095453461014,
+      "players": {
+        "RUSH": {
+          "distance_px": 8360.357014675912,
+          "by_state_px": {
+            "ATTACKING": 7707.210496415351,
+            "IDLE": 468.22199326056153,
+            "WALKING": 184.9245249999998,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 4640.0,
+            "JAB": 1276.371938732505,
+            "UP_TILT": 1432.408725349513,
+            "DOWN_TILT": 276.43699999999865,
+            "FORWARD_AIR": 47.58818786561551,
+            "NEUTRAL_AIR": 34.404644467728644
+          },
+          "samples": {
+            "ATTACKING": 2489,
+            "IDLE": 165,
+            "WALKING": 49,
+            "LANDING": 1
+          },
+          "attack_px": 7707.210496415351,
+          "walk_run_px": 184.9245249999998,
+          "attack_share": 0.9218757623491418,
+          "walk_run_share": 0.02211921388947627
+        },
+        "ZONE": {
+          "distance_px": 5807.798043213251,
+          "by_state_px": {
+            "ATTACKING": 5466.041534959028,
+            "IDLE": 242.36283959123358,
+            "WALKING": 99.11999999999864,
+            "LANDING": 0.27366866299109915
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 3281.6000000000477,
+            "UP_TILT": 1241.9159486456238,
+            "DOWN_TILT": 439.17254528321496,
+            "JAB": 414.90178402903734,
+            "UP_AIR": 29.074358049212265,
+            "NEUTRAL_AIR": 18.12008690959408,
+            "FORWARD_AIR": 40.8051377271089,
+            "DOWN_AIR": 0.45167431507752553
+          },
+          "samples": {
+            "ATTACKING": 2660,
+            "IDLE": 136,
+            "WALKING": 36,
+            "LANDING": 2
+          },
+          "attack_px": 5466.041534959028,
+          "walk_run_px": 99.11999999999864,
+          "attack_share": 0.9411555798408683,
+          "walk_run_share": 0.017066709149059705
+        }
+      },
+      "with_landing": {
+        "distance_px": 14187.502918456465,
+        "by_state_px": {
+          "ATTACKING": 13191.672209587083,
+          "IDLE": 710.5848328517951,
+          "WALKING": 284.04452499999843,
+          "LANDING": 1.2013510175891042
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 7921.600000000048,
+          "JAB": 1691.2737227615423,
+          "UP_TILT": 2674.3246739951364,
+          "DOWN_TILT": 715.6095452832136,
+          "FORWARD_AIR": 96.12069264902101,
+          "NEUTRAL_AIR": 57.03031109135395,
+          "UP_AIR": 35.035752334049675,
+          "DOWN_AIR": 0.6775114726162883
+        },
+        "samples": {
+          "ATTACKING": 5169,
+          "IDLE": 301,
+          "WALKING": 85,
+          "LANDING": 9
+        },
+        "attack_px": 13191.672209587083,
+        "walk_run_px": 284.04452499999843,
+        "attack_share": 0.929809303681347,
+        "walk_run_share": 0.020020755352972375,
+        "players": {
+          "RUSH": {
+            "distance_px": 8367.613766008168,
+            "by_state_px": {
+              "ATTACKING": 7714.409134302268,
+              "IDLE": 468.22199326056153,
+              "WALKING": 184.9245249999998,
+              "LANDING": 0.058113445337539815
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 4640.0,
+              "JAB": 1276.371938732505,
+              "UP_TILT": 1432.408725349513,
+              "DOWN_TILT": 276.43699999999865,
+              "FORWARD_AIR": 51.761701133503436,
+              "NEUTRAL_AIR": 37.42976908675644
+            },
+            "samples": {
+              "ATTACKING": 2499,
+              "IDLE": 165,
+              "WALKING": 49,
+              "LANDING": 2
+            },
+            "attack_px": 7714.409134302268,
+            "walk_run_px": 184.9245249999998,
+            "attack_share": 0.9219365699741761,
+            "walk_run_share": 0.02210003116434704
+          },
+          "ZONE": {
+            "distance_px": 5819.889152448299,
+            "by_state_px": {
+              "ATTACKING": 5477.263075284815,
+              "IDLE": 242.36283959123358,
+              "WALKING": 99.11999999999864,
+              "LANDING": 1.1432375722515644
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 3281.6000000000477,
+              "UP_TILT": 1241.9159486456238,
+              "DOWN_TILT": 439.17254528321496,
+              "JAB": 414.90178402903734,
+              "UP_AIR": 35.035752334049675,
+              "NEUTRAL_AIR": 19.600542004597514,
+              "FORWARD_AIR": 44.35899151551757,
+              "DOWN_AIR": 0.6775114726162883
+            },
+            "samples": {
+              "ATTACKING": 2670,
+              "IDLE": 136,
+              "WALKING": 36,
+              "LANDING": 7
+            },
+            "attack_px": 5477.263075284815,
+            "walk_run_px": 99.11999999999864,
+            "attack_share": 0.9411284187398401,
+            "walk_run_share": 0.01703125221178844
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261233,
+      "distance_px": 15472.587407079374,
+      "by_state_px": {
+        "ATTACKING": 14291.178316850139,
+        "IDLE": 794.7355693759146,
+        "WALKING": 384.70299999999884,
+        "LANDING": 1.9705208533226823
+      },
+      "by_attack_px": {
+        "FORWARD_TILT": 9080.400000000034,
+        "JAB": 1226.6270351767328,
+        "UP_TILT": 2831.72981787395,
+        "DOWN_TILT": 934.4324607586108,
+        "FORWARD_AIR": 91.22863226923505,
+        "NEUTRAL_AIR": 92.36455173593697,
+        "DOWN_AIR": 11.554321463628924,
+        "UP_AIR": 22.8414975719636
+      },
+      "samples": {
+        "ATTACKING": 5341,
+        "IDLE": 325,
+        "WALKING": 112,
+        "LANDING": 7
+      },
+      "attack_px": 14291.178316850139,
+      "walk_run_px": 384.70299999999884,
+      "attack_share": 0.9236450207617706,
+      "walk_run_share": 0.024863520875893108,
+      "players": {
+        "RUSH": {
+          "distance_px": 10005.043885494275,
+          "by_state_px": {
+            "ATTACKING": 9167.220204672156,
+            "IDLE": 570.6436808221198,
+            "WALKING": 267.1799999999997,
+            "LANDING": 0.0
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 5992.0,
+            "JAB": 918.5222368515383,
+            "UP_TILT": 1666.679847539012,
+            "DOWN_TILT": 537.4889999999971,
+            "FORWARD_AIR": 40.845787309442244,
+            "NEUTRAL_AIR": 11.68333297221966
+          },
+          "samples": {
+            "ATTACKING": 2861,
+            "IDLE": 198,
+            "WALKING": 69,
+            "LANDING": 6
+          },
+          "attack_px": 9167.220204672156,
+          "walk_run_px": 267.1799999999997,
+          "attack_share": 0.9162598694807496,
+          "walk_run_share": 0.02670453054057747
+        },
+        "ZONE": {
+          "distance_px": 5467.5435215850985,
+          "by_state_px": {
+            "IDLE": 224.09188855379472,
+            "ATTACKING": 5123.958112177982,
+            "WALKING": 117.52299999999912,
+            "LANDING": 1.9705208533226823
+          },
+          "by_attack_px": {
+            "FORWARD_TILT": 3088.400000000034,
+            "UP_TILT": 1165.0499703349383,
+            "FORWARD_AIR": 50.382844959792806,
+            "NEUTRAL_AIR": 80.68121876371731,
+            "JAB": 308.10479832519445,
+            "DOWN_AIR": 11.554321463628924,
+            "UP_AIR": 22.8414975719636,
+            "DOWN_TILT": 396.9434607586137
+          },
+          "samples": {
+            "IDLE": 127,
+            "ATTACKING": 2480,
+            "WALKING": 43,
+            "LANDING": 1
+          },
+          "attack_px": 5123.958112177982,
+          "walk_run_px": 117.52299999999912,
+          "attack_share": 0.9371590901744652,
+          "walk_run_share": 0.021494662006079097
+        }
+      },
+      "with_landing": {
+        "distance_px": 15501.845462029636,
+        "by_state_px": {
+          "ATTACKING": 14317.67310954626,
+          "IDLE": 794.7355693759146,
+          "WALKING": 384.70299999999884,
+          "LANDING": 4.733783107461932
+        },
+        "by_attack_px": {
+          "FORWARD_TILT": 9080.400000000034,
+          "JAB": 1226.6270351767328,
+          "UP_TILT": 2831.72981787395,
+          "DOWN_TILT": 934.4324607586108,
+          "FORWARD_AIR": 99.48028383645885,
+          "NEUTRAL_AIR": 104.01730212712062,
+          "DOWN_AIR": 14.361237240244805,
+          "UP_AIR": 26.62497253306276
+        },
+        "samples": {
+          "ATTACKING": 5366,
+          "IDLE": 325,
+          "WALKING": 112,
+          "LANDING": 12
+        },
+        "attack_px": 14317.67310954626,
+        "walk_run_px": 384.70299999999884,
+        "attack_share": 0.9236108787573777,
+        "walk_run_share": 0.02481659367217238,
+        "players": {
+          "RUSH": {
+            "distance_px": 10011.788109656476,
+            "by_state_px": {
+              "ATTACKING": 9173.945609398666,
+              "IDLE": 570.6436808221198,
+              "WALKING": 267.1799999999997,
+              "LANDING": 0.01881943568952238
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 5992.0,
+              "JAB": 918.5222368515383,
+              "UP_TILT": 1666.679847539012,
+              "DOWN_TILT": 537.4889999999971,
+              "FORWARD_AIR": 44.18529324762454,
+              "NEUTRAL_AIR": 15.069231760548405
+            },
+            "samples": {
+              "ATTACKING": 2868,
+              "IDLE": 198,
+              "WALKING": 69,
+              "LANDING": 8
+            },
+            "attack_px": 9173.945609398666,
+            "walk_run_px": 267.1799999999997,
+            "attack_share": 0.9163143994777815,
+            "walk_run_share": 0.026686541612112404
+          },
+          "ZONE": {
+            "distance_px": 5490.05735237316,
+            "by_state_px": {
+              "IDLE": 224.09188855379472,
+              "ATTACKING": 5143.727500147594,
+              "WALKING": 117.52299999999912,
+              "LANDING": 4.714963671772409
+            },
+            "by_attack_px": {
+              "FORWARD_TILT": 3088.400000000034,
+              "UP_TILT": 1165.0499703349383,
+              "FORWARD_AIR": 55.29499058883431,
+              "NEUTRAL_AIR": 88.94807036657221,
+              "JAB": 308.10479832519445,
+              "DOWN_AIR": 14.361237240244805,
+              "UP_AIR": 26.62497253306276,
+              "DOWN_TILT": 396.9434607586137
+            },
+            "samples": {
+              "IDLE": 127,
+              "ATTACKING": 2498,
+              "WALKING": 43,
+              "LANDING": 4
+            },
+            "attack_px": 5143.727500147594,
+            "walk_run_px": 117.52299999999912,
+            "attack_share": 0.936916897220416,
+            "walk_run_share": 0.021406515899000222
+          }
+        }
+      }
+    }
+  ],
+  "rule": "sum abs(delta x), both ticks grounded, post-step state, no stock/reset jumps"
+}

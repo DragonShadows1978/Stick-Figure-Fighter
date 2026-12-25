@@ -1,0 +1,461 @@
+{
+  "rule": "PS5_G W4 (reelkit.events, copied unchanged): stops plant within 12 frames",
+  "source": "g0/reel/reel_readings.json",
+  "ps5i_source": "artifacts/ps5_final/w4_events.json",
+  "totals": {
+    "start": {
+      "passed": 20,
+      "total": 20
+    },
+    "stop": {
+      "passed": 16,
+      "total": 20
+    },
+    "turn": {
+      "passed": 20,
+      "total": 20
+    }
+  },
+  "per_character": {
+    "RUSH": {
+      "counts": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed": [
+        {
+          "kind": "stop",
+          "tick": 573,
+          "label": "out_of_tilt",
+          "final_plant": 588,
+          "plant_offset": 15,
+          "passed": false
+        }
+      ],
+      "stops": [
+        {
+          "kind": "stop",
+          "tick": 158,
+          "label": "stop",
+          "final_plant": 152,
+          "plant_offset": -6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 273,
+          "label": "stop",
+          "final_plant": 280,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 393,
+          "label": "stop",
+          "final_plant": 400,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 497,
+          "label": "stop_from_run",
+          "final_plant": 505,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 573,
+          "label": "out_of_tilt",
+          "final_plant": 588,
+          "plant_offset": 15,
+          "passed": false
+        }
+      ],
+      "ps5i_stops": [
+        {
+          "kind": "stop",
+          "tick": 158,
+          "label": "stop",
+          "final_plant": 152,
+          "plant_offset": -6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 273,
+          "label": "stop",
+          "final_plant": 280,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 393,
+          "label": "stop",
+          "final_plant": 400,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 497,
+          "label": "stop_from_run",
+          "final_plant": 505,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 573,
+          "label": "out_of_tilt",
+          "final_plant": 588,
+          "plant_offset": 15,
+          "passed": false
+        }
+      ]
+    },
+    "ZONE": {
+      "counts": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed": [
+        {
+          "kind": "stop",
+          "tick": 1227,
+          "label": "out_of_tilt",
+          "final_plant": 1243,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ],
+      "stops": [
+        {
+          "kind": "stop",
+          "tick": 812,
+          "label": "stop",
+          "final_plant": 806,
+          "plant_offset": -6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 927,
+          "label": "stop",
+          "final_plant": 937,
+          "plant_offset": 10,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1047,
+          "label": "stop",
+          "final_plant": 1055,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1151,
+          "label": "stop_from_run",
+          "final_plant": 1158,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1227,
+          "label": "out_of_tilt",
+          "final_plant": 1243,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ],
+      "ps5i_stops": [
+        {
+          "kind": "stop",
+          "tick": 812,
+          "label": "stop",
+          "final_plant": 806,
+          "plant_offset": -6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 927,
+          "label": "stop",
+          "final_plant": 937,
+          "plant_offset": 10,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1047,
+          "label": "stop",
+          "final_plant": 1055,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1151,
+          "label": "stop_from_run",
+          "final_plant": 1158,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1227,
+          "label": "out_of_tilt",
+          "final_plant": 1243,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ]
+    },
+    "GRAB": {
+      "counts": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed": [
+        {
+          "kind": "stop",
+          "tick": 1882,
+          "label": "out_of_tilt",
+          "final_plant": 1906,
+          "plant_offset": 24,
+          "passed": false
+        }
+      ],
+      "stops": [
+        {
+          "kind": "stop",
+          "tick": 1467,
+          "label": "stop",
+          "final_plant": 1478,
+          "plant_offset": 11,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1582,
+          "label": "stop",
+          "final_plant": 1590,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1702,
+          "label": "stop",
+          "final_plant": 1698,
+          "plant_offset": -4,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1806,
+          "label": "stop_from_run",
+          "final_plant": 1812,
+          "plant_offset": 6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1882,
+          "label": "out_of_tilt",
+          "final_plant": 1906,
+          "plant_offset": 24,
+          "passed": false
+        }
+      ],
+      "ps5i_stops": [
+        {
+          "kind": "stop",
+          "tick": 1467,
+          "label": "stop",
+          "final_plant": 1478,
+          "plant_offset": 11,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1582,
+          "label": "stop",
+          "final_plant": 1590,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1702,
+          "label": "stop",
+          "final_plant": 1698,
+          "plant_offset": -4,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1806,
+          "label": "stop_from_run",
+          "final_plant": 1812,
+          "plant_offset": 6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 1882,
+          "label": "out_of_tilt",
+          "final_plant": 1906,
+          "plant_offset": 24,
+          "passed": false
+        }
+      ]
+    },
+    "FLEX": {
+      "counts": {
+        "start": {
+          "passed": 5,
+          "total": 5
+        },
+        "stop": {
+          "passed": 4,
+          "total": 5
+        },
+        "turn": {
+          "passed": 5,
+          "total": 5
+        }
+      },
+      "failed": [
+        {
+          "kind": "stop",
+          "tick": 2539,
+          "label": "out_of_tilt",
+          "final_plant": 2555,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ],
+      "stops": [
+        {
+          "kind": "stop",
+          "tick": 2124,
+          "label": "stop",
+          "final_plant": 2118,
+          "plant_offset": -6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2239,
+          "label": "stop",
+          "final_plant": 2248,
+          "plant_offset": 9,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2359,
+          "label": "stop",
+          "final_plant": 2366,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2464,
+          "label": "stop_from_run",
+          "final_plant": 2472,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2539,
+          "label": "out_of_tilt",
+          "final_plant": 2555,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ],
+      "ps5i_stops": [
+        {
+          "kind": "stop",
+          "tick": 2124,
+          "label": "stop",
+          "final_plant": 2118,
+          "plant_offset": -6,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2239,
+          "label": "stop",
+          "final_plant": 2248,
+          "plant_offset": 9,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2359,
+          "label": "stop",
+          "final_plant": 2366,
+          "plant_offset": 7,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2464,
+          "label": "stop_from_run",
+          "final_plant": 2472,
+          "plant_offset": 8,
+          "passed": true
+        },
+        {
+          "kind": "stop",
+          "tick": 2539,
+          "label": "out_of_tilt",
+          "final_plant": 2555,
+          "plant_offset": 16,
+          "passed": false
+        }
+      ]
+    }
+  }
+}

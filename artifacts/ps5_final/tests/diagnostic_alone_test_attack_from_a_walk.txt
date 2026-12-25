@@ -1,0 +1,33 @@
+# diagnostic re-run alone (not a timing-class re-run): tests/test_ps5_walk.py::test_attack_from_a_walk_keeps_the_rig_above_the_pelvis_and_steps
+Mon Dec 14 09:01:32 PM EST 2026
+ 21:01:32 up 64 days,  6:38,  1 user,  load average: 19.99, 21.81, 23.38
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______ test_attack_from_a_walk_keeps_the_rig_above_the_pelvis_and_steps _______
+
+sprites = <sprite_system.SpriteSystem object at 0x70c431dbee70>
+
+    def test_attack_from_a_walk_keeps_the_rig_above_the_pelvis_and_steps(sprites):
+        rows = play(sprites, 'RUSH', [(20, {}), (30, dict(right=True)), (1, dict(right=True, attack=True)), (40, {})])
+        attack = [r for r in rows if r['state'] == FighterState.ATTACKING]
+        assert attack
+        checked = 0
+        for r in attack:
+            if r['frame'].blend:
+                continue
+            ref = pose_at(r['move'], r['phase'])
+            p, f = r['pts'], r['frame'].facing
+            for k in UPPER:
+                d = p[k] - p['pelvis']
+                assert abs(complex(d.real / (SCALE * f), d.imag / SCALE) - (ref[k] - ref['pelvis'])) <= .01
+            checked += 1
+        assert checked >= 10
+        travel = attack[-1]['x'] - attack[0]['x']
+>       assert travel > 40
+E       assert 18.631914745939298 > 40
+
+tests/test_ps5_walk.py:173: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ps5_walk.py::test_attack_from_a_walk_keeps_the_rig_above_the_pelvis_and_steps
+1 failed in 0.47s
+rc=1

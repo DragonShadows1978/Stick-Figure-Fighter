@@ -1,0 +1,45 @@
+/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps5pt/artifacts/ps5/baseline/pin_2ac8a88 97c6c6ea96a6c5a8c87e100106aa5f7273e07e9245e9fbe6c43f7c92265144d4 (58.1611328125, 51.42529296875, 39.13330078125)
+5180 7879 wall us/tick 20.487602199186057 cpu us/tick 20.48796484325422
+5181 8683 wall us/tick 19.903666498878508 cpu us/tick 19.904060117470923
+5182 14097 wall us/tick 20.02673696774392 cpu us/tick 20.026090799460874
+5183 8208 wall us/tick 19.442766508156502 cpu us/tick 19.443906554580888
+5184 10744 wall us/tick 20.143040178492054 cpu us/tick 20.14324143708116
+5185 10404 wall us/tick 19.085839958643053 cpu us/tick 19.086358419838533
+         330255 function calls in 0.239 seconds
+
+   Ordered by: internal time
+   List reduced from 86 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.034    0.034    0.249    0.249 step_cost.py:20(games)
+     5005    0.027    0.000    0.193    0.000 game_engine.py:870(step)
+     9994    0.020    0.000    0.117    0.000 game_engine.py:924(_update_fighter)
+    13822    0.017    0.000    0.019    0.000 game_engine.py:224(get_aabb)
+     9994    0.015    0.000    0.056    0.000 game_engine.py:1572(_handle_platform_collision)
+    70070    0.014    0.000    0.014    0.000 {method 'random' of '_random.Random' objects}
+     9994    0.012    0.000    0.028    0.000 game_engine.py:1558(_apply_physics)
+    10745    0.007    0.000    0.010    0.000 game_engine.py:318(overlaps_x)
+     9994    0.007    0.000    0.014    0.000 game_engine.py:1530(_compute_safe_displacement)
+     9994    0.006    0.000    0.006    0.000 game_engine.py:808(is_in_blast_zone)
+    13822    0.006    0.000    0.025    0.000 game_engine.py:620(get_hurtbox_aabb)
+     4997    0.005    0.000    0.008    0.000 game_engine.py:832(check_match_over)
+    10010    0.005    0.000    0.005    0.000 game_engine.py:518(update_prev)
+     4997    0.005    0.000    0.013    0.000 game_engine.py:1632(_process_combat)
+     9994    0.004    0.000    0.007    0.000 game_engine.py:1590(_check_platform_landing)
+     6026    0.004    0.000    0.013    0.000 game_engine.py:1581(<genexpr>)
+     4997    0.004    0.000    0.004    0.000 game_engine.py:771(update_damage_animations)
+     4997    0.004    0.000    0.010    0.000 game_engine.py:1625(_check_knockouts)
+     4997    0.004    0.000    0.005    0.000 game_engine.py:744(update_combos)
+     5544    0.003    0.000    0.004    0.000 game_engine.py:1064(_update_attack)
+      598    0.003    0.000    0.003    0.000 enum.py:1267(__hash__)
+     1862    0.003    0.000    0.003    0.000 game_engine.py:206(get_aabb)
+    13003    0.002    0.000    0.002    0.000 game_engine.py:165(right)
+     6081    0.002    0.000    0.003    0.000 game_engine.py:314(standing_y)
+     6013    0.002    0.000    0.016    0.000 {built-in method builtins.any}
+     3067    0.002    0.000    0.002    0.000 game_engine.py:1084(_update_special)
+      686    0.002    0.000    0.007    0.000 game_engine.py:985(_update_normal)
+     4119    0.002    0.000    0.002    0.000 {built-in method builtins.min}
+     9994    0.002    0.000    0.002    0.000 game_engine.py:682(is_dead)
+    11903    0.001    0.000    0.001    0.000 game_engine.py:161(left)
+
+

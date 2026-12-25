@@ -1,0 +1,6 @@
+# tests/test_ps1.py::test_landing_dust_lifetime_and_contact
+Mon Dec 14 09:07:25 PM EST 2026
+ 21:07:25 up 64 days,  6:44,  1 user,  load average: 26.52, 25.43, 24.53
+.                                                                        [100%]
+1 passed in 1.24s
+rc=0

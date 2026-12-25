@@ -1,0 +1,10 @@
+baseline 137 Counter({'pass': 128, 'RuntimeError: Cannot open display: :99': 9})
+iteration1 213 Counter({'pass': 203, 'RuntimeError: Cannot open display: :99': 9, 'AssertionError: Should run at >50000 FPS headless, got 48696\nassert 48695.90946003357 > 50000': 1})
+iteration2 213 Counter({'pass': 203, 'RuntimeError: Cannot open display: :99': 9, 'AssertionError: Should run at >50000 FPS headless, got 46991\nassert 46991.15898809831 > 50000': 1})
+iteration3 213 Counter({'pass': 204, 'RuntimeError: Cannot open display: :99': 9})
+final/accepted 213 Counter({'pass': 204, 'RuntimeError: Cannot open display: :99': 9})
+Changed or added methods ['_ground_speed', '_handle_platform_collision', '_update_fighter', '_update_normal'] plus _ATTACK_STATES
+Parse identity after removing comments verified, 60 other sources and all 122 inputs equal
+P1 24 -> 104 of 104 cases SHA256 3e8d14139d4a27404a9de6726d968918a4b37bf3ab5954209ebc535c268c9ca6
+P2 21 seeds, starts 42 required rows 156 equal prefixes 158
+T3 70 -> 0 fixed losses 0 minimum possible 0. Training withheld.

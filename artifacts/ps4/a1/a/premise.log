@@ -1,0 +1,3 @@
+control [510.0, 510.0] RED at tests/test_ps1.py:255 ['flash', 'knockback', 'projectile', 'spark'] last airborne input 62
+delivery [510.0, 510.0] RED at tests/test_ps1.py:255 ['flash', 'knockback', 'projectile', 'spark'] last airborne input 62
+A1.2(a) confirmed, 116/116 rows byte-identical

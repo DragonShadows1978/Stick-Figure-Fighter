@@ -1,0 +1,9 @@
+Mon Dec 14 01:37:58 UTC 2026
+Python 3.12.3
+xdpyinfo:  unable to open display ":2".
+xdpyinfo exit=1
+DISPLAY :2 NumPy 2.4.2
+XOpenDisplay(:2) False
+libcairo.so.2 True
+librsvg-2.so.2 True
+libgobject-2.0.so.0 True

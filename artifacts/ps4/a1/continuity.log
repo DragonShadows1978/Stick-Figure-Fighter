@@ -1,0 +1,14 @@
+Round 1 originals 273 verified with 2 snapshots for amended fixture and appended ledger
+Exact suite vs lead: same nine failure names, 128 passed
+Arm baseline
+F1 0 of 16 Counter({None: 16})
+F2 y 500 42/42 grounded over main
+Checkpoint files and 600-tick records 49
+F3 v2 agrees with round-one per-hurtbox counts on 21/21 traces
+F5 2 of 14 by fighter {0: 2} rematches 0
+Arm final
+F1 16 of 16 Counter({'main': 8, 'blast': 4, 'left': 2, 'right': 2})
+F2 y 510 42/42 grounded over main
+Checkpoint files and 600-tick records 49
+F3 v2 agrees with round-one per-hurtbox counts on 21/21 traces
+F5 70 of 106 by fighter {0: 42, 1: 28} rematches 19

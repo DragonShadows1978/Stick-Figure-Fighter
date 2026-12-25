@@ -1,0 +1,4 @@
+main.py comment removal AST identical, docstrings shortened: 9 normalized AST identical
+input_system.py comment removal AST identical, docstrings shortened: 13 normalized AST identical
+renderer.py comment removal AST identical, docstrings shortened: 23 normalized AST identical
+sprite_system.py comment removal AST identical, docstrings shortened: 4 normalized AST identical

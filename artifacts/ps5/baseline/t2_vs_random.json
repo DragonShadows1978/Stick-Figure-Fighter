@@ -1,0 +1,5754 @@
+{
+  "sources": {
+    "artifacts/ps5/baseline/pin_2ac8a88/game_engine.py": "97c6c6ea96a6c5a8c87e100106aa5f7273e07e9245e9fbe6c43f7c92265144d4",
+    "artifacts/ps5/baseline/pin_2ac8a88/characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20",
+    "evaluate.py": "dccfc7bb030f25dff83d3e183d8c6ea8c28cf6b352cf152e89eb395522c6b97a",
+    "policy.py": "5cb15413798ec702b264e5fe41dacfd38948cfbf4c28a40b037bd845a0e11783"
+  },
+  "shipped": true,
+  "opponent": "evaluate.RandomPolicy",
+  "mirror": true,
+  "odd_policy_player": 0,
+  "stage": "battlefield",
+  "stocks": 3,
+  "frame_cap": 10800,
+  "torch_threads": 4,
+  "results": {
+    "FLEX": {
+      "path": "checkpoints/char_variety/flex_policy.npz",
+      "sha256": "2f8251f282bf23eeb782f988f800362e290a40be81bd03e0095584712794368c",
+      "wins": 81,
+      "win_rate": 0.81,
+      "losses": 19,
+      "unresolved": 0,
+      "frames": 222419,
+      "elapsed_seconds": 52.74183785635978,
+      "games": [
+        {
+          "seed": 1,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2244,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            15.0,
+            0.0
+          ],
+          "damage_dealt": [
+            34.0,
+            15.0
+          ]
+        },
+        {
+          "seed": 2,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2024,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            52.0,
+            44.0
+          ]
+        },
+        {
+          "seed": 3,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1252,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            12.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 4,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 3099,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            87.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 5,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1167,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 6,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1972,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            54.0,
+            25.0
+          ]
+        },
+        {
+          "seed": 7,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 996,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            64.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 8,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1632,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            20.0,
+            0.0
+          ],
+          "damage_dealt": [
+            42.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 9,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1716,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            25.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            25.0
+          ]
+        },
+        {
+          "seed": 10,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1245,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            29.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 11,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1226,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            36.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 12,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2243,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            41.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 13,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1708,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            26.0,
+            39.0
+          ]
+        },
+        {
+          "seed": 14,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1798,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            36.0,
+            59.0
+          ]
+        },
+        {
+          "seed": 15,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1830,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            34.0,
+            49.0
+          ]
+        },
+        {
+          "seed": 16,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3371,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            15.0
+          ],
+          "damage_dealt": [
+            15.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 17,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2797,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            33.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 18,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1733,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            14.0
+          ],
+          "damage_dealt": [
+            51.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 19,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2259,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            8.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 20,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1502,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            27.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 21,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2833,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            31.0,
+            58.0
+          ]
+        },
+        {
+          "seed": 22,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3731,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            56.0,
+            81.0
+          ]
+        },
+        {
+          "seed": 23,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1716,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 24,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2934,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            37.0
+          ],
+          "damage_dealt": [
+            68.0,
+            15.0
+          ]
+        },
+        {
+          "seed": 25,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1800,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            14.0,
+            0.0
+          ],
+          "damage_dealt": [
+            32.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 26,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2491,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            8.0
+          ],
+          "damage_dealt": [
+            53.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 27,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3314,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            46.0,
+            49.0
+          ]
+        },
+        {
+          "seed": 28,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 4106,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 29,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 3230,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            52.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 30,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2959,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            23.0,
+            0.0
+          ],
+          "damage_dealt": [
+            83.0,
+            79.0
+          ]
+        },
+        {
+          "seed": 31,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2718,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            24.0,
+            41.0
+          ]
+        },
+        {
+          "seed": 32,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2538,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            62.0,
+            44.0
+          ]
+        },
+        {
+          "seed": 33,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3481,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            8.0,
+            0.0
+          ],
+          "damage_dealt": [
+            51.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 34,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2283,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            26.0
+          ],
+          "damage_dealt": [
+            26.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 35,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1529,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            22.0,
+            0.0
+          ],
+          "damage_dealt": [
+            36.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 36,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1350,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            26.0
+          ],
+          "damage_dealt": [
+            26.0,
+            48.0
+          ]
+        },
+        {
+          "seed": 37,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2462,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            19.0,
+            0.0
+          ],
+          "damage_dealt": [
+            60.0,
+            19.0
+          ]
+        },
+        {
+          "seed": 38,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3642,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            18.0
+          ],
+          "damage_dealt": [
+            51.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 39,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 694,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 40,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1225,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            17.0
+          ],
+          "damage_dealt": [
+            17.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 41,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2617,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            52.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 42,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2720,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            35.0,
+            62.0
+          ]
+        },
+        {
+          "seed": 43,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1990,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            48.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 44,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2374,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            27.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 45,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1983,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 46,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1815,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 47,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3375,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            48.0,
+            42.0
+          ]
+        },
+        {
+          "seed": 48,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1297,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            12.0,
+            46.0
+          ]
+        },
+        {
+          "seed": 49,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1393,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            8.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 50,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1542,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            36.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 51,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2226,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            62.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 52,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1094,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 53,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 2594,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            49.0,
+            71.0
+          ]
+        },
+        {
+          "seed": 54,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3202,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            77.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 55,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1283,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            40.0,
+            37.0
+          ]
+        },
+        {
+          "seed": 56,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2738,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            30.0,
+            0.0
+          ],
+          "damage_dealt": [
+            30.0,
+            54.0
+          ]
+        },
+        {
+          "seed": 57,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 637,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            8.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 58,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1963,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            36.0
+          ],
+          "damage_dealt": [
+            36.0,
+            56.0
+          ]
+        },
+        {
+          "seed": 59,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2128,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            21.0,
+            0.0
+          ],
+          "damage_dealt": [
+            80.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 60,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2250,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            39.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 61,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1988,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            16.0,
+            49.0
+          ]
+        },
+        {
+          "seed": 62,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2537,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            62.0,
+            69.0
+          ]
+        },
+        {
+          "seed": 63,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1273,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            21.0,
+            0.0
+          ],
+          "damage_dealt": [
+            8.0,
+            21.0
+          ]
+        },
+        {
+          "seed": 64,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2112,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            30.0
+          ],
+          "damage_dealt": [
+            30.0,
+            34.0
+          ]
+        },
+        {
+          "seed": 65,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 953,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            7.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            7.0
+          ]
+        },
+        {
+          "seed": 66,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 4053,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            34.0,
+            0.0
+          ],
+          "damage_dealt": [
+            123.0,
+            50.0
+          ]
+        },
+        {
+          "seed": 67,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3716,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            52.0,
+            89.0
+          ]
+        },
+        {
+          "seed": 68,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1950,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            10.0
+          ],
+          "damage_dealt": [
+            36.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 69,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1496,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            26.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 70,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1391,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            8.0,
+            0.0
+          ],
+          "damage_dealt": [
+            43.0,
+            8.0
+          ]
+        },
+        {
+          "seed": 71,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 5498,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            45.0
+          ],
+          "damage_dealt": [
+            79.0,
+            97.0
+          ]
+        },
+        {
+          "seed": 72,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2317,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            18.0
+          ],
+          "damage_dealt": [
+            53.0,
+            68.0
+          ]
+        },
+        {
+          "seed": 73,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2036,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            66.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 74,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2683,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            21.0
+          ],
+          "damage_dealt": [
+            36.0,
+            28.0
+          ]
+        },
+        {
+          "seed": 75,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 3244,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            31.0
+          ],
+          "damage_dealt": [
+            56.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 76,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2349,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            27.0,
+            28.0
+          ]
+        },
+        {
+          "seed": 77,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1032,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 78,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1336,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            12.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 79,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2320,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            48.0,
+            39.0
+          ]
+        },
+        {
+          "seed": 80,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1099,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            30.0
+          ],
+          "damage_dealt": [
+            30.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 81,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2072,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            14.0,
+            0.0
+          ],
+          "damage_dealt": [
+            42.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 82,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2760,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            32.0
+          ],
+          "damage_dealt": [
+            32.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 83,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2214,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            56.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 84,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 836,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            16.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 85,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3704,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            44.0,
+            59.0
+          ]
+        },
+        {
+          "seed": 86,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 822,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            6.0,
+            0.0
+          ],
+          "damage_dealt": [
+            20.0,
+            6.0
+          ]
+        },
+        {
+          "seed": 87,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2430,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            30.0,
+            0.0
+          ],
+          "damage_dealt": [
+            50.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 88,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 3156,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            64.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 89,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1866,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            85.0,
+            46.0
+          ]
+        },
+        {
+          "seed": 90,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3592,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            32.0
+          ],
+          "damage_dealt": [
+            48.0,
+            73.0
+          ]
+        },
+        {
+          "seed": 91,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2294,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            65.0,
+            39.0
+          ]
+        },
+        {
+          "seed": 92,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 4853,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            53.0,
+            50.0
+          ]
+        },
+        {
+          "seed": 93,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2954,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            36.0,
+            0.0
+          ],
+          "damage_dealt": [
+            60.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 94,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1570,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            37.0
+          ],
+          "damage_dealt": [
+            37.0,
+            80.0
+          ]
+        },
+        {
+          "seed": 95,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2314,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            40.0,
+            31.0
+          ]
+        },
+        {
+          "seed": 96,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1690,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            26.0,
+            38.0
+          ]
+        },
+        {
+          "seed": 97,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1867,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            19.0,
+            0.0
+          ],
+          "damage_dealt": [
+            38.0,
+            19.0
+          ]
+        },
+        {
+          "seed": 98,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1319,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            20.0
+          ],
+          "damage_dealt": [
+            20.0,
+            41.0
+          ]
+        },
+        {
+          "seed": 99,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1611,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            24.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 100,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 3041,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            22.0,
+            0.0
+          ],
+          "damage_dealt": [
+            32.0,
+            46.0
+          ]
+        }
+      ]
+    },
+    "RUSH": {
+      "path": "checkpoints/char_variety/rush_policy.npz",
+      "sha256": "a016c833c87741bb373d1d87c77a30d45945cc011db955bcec85ee1e82e6feaf",
+      "wins": 76,
+      "win_rate": 0.76,
+      "losses": 24,
+      "unresolved": 0,
+      "frames": 178076,
+      "elapsed_seconds": 39.64369360730052,
+      "games": [
+        {
+          "seed": 1,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1318,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            45.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 2,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1331,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            31.0
+          ]
+        },
+        {
+          "seed": 3,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1189,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 4,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2041,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            40.5,
+            56.0
+          ]
+        },
+        {
+          "seed": 5,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2673,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            22.0,
+            0.0
+          ],
+          "damage_dealt": [
+            48.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 6,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1758,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 7,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1944,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 8,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2859,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            10.0,
+            0.0
+          ],
+          "damage_dealt": [
+            26.0,
+            35.0
+          ]
+        },
+        {
+          "seed": 9,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2591,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            29.0,
+            0.0
+          ],
+          "damage_dealt": [
+            29.0,
+            29.0
+          ]
+        },
+        {
+          "seed": 10,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1369,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            16.0,
+            53.0
+          ]
+        },
+        {
+          "seed": 11,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1174,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            10.0,
+            0.0
+          ],
+          "damage_dealt": [
+            46.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 12,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1590,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            23.0,
+            25.0
+          ]
+        },
+        {
+          "seed": 13,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1120,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 14,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2009,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            46.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 15,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3199,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            11.0,
+            10.0
+          ]
+        },
+        {
+          "seed": 16,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2319,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            23.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 17,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1420,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            15.0
+          ]
+        },
+        {
+          "seed": 18,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2921,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            14.5
+          ],
+          "damage_dealt": [
+            70.5,
+            41.5
+          ]
+        },
+        {
+          "seed": 19,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1947,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            5.0,
+            12.5
+          ]
+        },
+        {
+          "seed": 20,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3338,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            21.5
+          ],
+          "damage_dealt": [
+            87.5,
+            46.0
+          ]
+        },
+        {
+          "seed": 21,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1392,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            35.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 22,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1600,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            35.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 23,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 3677,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            7.5
+          ],
+          "damage_dealt": [
+            44.5,
+            59.0
+          ]
+        },
+        {
+          "seed": 24,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 876,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            12.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 25,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2360,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 26,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1713,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            41.0,
+            32.5
+          ]
+        },
+        {
+          "seed": 27,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1630,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            28.0,
+            0.0
+          ],
+          "damage_dealt": [
+            27.0,
+            28.0
+          ]
+        },
+        {
+          "seed": 28,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2310,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            11.0,
+            22.5
+          ]
+        },
+        {
+          "seed": 29,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2351,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            23.0,
+            0.0
+          ],
+          "damage_dealt": [
+            25.0,
+            29.0
+          ]
+        },
+        {
+          "seed": 30,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1261,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            33.0
+          ]
+        },
+        {
+          "seed": 31,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1620,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            30.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 32,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1018,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            10.0
+          ],
+          "damage_dealt": [
+            10.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 33,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1281,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            36.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 34,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 991,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            18.5
+          ],
+          "damage_dealt": [
+            18.5,
+            0.0
+          ]
+        },
+        {
+          "seed": 35,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 577,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 36,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2233,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            20.0,
+            34.0
+          ]
+        },
+        {
+          "seed": 37,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1401,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            25.5,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            25.5
+          ]
+        },
+        {
+          "seed": 38,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1551,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            42.5,
+            10.0
+          ]
+        },
+        {
+          "seed": 39,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 733,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 40,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2137,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            20.5
+          ],
+          "damage_dealt": [
+            20.5,
+            12.5
+          ]
+        },
+        {
+          "seed": 41,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1753,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            15.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.5,
+            43.0
+          ]
+        },
+        {
+          "seed": 42,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1362,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 43,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1508,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 44,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1546,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            7.0
+          ],
+          "damage_dealt": [
+            33.0,
+            49.0
+          ]
+        },
+        {
+          "seed": 45,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 932,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            10.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 46,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1027,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            16.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 47,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1517,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            25.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            25.0
+          ]
+        },
+        {
+          "seed": 48,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2407,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            25.5,
+            25.0
+          ]
+        },
+        {
+          "seed": 49,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1375,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            37.5,
+            16.0
+          ]
+        },
+        {
+          "seed": 50,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1280,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            21.0
+          ],
+          "damage_dealt": [
+            21.0,
+            46.0
+          ]
+        },
+        {
+          "seed": 51,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 852,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            27.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 52,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1711,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            22.0
+          ],
+          "damage_dealt": [
+            44.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 53,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1102,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            27.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.5,
+            27.0
+          ]
+        },
+        {
+          "seed": 54,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2693,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            45.0,
+            28.0
+          ]
+        },
+        {
+          "seed": 55,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1715,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            54.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 56,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1486,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            24.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 57,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1485,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 58,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1223,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 59,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1119,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 60,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1653,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            12.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 61,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1635,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            23.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 62,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2335,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            50.5
+          ]
+        },
+        {
+          "seed": 63,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 732,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            33.5,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            33.5
+          ]
+        },
+        {
+          "seed": 64,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1881,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            23.0
+          ],
+          "damage_dealt": [
+            23.0,
+            27.5
+          ]
+        },
+        {
+          "seed": 65,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1499,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            24.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 66,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1626,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            21.0
+          ],
+          "damage_dealt": [
+            21.0,
+            33.0
+          ]
+        },
+        {
+          "seed": 67,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2802,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            19.0,
+            0.0
+          ],
+          "damage_dealt": [
+            39.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 68,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1398,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            20.5
+          ],
+          "damage_dealt": [
+            41.5,
+            10.0
+          ]
+        },
+        {
+          "seed": 69,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1082,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 70,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2301,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            17.0
+          ],
+          "damage_dealt": [
+            17.0,
+            20.5
+          ]
+        },
+        {
+          "seed": 71,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1696,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 72,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1166,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 73,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1026,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 74,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1651,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            7.5,
+            0.0
+          ],
+          "damage_dealt": [
+            55.0,
+            29.5
+          ]
+        },
+        {
+          "seed": 75,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2433,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            55.5,
+            33.0
+          ]
+        },
+        {
+          "seed": 76,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2706,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            20.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 77,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 3014,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            19.0,
+            28.5
+          ]
+        },
+        {
+          "seed": 78,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1440,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 79,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 2300,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            26.5,
+            34.0
+          ]
+        },
+        {
+          "seed": 80,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1831,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            40.0,
+            43.5
+          ]
+        },
+        {
+          "seed": 81,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1296,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            7.5,
+            10.0
+          ]
+        },
+        {
+          "seed": 82,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1509,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            35.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 83,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 4067,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            45.0,
+            34.0
+          ]
+        },
+        {
+          "seed": 84,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1566,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            22.0
+          ],
+          "damage_dealt": [
+            47.0,
+            28.0
+          ]
+        },
+        {
+          "seed": 85,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1522,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 86,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2839,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            58.0,
+            37.0
+          ]
+        },
+        {
+          "seed": 87,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1085,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            42.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 88,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1919,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            24.0,
+            44.0
+          ]
+        },
+        {
+          "seed": 89,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2054,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            5.0,
+            0.0
+          ],
+          "damage_dealt": [
+            39.0,
+            37.0
+          ]
+        },
+        {
+          "seed": 90,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3650,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            5.0
+          ],
+          "damage_dealt": [
+            45.0,
+            57.5
+          ]
+        },
+        {
+          "seed": 91,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 999,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            12.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 92,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 3594,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            66.0,
+            23.5
+          ]
+        },
+        {
+          "seed": 93,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 643,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 94,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1148,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            11.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 95,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2646,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            26.0,
+            0.0
+          ],
+          "damage_dealt": [
+            46.0,
+            60.0
+          ]
+        },
+        {
+          "seed": 96,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1955,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            11.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 97,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2344,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            34.0,
+            32.0
+          ]
+        },
+        {
+          "seed": 98,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1290,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            10.0,
+            34.0
+          ]
+        },
+        {
+          "seed": 99,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 1417,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            14.5
+          ],
+          "damage_dealt": [
+            14.5,
+            22.0
+          ]
+        },
+        {
+          "seed": 100,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1411,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            14.5
+          ]
+        }
+      ]
+    },
+    "ZONE": {
+      "path": "checkpoints/char_variety/zone_policy.npz",
+      "sha256": "a07afb4b21b1b070ec9944561a8ac830c4f1055eba76241fc948a409ace83d38",
+      "wins": 89,
+      "win_rate": 0.89,
+      "losses": 11,
+      "unresolved": 0,
+      "frames": 248687,
+      "elapsed_seconds": 55.84721285011619,
+      "games": [
+        {
+          "seed": 1,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3582,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            67.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 2,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1439,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            26.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 3,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1054,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            14.0,
+            0.0
+          ],
+          "damage_dealt": [
+            15.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 4,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1989,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            16.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 5,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2583,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            23.0,
+            0.0
+          ],
+          "damage_dealt": [
+            73.0,
+            23.0
+          ]
+        },
+        {
+          "seed": 6,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 954,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 7,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 3049,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            27.0,
+            69.0
+          ]
+        },
+        {
+          "seed": 8,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1276,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            9.0
+          ],
+          "damage_dealt": [
+            9.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 9,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1652,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 10,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1481,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            21.0
+          ],
+          "damage_dealt": [
+            21.0,
+            8.0
+          ]
+        },
+        {
+          "seed": 11,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2305,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            20.0,
+            57.0
+          ]
+        },
+        {
+          "seed": 12,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2350,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            16.0,
+            51.0
+          ]
+        },
+        {
+          "seed": 13,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2088,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 14,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1408,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            27.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 15,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2560,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            13.0,
+            29.0
+          ]
+        },
+        {
+          "seed": 16,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2159,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            28.0
+          ],
+          "damage_dealt": [
+            28.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 17,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 5068,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            20.0,
+            0.0
+          ],
+          "damage_dealt": [
+            65.0,
+            73.0
+          ]
+        },
+        {
+          "seed": 18,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2649,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            42.0
+          ]
+        },
+        {
+          "seed": 19,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1702,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            22.0,
+            0.0
+          ],
+          "damage_dealt": [
+            36.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 20,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3561,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            13.0
+          ],
+          "damage_dealt": [
+            55.0,
+            56.0
+          ]
+        },
+        {
+          "seed": 21,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 3274,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            24.0
+          ],
+          "damage_dealt": [
+            39.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 22,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1765,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            20.0,
+            13.0
+          ]
+        },
+        {
+          "seed": 23,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2158,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            7.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            7.0
+          ]
+        },
+        {
+          "seed": 24,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2002,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            20.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 25,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2333,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            20.0,
+            0.0
+          ],
+          "damage_dealt": [
+            61.0,
+            20.0
+          ]
+        },
+        {
+          "seed": 26,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3980,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            12.0,
+            31.0
+          ]
+        },
+        {
+          "seed": 27,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 4279,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            81.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 28,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 5692,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            92.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 29,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1365,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 30,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1082,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            22.0
+          ],
+          "damage_dealt": [
+            22.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 31,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2825,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            44.0,
+            28.0
+          ]
+        },
+        {
+          "seed": 32,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2408,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            28.0,
+            0.0
+          ],
+          "damage_dealt": [
+            35.0,
+            52.0
+          ]
+        },
+        {
+          "seed": 33,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2060,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            56.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 34,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 2691,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            53.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 35,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1987,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            17.0,
+            0.0
+          ],
+          "damage_dealt": [
+            15.0,
+            54.0
+          ]
+        },
+        {
+          "seed": 36,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1964,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 37,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1644,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            15.0,
+            16.0
+          ]
+        },
+        {
+          "seed": 38,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3969,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            24.0
+          ],
+          "damage_dealt": [
+            60.0,
+            35.0
+          ]
+        },
+        {
+          "seed": 39,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1576,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            25.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            25.0
+          ]
+        },
+        {
+          "seed": 40,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1054,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            14.0
+          ],
+          "damage_dealt": [
+            14.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 41,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2878,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            21.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            53.0
+          ]
+        },
+        {
+          "seed": 42,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 912,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 43,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1380,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            12.0,
+            31.0
+          ]
+        },
+        {
+          "seed": 44,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1156,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            37.0
+          ]
+        },
+        {
+          "seed": 45,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2686,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            30.0,
+            0.0
+          ],
+          "damage_dealt": [
+            57.0,
+            53.0
+          ]
+        },
+        {
+          "seed": 46,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1572,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            22.0
+          ],
+          "damage_dealt": [
+            22.0,
+            29.0
+          ]
+        },
+        {
+          "seed": 47,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 4129,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            19.0,
+            0.0
+          ],
+          "damage_dealt": [
+            81.0,
+            86.0
+          ]
+        },
+        {
+          "seed": 48,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2753,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            18.0
+          ],
+          "damage_dealt": [
+            28.0,
+            39.0
+          ]
+        },
+        {
+          "seed": 49,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2243,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            18.0,
+            9.0
+          ]
+        },
+        {
+          "seed": 50,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 4971,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            29.0
+          ],
+          "damage_dealt": [
+            77.0,
+            63.0
+          ]
+        },
+        {
+          "seed": 51,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2304,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            27.0,
+            0.0
+          ],
+          "damage_dealt": [
+            15.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 52,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2128,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 53,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1420,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            23.0,
+            0.0
+          ],
+          "damage_dealt": [
+            14.0,
+            23.0
+          ]
+        },
+        {
+          "seed": 54,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 4610,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            45.0,
+            65.0
+          ]
+        },
+        {
+          "seed": 55,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3048,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            30.0,
+            35.0
+          ]
+        },
+        {
+          "seed": 56,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1932,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            8.0
+          ],
+          "damage_dealt": [
+            26.0,
+            25.0
+          ]
+        },
+        {
+          "seed": 57,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1495,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            35.0,
+            47.0
+          ]
+        },
+        {
+          "seed": 58,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1784,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 59,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2535,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 60,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2690,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            18.0
+          ],
+          "damage_dealt": [
+            18.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 61,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3637,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            7.0
+          ]
+        },
+        {
+          "seed": 62,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1843,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            9.0
+          ],
+          "damage_dealt": [
+            23.0,
+            42.0
+          ]
+        },
+        {
+          "seed": 63,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3136,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            14.0,
+            0.0
+          ],
+          "damage_dealt": [
+            44.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 64,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3955,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            19.0
+          ],
+          "damage_dealt": [
+            37.0,
+            37.0
+          ]
+        },
+        {
+          "seed": 65,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3480,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            37.0,
+            49.0
+          ]
+        },
+        {
+          "seed": 66,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1654,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            7.0
+          ]
+        },
+        {
+          "seed": 67,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1837,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            6.0,
+            0.0
+          ],
+          "damage_dealt": [
+            22.0,
+            43.0
+          ]
+        },
+        {
+          "seed": 68,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3224,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            7.0,
+            58.0
+          ]
+        },
+        {
+          "seed": 69,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3709,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            56.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 70,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1364,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 71,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2714,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            23.0,
+            0.0
+          ],
+          "damage_dealt": [
+            14.0,
+            23.0
+          ]
+        },
+        {
+          "seed": 72,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3634,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            51.0,
+            27.0
+          ]
+        },
+        {
+          "seed": 73,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2958,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            54.0,
+            36.0
+          ]
+        },
+        {
+          "seed": 74,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1542,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 75,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2050,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            22.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            22.0
+          ]
+        },
+        {
+          "seed": 76,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1708,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            14.0
+          ],
+          "damage_dealt": [
+            14.0,
+            42.0
+          ]
+        },
+        {
+          "seed": 77,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1672,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            21.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 78,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2614,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            18.0
+          ],
+          "damage_dealt": [
+            50.0,
+            33.0
+          ]
+        },
+        {
+          "seed": 79,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 4078,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            7.0,
+            0.0
+          ],
+          "damage_dealt": [
+            89.0,
+            35.0
+          ]
+        },
+        {
+          "seed": 80,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 815,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 81,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 2378,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            77.0,
+            37.0
+          ]
+        },
+        {
+          "seed": 82,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1503,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            12.0,
+            14.0
+          ]
+        },
+        {
+          "seed": 83,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1656,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            12.0,
+            0.0
+          ],
+          "damage_dealt": [
+            62.0,
+            12.0
+          ]
+        },
+        {
+          "seed": 84,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 4184,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            14.0,
+            0.0
+          ],
+          "damage_dealt": [
+            54.0,
+            61.0
+          ]
+        },
+        {
+          "seed": 85,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 4294,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            17.0,
+            81.0
+          ]
+        },
+        {
+          "seed": 86,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 1385,
+          "final_stocks": [
+            0,
+            3
+          ],
+          "final_damage": [
+            0.0,
+            13.0
+          ],
+          "damage_dealt": [
+            13.0,
+            42.0
+          ]
+        },
+        {
+          "seed": 87,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3758,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            28.0,
+            71.0
+          ]
+        },
+        {
+          "seed": 88,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 1437,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 89,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3230,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            26.0,
+            0.0
+          ],
+          "damage_dealt": [
+            49.0,
+            26.0
+          ]
+        },
+        {
+          "seed": 90,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2889,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            27.0
+          ],
+          "damage_dealt": [
+            46.0,
+            67.0
+          ]
+        },
+        {
+          "seed": 91,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1896,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            54.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 92,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 3555,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            12.0
+          ],
+          "damage_dealt": [
+            40.0,
+            84.0
+          ]
+        },
+        {
+          "seed": 93,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1687,
+          "final_stocks": [
+            3,
+            0
+          ],
+          "final_damage": [
+            18.0,
+            0.0
+          ],
+          "damage_dealt": [
+            32.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 94,
+          "policy_player": 1,
+          "won": false,
+          "winner": 0,
+          "frames": 4174,
+          "final_stocks": [
+            1,
+            0
+          ],
+          "final_damage": [
+            17.0,
+            0.0
+          ],
+          "damage_dealt": [
+            49.0,
+            24.0
+          ]
+        },
+        {
+          "seed": 95,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 1054,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            18.0
+          ]
+        },
+        {
+          "seed": 96,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 2231,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            17.0
+          ],
+          "damage_dealt": [
+            47.0,
+            40.0
+          ]
+        },
+        {
+          "seed": 97,
+          "policy_player": 0,
+          "won": true,
+          "winner": 0,
+          "frames": 3051,
+          "final_stocks": [
+            2,
+            0
+          ],
+          "final_damage": [
+            16.0,
+            0.0
+          ],
+          "damage_dealt": [
+            41.0,
+            30.0
+          ]
+        },
+        {
+          "seed": 98,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 5205,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            51.0,
+            81.0
+          ]
+        },
+        {
+          "seed": 99,
+          "policy_player": 0,
+          "won": false,
+          "winner": 1,
+          "frames": 2932,
+          "final_stocks": [
+            0,
+            1
+          ],
+          "final_damage": [
+            0.0,
+            16.0
+          ],
+          "damage_dealt": [
+            31.0,
+            73.0
+          ]
+        },
+        {
+          "seed": 100,
+          "policy_player": 1,
+          "won": true,
+          "winner": 1,
+          "frames": 921,
+          "final_stocks": [
+            0,
+            2
+          ],
+          "final_damage": [
+            0.0,
+            0.0
+          ],
+          "damage_dealt": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

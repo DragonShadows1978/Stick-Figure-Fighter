@@ -1,0 +1,6 @@
+F6 20261213 rig offscreen stream h264 yuv420p
+3600/3600 timestamps at i/60 s, each 1/60 s, dimensions 1280x720, duration 60 s
+PTS 0 through 921344 step 256 time base 1/15360
+Source records 3600 distinct BGRX hashes 3600 rematches after [1165, 2036, 3236]
+Action hash c882c0dc24e5657075388577c055b637ecdb5486b183e376ed81068fb1f6d972
+File hash 58ca1249fab3db63783ba9a020400845e3b00f8c6321a5d03a0bb861dc8aaa18

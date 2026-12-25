@@ -1,0 +1,10 @@
+main.py AST equivalent spacing cleanup 39 empty lines
+main.py single line docstrings OK
+renderer.py AST equivalent spacing cleanup 45 empty lines
+renderer.py single line docstrings OK
+input_system.py AST equivalent spacing cleanup 2 empty lines
+input_system.py single line docstrings OK
+sprite_system.py single line docstrings OK
+arena_art.py single line docstrings OK
+art_surface.py single line docstrings OK
+tests/test_ps1.py single line docstrings OK

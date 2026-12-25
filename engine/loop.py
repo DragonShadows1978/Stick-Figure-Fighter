@@ -177,6 +177,11 @@ class GameLoop:
         if fighter.grounded and not fighter.air_dodge_available:
             fighter.air_dodge_available = True
 
+        # Attacks lose carried ground speed to floor friction like everything else
+        if (fighter.grounded and fighter.velocity.x and fighter.state in self._ATTACK_STATES
+                and self._attack_slides(fighter)):
+            fighter.velocity.x = self._ground_speed(fighter.velocity.x)
+
         # State-based update
         if fighter.state == FighterState.HITSTUN:
             self._update_hitstun(fighter)
@@ -206,9 +211,24 @@ class GameLoop:
 
         fighter.state_frame += 1
 
+    _ATTACK_STATES = (FighterState.ATTACKING, FighterState.SPECIAL, FighterState.COUNTER,
+                      FighterState.REFLECTING)
+
+    def _ground_speed(self, vx: float) -> float:
+        """Horizontal speed after one frame of floor friction."""
+        vx *= self.config.friction
+        return 0 if abs(vx) < 0.1 else vx
+
+    @staticmethod
+    def _attack_slides(fighter: Fighter) -> bool:
+        """Side specials drive their own ground speed; every other attack coasts on friction."""
+        attack = fighter.current_attack
+        return attack is not None and attack.attack_type is not AttackType.SIDE_SPECIAL
+
     def _update_normal(self, fighter: Fighter):
         """Update fighter in normal (non-hitstun) state."""
         inp = fighter.input
+        previous_vx = fighter.velocity.x
 
         # Horizontal movement
         if inp.left and not inp.right:
@@ -233,11 +253,9 @@ class GameLoop:
             fighter.facing_right = True
         else:
             if fighter.grounded:
-                fighter.velocity.x *= self.config.friction
-                if abs(fighter.velocity.x) < 0.1:
-                    fighter.velocity.x = 0
-                    if fighter.state == FighterState.WALKING:
-                        fighter.state = FighterState.IDLE
+                fighter.velocity.x = self._ground_speed(fighter.velocity.x)
+                if fighter.velocity.x == 0 and fighter.state == FighterState.WALKING:
+                    fighter.state = FighterState.IDLE
 
         # Jumping
         if inp.jump_pressed:
@@ -283,6 +301,12 @@ class GameLoop:
                 # Air dodge
                 if fighter.air_dodge_available:
                     self._start_dodge(fighter, DodgeType.AIR_DODGE)
+
+        # An attack started mid-walk keeps coasting from last frame's speed instead
+        # of getting a fresh burst of walk speed from the held direction.
+        if (fighter.grounded and previous_vx and inp.left != inp.right
+                and fighter.state in self._ATTACK_STATES and self._attack_slides(fighter)):
+            fighter.velocity.x = self._ground_speed(previous_vx)
 
     def _update_hitstun(self, fighter: Fighter):
         """Update fighter in hitstun state."""

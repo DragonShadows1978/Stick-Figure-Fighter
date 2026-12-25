@@ -1,0 +1,6 @@
+# tests/test_ps3.py::test_command_line_renderer[args0-rig]
+Mon Dec 14 09:01:20 PM EST 2026
+ 21:01:20 up 64 days,  6:38,  1 user,  load average: 20.31, 21.97, 23.46
+.                                                                        [100%]
+1 passed in 0.71s
+rc=0

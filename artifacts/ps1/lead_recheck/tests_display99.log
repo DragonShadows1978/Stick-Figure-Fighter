@@ -1,0 +1,718 @@
+FFFFFFFFF                                                                [100%]
+=================================== FAILURES ===================================
+__________________________ test_projectile_rendering ___________________________
+
+    def test_projectile_rendering():
+        """Test projectile rendering with trails."""
+        print("\n=== Test 1: Projectile Rendering ===")
+    
+        # Use ZONE (has projectiles) vs FLEX
+        game_state = create_game("final_destination", "ZONE", "FLEX")
+        renderer = X11Renderer(display_name=":99", title="Projectile Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        p1 = game_state.fighters[0]  # ZONE
+        p2 = game_state.fighters[1]  # FLEX
+    
+        # Position fighters far apart
+        p1.position = Vector2(400, 500)
+        p2.position = Vector2(900, 500)
+        p1.facing_right = True
+    
+        screenshots = []
+    
+        # Fire projectile
+        for frame in range(120):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            if frame == 10:
+                inp1.special = True  # Fire neutral-B projectile
+                print("  ZONE fires neutral-B")
+    
+            if frame == 50:
+                inp1.right = True
+                inp1.special = True  # Fire side-B beam
+                print("  ZONE fires side-B beam")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            # Capture at key moments
+            if frame in [20, 30, 60, 80]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "projectile"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74764cb733b0>
+game_state = <game_engine.GameState object at 0x74764cb73fe0>, frame_num = 20
+desc = 'projectile'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 1: Projectile Rendering ===
+  ZONE fires neutral-B
+_______________________________ test_hit_effects _______________________________
+
+    def test_hit_effects():
+        """Test hit sparks and damage flash."""
+        print("\n=== Test 2: Hit Effects (Sparks, Shake, Flash) ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+        renderer = X11Renderer(display_name=":99", title="Hit Effects Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        # Connect hit callback
+        def on_hit(attacker, defender, hitbox, cx, cy, kb_mag):
+            print(f"  HIT! KB={kb_mag:.1f}")
+            renderer.add_hit_effect(cx, cy, kb_mag, hitbox.angle, attacker.color)
+            renderer.add_damage_flash(defender)
+    
+        loop.on_hit = on_hit
+    
+        p1 = game_state.fighters[0]  # GRAB (heavy hitter)
+        p2 = game_state.fighters[1]  # RUSH
+    
+        # Position fighters close together
+        p1.position = Vector2(500, 500)
+        p2.position = Vector2(560, 500)  # Close enough to hit
+        p1.facing_right = True
+        p2.facing_right = False
+    
+        screenshots = []
+    
+        for frame in range(100):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # P1 attacks at frame 10
+            if frame == 10:
+                inp1.attack = True
+                print("  GRAB jabs")
+    
+            # P1 strong attack at frame 50
+            if frame == 50:
+                inp1.right = True
+                inp1.attack = True
+                print("  GRAB forward tilt (should cause screen shake)")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            # Capture during/after hit
+            if frame in [18, 25, 58, 65]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "hit_effect"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c18c110>
+game_state = <game_engine.GameState object at 0x74764cb73e90>, frame_num = 18
+desc = 'hit_effect'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 2: Hit Effects (Sparks, Shake, Flash) ===
+  GRAB jabs
+__________________________ test_shield_visualization ___________________________
+
+    def test_shield_visualization():
+        """Test shield bubble with shrink and crack effects."""
+        print("\n=== Test 3: Shield Visualization ===")
+    
+        game_state = create_game("final_destination", "GRAB", "FLEX")
+        renderer = X11Renderer(display_name=":99", title="Shield Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        p1 = game_state.fighters[0]  # GRAB
+        p2 = game_state.fighters[1]  # FLEX
+    
+        p1.position = Vector2(500, 500)
+        p2.position = Vector2(600, 500)
+        p1.facing_right = True
+    
+        screenshots = []
+    
+        for frame in range(200):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # P2 shields
+            if 20 < frame < 180:
+                inp2.shield = True
+                if frame == 21:
+                    print("  FLEX starts shielding")
+    
+            # P1 attacks shield repeatedly
+            if frame in [40, 60, 80, 100, 120, 140]:
+                inp1.attack = True
+                inp1.right = True
+                print(f"  GRAB attacks shield (frame {frame})")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            if frame in [30, 70, 110, 150]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "shield"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:198: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c1d97c0>
+game_state = <game_engine.GameState object at 0x74762c1d83b0>, frame_num = 30
+desc = 'shield'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 3: Shield Visualization ===
+  FLEX starts shielding
+____________________________ test_dodge_afterimages ____________________________
+
+    def test_dodge_afterimages():
+        """Test dodge afterimage effects."""
+        print("\n=== Test 4: Dodge Afterimages ===")
+    
+        game_state = create_game("final_destination", "RUSH", "FLEX")
+        renderer = X11Renderer(display_name=":99", title="Dodge Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        p1 = game_state.fighters[0]  # RUSH
+        p2 = game_state.fighters[1]  # FLEX
+    
+        p1.position = Vector2(500, 500)
+        p2.position = Vector2(700, 500)
+    
+        screenshots = []
+    
+        for frame in range(120):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # Spot dodge
+            if frame == 20:
+                inp1.shield = True
+                inp1.down = True
+                print("  RUSH spot dodges")
+    
+            # Roll forward
+            if frame == 50:
+                inp1.shield = True
+                inp1.right = True
+                print("  RUSH rolls forward")
+    
+            # Air dodge (need to jump first)
+            if frame == 80:
+                inp1.jump = True
+            if frame == 90:
+                inp1.shield = True
+                print("  RUSH air dodges")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+    
+            # Update afterimages
+            renderer.draw_dodge_afterimages(p1)
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            if frame in [25, 30, 55, 60, 95, 100]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "dodge"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:260: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c1dc110>
+game_state = <game_engine.GameState object at 0x74762c1dc830>, frame_num = 25
+desc = 'dodge'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 4: Dodge Afterimages ===
+  RUSH spot dodges
+____________________________ test_counter_reflector ____________________________
+
+    def test_counter_reflector():
+        """Test counter and reflector visual effects."""
+        print("\n=== Test 5: Counter & Reflector Effects ===")
+    
+        game_state = create_game("final_destination", "RUSH", "FLEX")
+        renderer = X11Renderer(display_name=":99", title="Counter/Reflector Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        # Connect effect callbacks
+        def on_reflect(proj, reflector, x, y):
+            print(f"  REFLECT at ({x:.0f}, {y:.0f})")
+            renderer.add_reflect_effect(x, y)
+    
+        loop.on_reflect = on_reflect
+    
+        p1 = game_state.fighters[0]  # RUSH (has counter)
+        p2 = game_state.fighters[1]  # FLEX (has reflector)
+    
+        p1.position = Vector2(500, 500)
+        p2.position = Vector2(700, 500)
+        p1.facing_right = True
+        p2.facing_right = False
+    
+        screenshots = []
+    
+        for frame in range(150):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # RUSH uses counter
+            if frame == 20:
+                inp1.down = True
+                inp1.special = True
+                print("  RUSH uses counter (down-B)")
+    
+            # FLEX uses reflector
+            if frame == 80:
+                inp2.down = True
+                inp2.special = True
+                print("  FLEX uses reflector (down-B)")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+    
+            # Draw counter/reflector auras
+            renderer.draw_counter_aura(p1)
+            renderer.draw_reflector_active(p2)
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            if frame in [25, 35, 85, 95]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "counter_reflect"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:323: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c1e0cb0>
+game_state = <game_engine.GameState object at 0x74762c1e0b60>, frame_num = 25
+desc = 'counter_reflect'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 5: Counter & Reflector Effects ===
+  RUSH uses counter (down-B)
+_______________________________ test_super_armor _______________________________
+
+    def test_super_armor():
+        """Test super armor glow effect."""
+        print("\n=== Test 6: Super Armor Glow ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+        renderer = X11Renderer(display_name=":99", title="Super Armor Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        p1 = game_state.fighters[0]  # GRAB (has super armor on neutral-B)
+        p2 = game_state.fighters[1]  # RUSH
+    
+        p1.position = Vector2(500, 500)
+        p2.position = Vector2(700, 500)
+        p1.facing_right = True
+    
+        screenshots = []
+    
+        for frame in range(100):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # GRAB uses armored charge (neutral-B)
+            if frame == 20:
+                inp1.special = True
+                print("  GRAB uses armored charge (neutral-B)")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            if frame in [30, 40, 50]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "super_armor"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:367: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c1e3080>
+game_state = <game_engine.GameState object at 0x74762c1e31a0>, frame_num = 30
+desc = 'super_armor'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 6: Super Armor Glow ===
+  GRAB uses armored charge (neutral-B)
+____________________________ test_knockback_trails _____________________________
+
+    def test_knockback_trails():
+        """Test knockback trail effects during hitstun."""
+        print("\n=== Test 7: Knockback Trails ===")
+    
+        game_state = create_game("final_destination", "GRAB", "RUSH")
+        renderer = X11Renderer(display_name=":99", title="Knockback Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        def on_hit(attacker, defender, hitbox, cx, cy, kb_mag):
+            print(f"  STRONG HIT! KB={kb_mag:.1f}")
+            renderer.add_hit_effect(cx, cy, kb_mag, hitbox.angle, attacker.color)
+            renderer.add_damage_flash(defender)
+    
+        loop.on_hit = on_hit
+    
+        p1 = game_state.fighters[0]  # GRAB
+        p2 = game_state.fighters[1]  # RUSH
+    
+        p1.position = Vector2(400, 500)
+        p2.position = Vector2(460, 500)
+        p1.facing_right = True
+    
+        # Give P2 some damage so knockback is stronger
+        p2.damage_percent = 80.0
+    
+        screenshots = []
+    
+        for frame in range(100):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # GRAB smash attack
+            if frame == 20:
+                inp1.right = True
+                inp1.attack = True
+                print("  GRAB forward tilt (on 80% damage)")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+    
+            # Draw knockback trails
+            renderer.draw_knockback_trails(p2)
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            if frame in [28, 32, 36, 40, 50]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "knockback"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:426: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c1697c0>
+game_state = <game_engine.GameState object at 0x74762c16b5c0>, frame_num = 28
+desc = 'knockback'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 7: Knockback Trails ===
+  GRAB forward tilt (on 80% damage)
+______________________________ test_landing_dust _______________________________
+
+    def test_landing_dust():
+        """Test landing dust particle effects."""
+        print("\n=== Test 8: Landing Dust ===")
+    
+        game_state = create_game("final_destination", "FLEX", "RUSH")
+        renderer = X11Renderer(display_name=":99", title="Landing Dust Test")
+        loop = GameLoop(game_state, headless=False)
+    
+        def on_land(fighter, x, y):
+            print(f"  LAND! at ({x:.0f}, {y:.0f})")
+            renderer.add_landing_dust(x, y)
+    
+        loop.on_land = on_land
+    
+        p1 = game_state.fighters[0]  # FLEX
+        p2 = game_state.fighters[1]  # RUSH
+    
+        p1.position = Vector2(500, 500)
+        p2.position = Vector2(700, 500)
+    
+        screenshots = []
+    
+        for frame in range(100):
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # Jump
+            if frame == 10:
+                inp1.jump = True
+                print("  FLEX jumps")
+    
+            # Another jump
+            if frame == 50:
+                inp1.jump = True
+                print("  FLEX jumps again")
+    
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            loop.step()
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            if frame in [35, 38, 80, 83]:
+>               screenshots.append(capture_frame(renderer, game_state, frame, "landing"))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_effects_comprehensive.py:481: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+renderer = <renderer.X11Renderer object at 0x74762c16bcb0>
+game_state = <game_engine.GameState object at 0x74762c169bb0>, frame_num = 35
+desc = 'landing'
+
+    def capture_frame(renderer, game_state, frame_num, desc):
+        """Helper to capture a screenshot with description."""
+>       from vision_tool import capture_screen
+E       ModuleNotFoundError: No module named 'vision_tool'
+
+test_effects_comprehensive.py:31: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+
+=== Test 8: Landing Dust ===
+  FLEX jumps
+_____________________________ test_visual_effects ______________________________
+
+    def test_visual_effects():
+        """Run visual effects test."""
+        print("=== Visual Effects Test ===\n")
+    
+        # Create game with ZONE (has projectiles) vs RUSH (has counter)
+        game_state = create_game("battlefield", "ZONE", "RUSH")
+    
+        # Create renderer
+        renderer = X11Renderer(display_name=":99", title="Visual Effects Test")
+    
+        # Create game loop
+        loop = GameLoop(game_state, headless=False)
+    
+        # Connect visual effect callbacks
+        def on_hit(attacker, defender, hitbox, cx, cy, kb_mag):
+            print(f"  HIT! {attacker.stats.name} hit {defender.stats.name}, KB={kb_mag:.1f}")
+            renderer.add_hit_effect(cx, cy, kb_mag, hitbox.angle, attacker.color)
+            renderer.add_damage_flash(defender)
+    
+        def on_projectile_hit(proj, defender, cx, cy, kb_mag):
+            print(f"  PROJECTILE HIT! KB={kb_mag:.1f}")
+            renderer.add_hit_effect(cx, cy, kb_mag, proj.hitbox.angle, proj.color)
+            renderer.add_damage_flash(defender)
+    
+        def on_reflect(proj, reflector, x, y):
+            print(f"  REFLECT!")
+            renderer.add_reflect_effect(x, y)
+    
+        loop.on_hit = on_hit
+        loop.on_projectile_hit = on_projectile_hit
+        loop.on_reflect = on_reflect
+        loop.on_render = lambda state: renderer.render(state)
+    
+        # Get fighters
+        p1 = game_state.fighters[0]  # ZONE
+        p2 = game_state.fighters[1]  # RUSH
+    
+        # Scripted sequence
+        print("Running scripted combat sequence...\n")
+    
+        frames = 0
+        screenshot_frames = [30, 80, 140, 200, 280, 400]  # When to screenshot
+        screenshot_idx = 0
+    
+        while frames < 500 and not game_state.match_over:
+            # Create inputs based on frame
+            inp1 = InputState()
+            inp2 = InputState()
+    
+            # Move fighters toward each other
+            if frames < 60:
+                inp1.right = True
+                inp2.left = True
+    
+            # ZONE fires projectile (neutral special)
+            elif frames == 70:
+                inp1.special = True
+                print("ZONE fires neutral-B projectile")
+    
+            # Fighters approach more
+            elif 80 < frames < 120:
+                inp1.right = True
+                inp2.left = True
+    
+            # P1 attacks P2
+            elif frames == 130:
+                inp1.attack = True
+                print("ZONE attacks (jab)")
+    
+            # P2 shields
+            elif 150 < frames < 200:
+                inp2.shield = True
+                print("RUSH shields" if frames == 151 else "")
+    
+            # P1 attacks shield
+            elif frames == 180:
+                inp1.attack = True
+                inp1.right = True  # Forward tilt
+                print("ZONE attacks shield")
+    
+            # P2 dodges
+            elif frames == 210:
+                inp2.down = True
+                inp2.shield = True
+                print("RUSH spot dodges")
+    
+            # More combat
+            elif frames == 250:
+                inp1.attack = True
+                print("ZONE attacks again")
+    
+            # P2 counters (RUSH down-B)
+            elif 270 < frames < 310:
+                inp2.down = True
+                inp2.special = True
+                print("RUSH uses counter" if frames == 271 else "")
+    
+            # P1 attacks into counter
+            elif frames == 285:
+                inp1.attack = True
+                print("ZONE attacks (into counter?)")
+    
+            # More projectile
+            elif frames == 350:
+                inp1.special = True
+                print("ZONE fires another projectile")
+    
+            # P2 approaches
+            elif 360 < frames < 400:
+                inp2.left = True
+    
+            # P2 attacks
+            elif frames == 410:
+                inp2.attack = True
+                print("RUSH attacks")
+    
+            # Strong attack (smash)
+            elif frames == 450:
+                inp1.right = True
+                inp1.attack = True
+                inp1.up = True  # up tilt
+                print("ZONE up tilt")
+    
+            # Apply inputs
+            p1.input = inp1
+            p1.input.update_prev()
+            p2.input = inp2
+            p2.input.update_prev()
+    
+            # Step simulation
+            loop.step()
+    
+            # Update effects and render
+            renderer.update_effects()
+            renderer.render(game_state)
+    
+            # Capture screenshots at key moments
+            if screenshot_idx < len(screenshot_frames) and frames == screenshot_frames[screenshot_idx]:
+>               from vision_tool import capture_screen
+E               ModuleNotFoundError: No module named 'vision_tool'
+
+test_visual_effects.py:161: ModuleNotFoundError
+----------------------------- Captured stdout call -----------------------------
+=== Visual Effects Test ===
+
+Running scripted combat sequence...
+
+=========================== short test summary info ============================
+FAILED test_effects_comprehensive.py::test_projectile_rendering - ModuleNotFo...
+FAILED test_effects_comprehensive.py::test_hit_effects - ModuleNotFoundError:...
+FAILED test_effects_comprehensive.py::test_shield_visualization - ModuleNotFo...
+FAILED test_effects_comprehensive.py::test_dodge_afterimages - ModuleNotFound...
+FAILED test_effects_comprehensive.py::test_counter_reflector - ModuleNotFound...
+FAILED test_effects_comprehensive.py::test_super_armor - ModuleNotFoundError:...
+FAILED test_effects_comprehensive.py::test_knockback_trails - ModuleNotFoundE...
+FAILED test_effects_comprehensive.py::test_landing_dust - ModuleNotFoundError...
+FAILED test_visual_effects.py::test_visual_effects - ModuleNotFoundError: No ...
+9 failed in 4.09s
+rc=1

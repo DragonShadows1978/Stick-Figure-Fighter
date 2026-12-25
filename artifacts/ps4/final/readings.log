@@ -1,0 +1,25 @@
+F2 PASS 42 of 42 heights {510.0: 42}
+20261213 probe misses 6 first 152 hurtbox misses 0 first None walkoffs 6 of 11
+20261214 probe misses 6 first 2006 hurtbox misses 0 first None walkoffs 5 of 6
+20261215 probe misses 3 first 641 hurtbox misses 0 first None walkoffs 2 of 6
+20261216 probe misses 19 first 226 hurtbox misses 0 first None walkoffs 4 of 5
+20261217 probe misses 8 first 726 hurtbox misses 0 first None walkoffs 2 of 5
+20261218 probe misses 1 first 1335 hurtbox misses 0 first None walkoffs 3 of 4
+20261219 probe misses 3 first 1386 hurtbox misses 0 first None walkoffs 4 of 6
+20261220 probe misses 7 first 890 hurtbox misses 0 first None walkoffs 3 of 4
+20261221 probe misses 6 first 274 hurtbox misses 0 first None walkoffs 2 of 4
+20261222 probe misses 11 first 495 hurtbox misses 0 first None walkoffs 2 of 3
+20261223 probe misses 6 first 311 hurtbox misses 0 first None walkoffs 3 of 5
+20261224 probe misses 1 first 263 hurtbox misses 0 first None walkoffs 3 of 4
+20261225 probe misses 1 first 453 hurtbox misses 0 first None walkoffs 2 of 3
+20261226 probe misses 3 first 1720 hurtbox misses 0 first None walkoffs 2 of 4
+20261227 probe misses 7 first 200 hurtbox misses 0 first None walkoffs 4 of 6
+20261228 probe misses 7 first 341 hurtbox misses 0 first None walkoffs 6 of 7
+20261229 probe misses 10 first 245 hurtbox misses 0 first None walkoffs 3 of 5
+20261230 probe misses 9 first 343 hurtbox misses 0 first None walkoffs 2 of 2
+20261231 probe misses 7 first 520 hurtbox misses 0 first None walkoffs 3 of 4
+20261232 probe misses 6 first 171 hurtbox misses 0 first None walkoffs 7 of 8
+20261233 probe misses 9 first 413 hurtbox misses 0 first None walkoffs 2 of 4
+F3 probe RED 136 of 151200 {'misses': 136, 'edge': 136, 'height': 0, 'episodes': 101, 'air': 30483}
+F3 hurtbox PASS 0 of 151200 {'misses': 0, 'edge': 0, 'height': 0, 'episodes': 0, 'air': 30483}
+F5 walkoffs 70 of 106

@@ -1,0 +1,1176 @@
+{
+  "initial_y": [
+    510.0,
+    510.0
+  ],
+  "observations": [
+    {
+      "i": 0,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 1,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 2,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 3,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 4,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 5,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 6,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 7,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 8,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 9,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 10,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 11,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 12,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 13,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 14,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 15,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 16,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 17,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 18,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 19,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 20,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 21,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 22,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 23,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 24,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 25,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 26,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 27,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 28,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 29,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 30,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 31,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 32,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 33,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 34,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 35,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 36,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 37,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 38,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 39,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 40,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 41,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 42,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 43,
+      "y": 510.0,
+      "grounded": true,
+      "state": "WALKING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 44,
+      "y": 510.0,
+      "grounded": false,
+      "state": "HITSTUN",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 45,
+      "y": 509.0704628363972,
+      "grounded": false,
+      "state": "HITSTUN",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 46,
+      "y": 507.69383019420286,
+      "grounded": false,
+      "state": "HITSTUN",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 47,
+      "y": 505.83480506194917,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 48,
+      "y": 504.57577992969544,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 49,
+      "y": 503.91675479744174,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 50,
+      "y": 503.857729665188,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 51,
+      "y": 504.3987045329343,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 52,
+      "y": 505.5396794006806,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 53,
+      "y": 507.2806542684269,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 54,
+      "y": 509.62162913617317,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 55,
+      "y": 512.5626040039194,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 56,
+      "y": 516.1035788716657,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 57,
+      "y": 520.244553739412,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 58,
+      "y": 524.9855286071584,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 59,
+      "y": 530.3265034749046,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 60,
+      "y": 536.2674783426509,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 61,
+      "y": 542.8084532103971,
+      "grounded": false,
+      "state": "FALLING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": null,
+      "afterimages": 0
+    },
+    {
+      "i": 62,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 18,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 63,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 17,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 64,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 16,
+      "dodge": "AIR_DODGE",
+      "afterimages": 1
+    },
+    {
+      "i": 65,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 15,
+      "dodge": "AIR_DODGE",
+      "afterimages": 1
+    },
+    {
+      "i": 66,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 14,
+      "dodge": "AIR_DODGE",
+      "afterimages": 1
+    },
+    {
+      "i": 67,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 13,
+      "dodge": "AIR_DODGE",
+      "afterimages": 2
+    },
+    {
+      "i": 68,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 12,
+      "dodge": "AIR_DODGE",
+      "afterimages": 2
+    },
+    {
+      "i": 69,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 11,
+      "dodge": "AIR_DODGE",
+      "afterimages": 2
+    },
+    {
+      "i": 70,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 10,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 71,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 9,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 72,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 8,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 73,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 7,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 74,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 6,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 75,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 5,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 76,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 4,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 77,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 3,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 78,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 2,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 79,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 1,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 80,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 81,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 82,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 83,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": true,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 84,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 85,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 86,
+      "y": 510.0,
+      "grounded": true,
+      "state": "DODGING",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 3
+    },
+    {
+      "i": 87,
+      "y": 510.0,
+      "grounded": true,
+      "state": "IDLE",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 88,
+      "y": 510.0,
+      "grounded": true,
+      "state": "IDLE",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 89,
+      "y": 510.0,
+      "grounded": true,
+      "state": "IDLE",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 90,
+      "y": 510.0,
+      "grounded": true,
+      "state": "IDLE",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 91,
+      "y": 510.0,
+      "grounded": true,
+      "state": "IDLE",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 92,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 93,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 94,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 95,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 96,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 97,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 98,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 99,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 100,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 101,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 102,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 103,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 104,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 105,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 106,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 107,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 108,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 109,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 110,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 111,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 112,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 113,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    },
+    {
+      "i": 114,
+      "y": 510.0,
+      "grounded": true,
+      "state": "SPECIAL",
+      "shield": false,
+      "invincible": 0,
+      "dodge": "AIR_DODGE",
+      "afterimages": 0
+    }
+  ],
+  "first_afterimage": {
+    "i": 64,
+    "y": 510.0,
+    "grounded": true,
+    "state": "DODGING",
+    "shield": true,
+    "invincible": 16,
+    "dodge": "AIR_DODGE",
+    "afterimages": 1
+  },
+  "events": [
+    "dodge",
+    "flash",
+    "knockback",
+    "projectile",
+    "spark"
+  ],
+  "damage": 7.5
+}

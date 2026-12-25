@@ -1,0 +1,28 @@
+{
+  "fighter_frames": 7200,
+  "transitions": 7198,
+  "T": 107.2760029024828,
+  "max_step": 107.27913543648644,
+  "over_T": 30,
+  "joint_steps_over_T": 30,
+  "projected_max_step": 162.95496032985827,
+  "projected_over_T": 139,
+  "worst": {
+    "player": 0,
+    "joint": "rWrist",
+    "ticks": [
+      48,
+      49
+    ],
+    "moves": [
+      "uppercut",
+      "uppercut"
+    ]
+  },
+  "windows": 0,
+  "blend_frames": 0,
+  "over_8": 0,
+  "max_blend": 0,
+  "passed": false,
+  "detail": []
+}

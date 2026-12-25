@@ -1,0 +1,88 @@
+{
+  "lines": [
+    "W1 P1_RUSH: violations 0 -> 0 of 14400",
+    "W2 P1_RUSH: max drift 0.0 -> 0.0 px, over 1px 0 -> 0, contacts 219 -> 197, planted share 0.99718 -> 0.99958",
+    "W5 P1_RUSH: over 0.01 0 -> 0 of 2751, max err 1.09e-12 -> 1.09e-12",
+    "W1 P2_ZONE: violations 0 -> 0 of 14400",
+    "W2 P2_ZONE: max drift 0.0 -> 0.0 px, over 1px 0 -> 0, contacts 164 -> 180, planted share 1.00000 -> 1.00000",
+    "W5 P2_ZONE: over 0.01 0 -> 0 of 2969, max err 1.71e-13 -> 1.71e-13",
+    "W4 reel starts: 20/20 -> 20/20",
+    "W4 reel stops: 16/20 -> 20/20",
+    "W4 reel turns: 20/20 -> 20/20",
+    "reel RUSH: W1 0 -> 0; W2 drift 0.0 -> 0.0, share 1.0 -> 1.0",
+    "reel ZONE: W1 0 -> 0; W2 drift 0.0 -> 0.0, share 1.0 -> 1.0",
+    "reel GRAB: W1 0 -> 0; W2 drift 0.0 -> 0.0, share 1.0 -> 1.0",
+    "reel FLEX: W1 0 -> 0; W2 drift 0.0 -> 0.0, share 1.0 -> 1.0",
+    "match actions_sha256 equal to PS5_I: True (f8fbf100afb97f36b1b6b463a0654a0262ea88f5fbc19b5a0a0031c0b09be4a7)"
+  ],
+  "match": {
+    "P1_RUSH": {
+      "w1": [
+        0,
+        0
+      ],
+      "w2": {
+        "ps5i": {
+          "contacts": 219,
+          "max_drift_px": 0.0,
+          "over_1px": 0,
+          "planted_share": 0.9971806482472281
+        },
+        "now": {
+          "contacts": 197,
+          "max_drift_px": 0.0,
+          "over_1px": 0,
+          "planted_share": 0.9995790212783575
+        }
+      },
+      "w5": {
+        "ps5i": {
+          "checked": 2751,
+          "max_err": 1.0872755032200823e-12,
+          "over": 0
+        },
+        "now": {
+          "checked": 2751,
+          "max_err": 1.0872755032200823e-12,
+          "over": 0
+        }
+      }
+    },
+    "P2_ZONE": {
+      "w1": [
+        0,
+        0
+      ],
+      "w2": {
+        "ps5i": {
+          "contacts": 164,
+          "max_drift_px": 0.0,
+          "over_1px": 0,
+          "planted_share": 0.9999956631001689
+        },
+        "now": {
+          "contacts": 180,
+          "max_drift_px": 0.0,
+          "over_1px": 0,
+          "planted_share": 1.0
+        }
+      },
+      "w5": {
+        "ps5i": {
+          "checked": 2969,
+          "max_err": 1.711305707505963e-13,
+          "over": 0
+        },
+        "now": {
+          "checked": 2969,
+          "max_err": 1.711305707505963e-13,
+          "over": 0
+        }
+      }
+    }
+  },
+  "ps5i_sources": [
+    "artifacts/ps5_final/proposed/match/readings.json",
+    "artifacts/ps5_final/proposed/reel/reel_readings.json"
+  ]
+}

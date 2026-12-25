@@ -1,0 +1,1085 @@
+{
+  "sheet": "motion_examples.png",
+  "cells": [
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0102.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        192,
+        164
+      ],
+      "tick": 102,
+      "player": 0,
+      "bgr_sha256": "3c441f7b2c4847a6f31162550c395de09a547dc22f33cccdd128a030f7b1a6f5",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0103.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        352,
+        164
+      ],
+      "tick": 103,
+      "player": 0,
+      "bgr_sha256": "bc48c87dc52da83e7aeb146637f249a81bba19a1a2d4b629f3c186b4685e47ba",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0104.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        512,
+        164
+      ],
+      "tick": 104,
+      "player": 0,
+      "bgr_sha256": "7e35a3e3757f812cc4a1cd7980a6fd5e13479a82da390e0e16e4388b91201b13",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0105.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        672,
+        164
+      ],
+      "tick": 105,
+      "player": 0,
+      "bgr_sha256": "ab304cc157ba530615893ae5fcfecb211a9447453d5fef9196f01c86fcd6692f",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0106.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        832,
+        164
+      ],
+      "tick": 106,
+      "player": 0,
+      "bgr_sha256": "80184038f36ec0a788c28bdcb5f1c76692473ac870c53b74ed290d91163b1cf4",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0107.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        992,
+        164
+      ],
+      "tick": 107,
+      "player": 0,
+      "bgr_sha256": "70ae603bd713dd599b313cea0d15cde97f9dcd0bf241db85b4b6831771c22109",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0108.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1152,
+        164
+      ],
+      "tick": 108,
+      "player": 0,
+      "bgr_sha256": "8f3b3551b37762ba66115ea0653e82064f6f07984adca9c80d967ed6e5bb874c",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0109.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1312,
+        164
+      ],
+      "tick": 109,
+      "player": 0,
+      "bgr_sha256": "1d26338a89272cd20d555c7a4d1bddca0718b80f1fbb8488db70ae5ee82b415b",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0105.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        192,
+        654
+      ],
+      "tick": 105,
+      "player": 1,
+      "bgr_sha256": "ff32a56503cc929a4d95201b013b15db09945b64ca3e44f4046c33325f992224",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0106.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        352,
+        654
+      ],
+      "tick": 106,
+      "player": 1,
+      "bgr_sha256": "8efee6fb143727a57615ad8c31dedac6ee00a132d0008a3b4125f4420f0f515a",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0107.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        512,
+        654
+      ],
+      "tick": 107,
+      "player": 1,
+      "bgr_sha256": "67d0e438f3fac8f1d34fe6fec1b656ef3495a27c9b99afc0065b78ef186d5f73",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0108.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        672,
+        654
+      ],
+      "tick": 108,
+      "player": 1,
+      "bgr_sha256": "59e582a5132f3508e77aab98a4c3813072124947adfc58dfd130e0f8e4745a08",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0109.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        832,
+        654
+      ],
+      "tick": 109,
+      "player": 1,
+      "bgr_sha256": "dcd22967a6581a24489bc3a91edf38dc0c2a758701a78d151a04383a63d024e6",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0110.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        992,
+        654
+      ],
+      "tick": 110,
+      "player": 1,
+      "bgr_sha256": "ce6477f34b52129a7b6b89c8bf47c0c6bb2601b4841cd0393154d1004b54f3cb",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0111.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1152,
+        654
+      ],
+      "tick": 111,
+      "player": 1,
+      "bgr_sha256": "dc426df11acfffd924a8164f9f2e80b2e2afae14c23c9bcfcc37ee1c1626f3b3",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0112.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1312,
+        654
+      ],
+      "tick": 112,
+      "player": 1,
+      "bgr_sha256": "427a14a0d46e4fb66e9fe444f1b00df3cdd9423eaee9b6eded7c0f2ba2fda9e9",
+      "facing_scale": 1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0546.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        464,
+        1144
+      ],
+      "tick": 546,
+      "player": 1,
+      "bgr_sha256": "876b328b1171008ecb8901e7dc37829b5771c3fdd72d2fa59c3ba1775fb92b59",
+      "facing_scale": -1,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0547.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        716,
+        1144
+      ],
+      "tick": 547,
+      "player": 1,
+      "bgr_sha256": "ff2d4892df680c7a72e4ce4ddeb712bcce38123f20a019819746b52b0c64ec79",
+      "facing_scale": -1,
+      "tint": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0548.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        968,
+        1144
+      ],
+      "tick": 548,
+      "player": 1,
+      "bgr_sha256": "370253b5277c9f29b2e64a845dbc985ca0e4214870f0e24277871bc47e4d568c",
+      "facing_scale": -1,
+      "tint": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        -3.0
+      ]
+    },
+    {
+      "arm": "PS1",
+      "game": "artifacts/ps3/baseline/match_frames/0549.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        1220,
+        1144
+      ],
+      "tick": 549,
+      "player": 1,
+      "bgr_sha256": "b00c3ce2a0e02dd8e638370dd3c508b3e316b3931a64bfff065d33b2190046f4",
+      "facing_scale": -1,
+      "tint": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0102.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        192,
+        369
+      ],
+      "tick": 102,
+      "player": 0,
+      "bgr_sha256": "da5aaa9fbbebcc8eddf2f0bc3f1c9e96e7c10a7d4af54033d71065a47faf2267",
+      "facing_scale": 1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0103.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        352,
+        369
+      ],
+      "tick": 103,
+      "player": 0,
+      "bgr_sha256": "2836f925b396a1ff1f06d62c701f89878808c0823c3d1f4f4616e85971ceb8a6",
+      "facing_scale": 1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0104.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        512,
+        369
+      ],
+      "tick": 104,
+      "player": 0,
+      "bgr_sha256": "883e51ae1dafe3d999b12a7abce0e88b7afa3dbb81610ae6cb2f5f5e7f10f87a",
+      "facing_scale": 0.8666666666666667,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0105.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        672,
+        369
+      ],
+      "tick": 105,
+      "player": 0,
+      "bgr_sha256": "a9743e9fcb8ad8268fe48a7a5bfe0db15a0d351fb7951a9e00f49a54e15173c1",
+      "facing_scale": 0.6,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0106.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        832,
+        369
+      ],
+      "tick": 106,
+      "player": 0,
+      "bgr_sha256": "86f508782528fb4eab2145d879ed52e5fad044530e9b149960096f41b4abc39c",
+      "facing_scale": 0.2,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0107.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        992,
+        369
+      ],
+      "tick": 107,
+      "player": 0,
+      "bgr_sha256": "8492428e6b1dc26e51482636d12461f065d092fb0e73b2afc34ac57dcb81b726",
+      "facing_scale": -0.3333333333333333,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0108.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1152,
+        369
+      ],
+      "tick": 108,
+      "player": 0,
+      "bgr_sha256": "b52810363471abc31734323160bdc2b49ce1069d45e78ddf650d3e7e74cb380a",
+      "facing_scale": -0.7333333333333333,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0109.png",
+      "crop": [
+        735,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1312,
+        369
+      ],
+      "tick": 109,
+      "player": 0,
+      "bgr_sha256": "fe8ef6f6db206fe958d9b542bd23e818d85cc4a8b5c5eccca440f2a08596617c",
+      "facing_scale": -1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0105.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        192,
+        859
+      ],
+      "tick": 105,
+      "player": 1,
+      "bgr_sha256": "7fa9895529329ade1f581081489c852469976cb5ab5f9a7b96ce8905fbe2a6d6",
+      "facing_scale": -1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0106.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        352,
+        859
+      ],
+      "tick": 106,
+      "player": 1,
+      "bgr_sha256": "6da82a12e66969d9e823948c945e9ac8a0382e691c98764072805814e7f0c8d2",
+      "facing_scale": -1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0107.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        512,
+        859
+      ],
+      "tick": 107,
+      "player": 1,
+      "bgr_sha256": "085a7440eafeb575fd3b92e9d7518d989e8c3c0f64843cfbd30d579866809029",
+      "facing_scale": -0.8666666666666667,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0108.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        672,
+        859
+      ],
+      "tick": 108,
+      "player": 1,
+      "bgr_sha256": "a270d103e924583b62b2999c572910aaa827380a24c21cb9e442f43fba1ce326",
+      "facing_scale": -0.6,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0109.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        832,
+        859
+      ],
+      "tick": 109,
+      "player": 1,
+      "bgr_sha256": "1b4b3d8f44873ec8ae43e6cdf76b5972c4d6860d1fbcad1af32ea5276cb3ebd8",
+      "facing_scale": -0.2,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0110.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        992,
+        859
+      ],
+      "tick": 110,
+      "player": 1,
+      "bgr_sha256": "79dc166d56679d29efd4f7b998af4601aeaf0d7fc45d8b1d0e15b842272e8624",
+      "facing_scale": 0.3333333333333333,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0111.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1152,
+        859
+      ],
+      "tick": 111,
+      "player": 1,
+      "bgr_sha256": "35e7f64709f612a37aee8a4040d1f55af26358890a9dc9fcb730cabfcd180652",
+      "facing_scale": 0.7333333333333333,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0112.png",
+      "crop": [
+        883,
+        394,
+        148,
+        166
+      ],
+      "sheet_xy": [
+        1312,
+        859
+      ],
+      "tick": 112,
+      "player": 1,
+      "bgr_sha256": "9da20946e0869309fa74e455f52bbfe7b422413d70c9880443651f0e244b746c",
+      "facing_scale": 1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0546.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        464,
+        1374
+      ],
+      "tick": 546,
+      "player": 1,
+      "bgr_sha256": "d18fb86c29fb5ef12683e397c4d642f65b3d36f3ddea1ae1f5b9ff9ff642a1bf",
+      "facing_scale": -1.0,
+      "tint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0547.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        716,
+        1374
+      ],
+      "tick": 547,
+      "player": 1,
+      "bgr_sha256": "9fc56854d7e3a30715d81dffcb149f8449debfa24ea8b5914ec663e2a0992d18",
+      "facing_scale": -1.0,
+      "tint": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0548.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        968,
+        1374
+      ],
+      "tick": 548,
+      "player": 1,
+      "bgr_sha256": "8b34921166b749c06e77d328722ba0e40e586c6b8a6dbc1fdc49f4127d82abf7",
+      "facing_scale": -1.0,
+      "tint": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "arm": "PS3",
+      "game": "artifacts/ps3/final/match_frames/0549.png",
+      "crop": [
+        1040,
+        280,
+        240,
+        190
+      ],
+      "sheet_xy": [
+        1220,
+        1374
+      ],
+      "tick": 549,
+      "player": 1,
+      "bgr_sha256": "9e6669fb8ef0a004a9b643bbf954f790535dd25948c067d09fbf9b95f8743226",
+      "facing_scale": -1.0,
+      "tint": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "shake": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

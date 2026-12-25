@@ -1,0 +1,5 @@
+Report links 110 verified including line targets
+Eight gate lines present. PLAN SHA-256 ae10840bfc3a4d7e71add53e33878c55bf542e33fe962e3d5b07c96ab38bb87b
+One byte retimed. Two original pytest failures, retimed pass, original assertion bytes, diff, TESTS and L41 verbatim
+42 ordinary transcript blocks verbatim, 21 reference blocks, 42 cutoff blocks, 4 F3 rows, 21 F4 rows and 21 F5 rows checked
+Recorded MP4 and source ticks 153, 154, 155, 162 and 199 checked

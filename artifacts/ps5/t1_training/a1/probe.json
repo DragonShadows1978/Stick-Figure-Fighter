@@ -1,0 +1,62 @@
+{
+  "mode": "probe",
+  "start_utc": "2026-12-14T22:28:54.398609+00:00",
+  "command": "python3 -u artifacts/ps5/tools/train_a1.py probe",
+  "inputs": {
+    "artifacts/ps5/tools/train_a1.py": "800d068b8f0a301dde3a3b40ed59aa8206193337166428accdf2f5331430b8ce",
+    "artifacts/ps5/t2_shipped_fixed.json": "851ee00b174616fd7adacefbcf6fa044771613c84ea69896ea2cd301479c76c0",
+    "artifacts/ps5/a1/REGISTRATION.md": "0eebe7ffc6732cdf3b78ece8bb0bf37fffa0f4053416da7dfe1b8be3a79bbe94",
+    "artifacts/ps5/REGISTRATION.md": "516233f529d564b3ea7a1fc68063c42bd999c969b751c9b7dddcf84ae5280b83",
+    "train_character_variety.py": "2b1916ffab5ad5b33cabe4c398f1c9e43548c7179c6e342fe3b942290a9f3b7b",
+    "game_engine.py": "37cac567fdfa6a1dda9a02d0c92ada075549b663c2c1530e5aadb7ab10f2fcf2",
+    "characters.py": "a2e702866cc20798bf207df4516c852c67f453bc9a1a8d2aef9d80b988a30e20",
+    "policy.py": "5cb15413798ec702b264e5fe41dacfd38948cfbf4c28a40b037bd845a0e11783",
+    "trainer.py": "eb4359503b1d693f063469e9ac371bcad4cfd0a1d9a7fc309c808276148fcc13",
+    "experience.py": "1c6732e4ab22d90b4383549553d09760d1f0e7d916a70b4f3d5fa6232ad7229d",
+    "evaluate.py": "dccfc7bb030f25dff83d3e183d8c6ea8c28cf6b352cf152e89eb395522c6b97a",
+    "tensor_gpu.py": "7dae1046bf1b66ee517d8afc7d9bf3e8757f74fa36f3082aeac027a17f705beb"
+  },
+  "seeds": {
+    "FLEX": 2026121400
+  },
+  "config": {
+    "clip_ratio": 0.2,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "learning_rate": 0.0003,
+    "batch_size": 64,
+    "epochs_per_update": 4,
+    "steps_per_rollout": 2048,
+    "games_per_iteration": 10
+  },
+  "device": "cpu",
+  "omp_num_threads": 4,
+  "torch_threads": 4,
+  "torch_version": "2.11.0+cu130",
+  "opponent": "evaluate.RandomPolicy",
+  "opponent_character": "FLEX",
+  "stage": "battlefield",
+  "stocks": 3,
+  "max_frames": 10800,
+  "rng": "Python, NumPy, CPU torch continuous per character",
+  "end_utc": "2026-12-14T22:29:48.440358+00:00",
+  "result": {
+    "character": "FLEX",
+    "seed": 2026121400,
+    "games": 10,
+    "wins": 1,
+    "updates": 1,
+    "frames": 107660,
+    "batch_wall_seconds": 50.682918563485146,
+    "setup_seconds": 3.284688400104642,
+    "seconds_per_game": 5.068291856348514,
+    "projected_seconds": 8109.266970157622,
+    "full_cap_seconds": 8134.8767673882885,
+    "budget_seconds": 10800,
+    "within_budget": true,
+    "saved": false
+  }
+}

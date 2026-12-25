@@ -1,0 +1,25 @@
+F2 PASS 42 of 42 heights {510.0: 42}
+20261213 probe misses 1868 first 152 hurtbox misses 1864 first 154 walkoffs 1 of 2
+20261214 probe misses 984 first 222 hurtbox misses 982 first 222 walkoffs 0 of 1
+20261215 probe misses 2306 first 212 hurtbox misses 2297 first 212 walkoffs 0 of 0
+20261216 probe misses 1979 first 226 hurtbox misses 1962 first 227 walkoffs 0 of 1
+20261217 probe misses 1260 first 542 hurtbox misses 1260 first 542 walkoffs 0 of 0
+20261218 probe misses 1848 first 496 hurtbox misses 1847 first 496 walkoffs 0 of 0
+20261219 probe misses 1482 first 234 hurtbox misses 1482 first 234 walkoffs 0 of 0
+20261220 probe misses 1940 first 338 hurtbox misses 1904 first 338 walkoffs 0 of 0
+20261221 probe misses 1868 first 274 hurtbox misses 1837 first 275 walkoffs 0 of 0
+20261222 probe misses 1954 first 495 hurtbox misses 1926 first 496 walkoffs 0 of 0
+20261223 probe misses 2495 first 311 hurtbox misses 2463 first 312 walkoffs 0 of 0
+20261224 probe misses 2777 first 263 hurtbox misses 2753 first 264 walkoffs 0 of 0
+20261225 probe misses 1576 first 453 hurtbox misses 1545 first 454 walkoffs 0 of 0
+20261226 probe misses 2379 first 709 hurtbox misses 2371 first 709 walkoffs 0 of 0
+20261227 probe misses 3371 first 167 hurtbox misses 3349 first 167 walkoffs 0 of 0
+20261228 probe misses 1673 first 183 hurtbox misses 1656 first 183 walkoffs 1 of 1
+20261229 probe misses 1947 first 245 hurtbox misses 1915 first 246 walkoffs 0 of 0
+20261230 probe misses 3767 first 343 hurtbox misses 3728 first 345 walkoffs 0 of 0
+20261231 probe misses 2166 first 520 hurtbox misses 2132 first 522 walkoffs 0 of 1
+20261232 probe misses 1639 first 171 hurtbox misses 1631 first 172 walkoffs 0 of 1
+20261233 probe misses 2989 first 413 hurtbox misses 2955 first 414 walkoffs 0 of 0
+F3 probe RED 44268 of 151200 {'misses': 44268, 'edge': 44268, 'height': 0, 'episodes': 450, 'air': 6067}
+F3 hurtbox RED 43859 of 151200 {'misses': 43859, 'edge': 43859, 'height': 0, 'episodes': 449, 'air': 6067}
+F5 walkoffs 2 of 7

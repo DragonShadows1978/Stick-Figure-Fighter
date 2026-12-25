@@ -350,7 +350,7 @@ class Theme:
                             y - math.sin(a) * r1, 3 * (1 - t) + 1, e.color, 1 - t)
         elif e.effect_type == EffectType.LANDING_DUST:
             for side in (-1, 1):
-                self.g.circle(x + side * (8 + 22 * t), y + 38 - 4 * t, 4 + 8 * t, (200, 200, 200), 0.5 * (1 - t))
+                self.g.circle(x + side * (8 + 22 * t), y - 2 - 4 * t, 4 + 8 * t, (200, 200, 200), 0.5 * (1 - t))
         elif e.effect_type == EffectType.REFLECTOR_HEX:
             self.g.ring(x, y, 20 + 40 * t, 3, e.color, 1 - t)
         elif e.effect_type == EffectType.FRAME_ADVANTAGE:

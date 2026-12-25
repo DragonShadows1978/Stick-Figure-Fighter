@@ -1,0 +1,2 @@
+rig api PROP,DEFAULT_POSE,solvePose,renderFigureSVG,lerpPose,sampleTrack moves 12
+{"pelvis":{"x":0,"y":0},"shoulderMid":{"x":11.221668996473937,"y":-46.66984192102621},"lShoulder":{"x":-16.002405457458018,"y":-53.215815502302675},"rShoulder":{"x":38.44574345040589,"y":-40.12386833974975},"lHip":{"x":-19.445767467094257,"y":-4.675695415197473},"rHip":{"x":19.445767467094257,"y":4.

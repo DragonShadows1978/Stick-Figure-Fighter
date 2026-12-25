@@ -51,6 +51,9 @@ class GameState:
                 color = fighter_colors[i]
             fighter = Fighter(player_id=i, stats=stats, spawn_pos=spawn_pos, color=color,
                               config=self.config)
+            # Matches start standing on the main platform; spawn points are only
+            # used as-is for the airborne respawn after a KO.
+            fighter.position.y = stage.main_platform.y - self.config.foot_offset
             self.fighters.append(fighter)
 
     def add_projectile(self, projectile: Projectile):

@@ -1,0 +1,190 @@
+{
+  "rule": "PS5_G W1 (gaitkit.w1): signed knee and elbow bend per drawn frame, violation < 0",
+  "sources": {
+    "ps5g_match": "artifacts/ps5_walk/final/readings.json",
+    "merged_match": "proposed/match/readings.json",
+    "current_2ac8a88_match": "current/match/readings.json",
+    "ps5g_reel": "artifacts/ps5_walk/final/reel/reel_readings.json",
+    "merged_reel": "proposed/reel/reel_readings.json"
+  },
+  "ps5g": {
+    "P1_RUSH": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 0,
+      "min_knee_deg": 1.3387664079976225,
+      "min_elbow_deg": 0.814030501854639,
+      "first": []
+    },
+    "P2_ZONE": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 0,
+      "min_knee_deg": 0.9523260809138637,
+      "min_elbow_deg": 0.8103213088310137,
+      "first": []
+    }
+  },
+  "merged": {
+    "P1_RUSH": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 0,
+      "min_knee_deg": 1.338766407997596,
+      "min_elbow_deg": 0.8703954441653058,
+      "first": []
+    },
+    "P2_ZONE": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 0,
+      "min_knee_deg": 1.4521186869655633,
+      "min_elbow_deg": 2.844557991136197,
+      "first": []
+    }
+  },
+  "current_2ac8a88": {
+    "P1_RUSH": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 64,
+      "min_knee_deg": -4.0448979591837455,
+      "min_elbow_deg": 1.3465250392500314,
+      "first": [
+        {
+          "tick": 30,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 171,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 190,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 803,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -3.2470395565631596,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 804,
+          "player": 0,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        }
+      ]
+    },
+    "P2_ZONE": {
+      "frames": 3600,
+      "checks": 14400,
+      "violations": 62,
+      "min_knee_deg": -4.0448979591837455,
+      "min_elbow_deg": 5.183086738836535,
+      "first": [
+        {
+          "tick": 8,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 31,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 54,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.044897959183722,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 143,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.0448979591837455,
+          "state": "ATTACKING",
+          "move": "kick"
+        },
+        {
+          "tick": 173,
+          "player": 1,
+          "joint": "rknee",
+          "deg": -4.0448979591837455,
+          "state": "ATTACKING",
+          "move": "kick"
+        }
+      ]
+    }
+  },
+  "ps5g_reel": {
+    "RUSH": {
+      "violations": 0,
+      "min_knee": 4.01483498841763,
+      "min_elbow": 2.440963100188202
+    },
+    "ZONE": {
+      "violations": 0,
+      "min_knee": 4.014834988417631,
+      "min_elbow": 2.4374387604685843
+    },
+    "GRAB": {
+      "violations": 0,
+      "min_knee": 4.014834988417726,
+      "min_elbow": 2.4359328642430738
+    },
+    "FLEX": {
+      "violations": 0,
+      "min_knee": 4.014834988417421,
+      "min_elbow": 2.422997417806585
+    }
+  },
+  "merged_reel": {
+    "RUSH": {
+      "violations": 0,
+      "min_knee": 4.01483498841763,
+      "min_elbow": 2.440963100188202
+    },
+    "ZONE": {
+      "violations": 0,
+      "min_knee": 4.014834988417631,
+      "min_elbow": 2.4374387604685843
+    },
+    "GRAB": {
+      "violations": 0,
+      "min_knee": 4.014834988417726,
+      "min_elbow": 2.4359328642430738
+    },
+    "FLEX": {
+      "violations": 0,
+      "min_knee": 4.014834988417421,
+      "min_elbow": 2.422997417806585
+    }
+  }
+}

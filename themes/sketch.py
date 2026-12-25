@@ -2127,7 +2127,7 @@ class SketchTheme(Theme):
             tilt = ((_h32(int(e.x), int(e.y)) % 100) / 100 - 0.5) * 0.5
             g.blit_xform(img, x, y, pop * k, angle=tilt, alpha=alpha)
         elif e.effect_type == EffectType.LANDING_DUST:
-            fy = y + 40
+            fy = y
             a = min(1.0, (1 - t) * 1.4)
             for side in (-1, 1):
                 spr = self.spr_puff[(side + 1) // 2]

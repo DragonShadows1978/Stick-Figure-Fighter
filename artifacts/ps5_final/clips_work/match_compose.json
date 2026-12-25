@@ -1,0 +1,88 @@
+{
+  "task": "match",
+  "paths": [
+    "match_seed20261213.mp4"
+  ],
+  "frames": [
+    3600
+  ],
+  "decoded_frames_hash_checked": 3600,
+  "labels": [
+    "Current",
+    "Proposed"
+  ],
+  "sides": {
+    "current": {
+      "side": "current",
+      "game": "/tmp/ps5i/current",
+      "task": "match",
+      "frames": 3600,
+      "actions": {
+        "seed": 20261213,
+        "fighters": [
+          "RUSH",
+          "ZONE"
+        ],
+        "weights": [
+          "checkpoints/char_variety/rush_policy.npz",
+          "checkpoints/char_variety/zone_policy.npz"
+        ],
+        "stage": "Battlefield",
+        "ticks": 3600,
+        "actions_sha256": "c882c0dc24e5657075388577c055b637ecdb5486b183e376ed81068fb1f6d972",
+        "states": {
+          "ATTACKING": 6521,
+          "IDLE": 313,
+          "HITSTUN": 102,
+          "FALLING": 110,
+          "JUMPING": 52,
+          "WALKING": 98,
+          "LANDING": 4
+        },
+        "rematches_after": [
+          1165,
+          2036,
+          3236
+        ],
+        "transport": "X11 :2",
+        "pose_source": "Animator"
+      },
+      "equal_to_side_match_record": 3600,
+      "intermediate": "/tmp/ps5i/current_match.mkv"
+    },
+    "proposed": {
+      "side": "proposed",
+      "game": "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2",
+      "task": "match",
+      "frames": 3600,
+      "actions": {
+        "seed": 20261213,
+        "fighters": [
+          "RUSH",
+          "ZONE"
+        ],
+        "weights": [
+          "checkpoints/char_variety/rush_policy.npz",
+          "checkpoints/char_variety/zone_policy.npz"
+        ],
+        "stage": "Battlefield",
+        "ticks": 3600,
+        "actions_sha256": "f8fbf100afb97f36b1b6b463a0654a0262ea88f5fbc19b5a0a0031c0b09be4a7",
+        "states": {
+          "ATTACKING": 6611,
+          "IDLE": 387,
+          "WALKING": 151,
+          "HITSTUN": 20,
+          "FALLING": 19,
+          "JUMPING": 9,
+          "LANDING": 3
+        },
+        "rematches_after": [],
+        "transport": "X11 :2",
+        "pose_source": "Gait"
+      },
+      "equal_to_side_match_record": 3600,
+      "intermediate": "/tmp/ps5i/proposed_match.mkv"
+    }
+  }
+}

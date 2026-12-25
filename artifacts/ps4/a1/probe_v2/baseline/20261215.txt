@@ -1,0 +1,3 @@
+fighter 0: grounded past an edge 803 ticks in 13 episodes; grounded off standing height 115 ticks (ticks 0-114)
+fighter 1: grounded past an edge 1300 ticks in 9 episodes; grounded off standing height 98 ticks (ticks 0-97)
+ticks 3600

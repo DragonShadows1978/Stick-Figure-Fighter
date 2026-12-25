@@ -1,0 +1,6147 @@
+{
+  "method": "PS1 baked pose diagnostic (no port)",
+  "node": "v24.21.0",
+  "moves": 12,
+  "samples_per_move": 72,
+  "joints": [
+    "pelvis",
+    "shoulderMid",
+    "lShoulder",
+    "rShoulder",
+    "lHip",
+    "rHip",
+    "neckEnd",
+    "headCenter",
+    "lElbow",
+    "lWrist",
+    "rElbow",
+    "rWrist",
+    "lKnee",
+    "lAnkle",
+    "lToe",
+    "rKnee",
+    "rAnkle",
+    "rToe"
+  ],
+  "samples": 864,
+  "within": 108,
+  "max_joint_error": 68.02701496517625,
+  "tolerance": 0.01,
+  "units": "rig",
+  "additional_draw_phases": 851,
+  "passed": false,
+  "by_move": {
+    "idle": {
+      "max_joint_error": 0.11818901321021578,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.006099095072083437,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.006211175095679252,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.004905268669277654,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.0061719532498738326,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.0061719532498738326,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.004905268669277654,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.006211175095679252,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.006099095072083437,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": true,
+          "max_joint_error": 0.021247498839937082,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": true,
+          "max_joint_error": 0.05636008839760924,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": true,
+          "max_joint_error": 0.08654328378138806,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": true,
+          "max_joint_error": 0.10547982248201318,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": true,
+          "max_joint_error": 0.11317645403063706,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": true,
+          "max_joint_error": 0.1096468273246029,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": true,
+          "max_joint_error": 0.09491208944878228,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": true,
+          "max_joint_error": 0.06901234165328668,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": true,
+          "max_joint_error": 0.032120821924444425,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": true,
+          "max_joint_error": 0.017798529240865096,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": true,
+          "max_joint_error": 0.05167862838982679,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": true,
+          "max_joint_error": 0.07478054370573128,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": true,
+          "max_joint_error": 0.08672716249324564,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": true,
+          "max_joint_error": 0.08751629189014451,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": true,
+          "max_joint_error": 0.07717833052216898,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": true,
+          "max_joint_error": 0.055756428826022345,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": true,
+          "max_joint_error": 0.02609477753622853,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": true,
+          "max_joint_error": 0.009670412312981968,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.2890625,
+          "loop": true,
+          "max_joint_error": 0.014879633693150854,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": true,
+          "max_joint_error": 0.0573283563037301,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": true,
+          "max_joint_error": 0.08869689161952124,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": true,
+          "max_joint_error": 0.1089736118359654,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": true,
+          "max_joint_error": 0.11818901321020925,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": true,
+          "max_joint_error": 0.11637333961323447,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": true,
+          "max_joint_error": 0.10355483104380221,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": true,
+          "max_joint_error": 0.07976049958607122,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": true,
+          "max_joint_error": 0.045024201951687846,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": true,
+          "max_joint_error": 0.011776615460638346,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": true,
+          "max_joint_error": 0.05047362082149788,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": true,
+          "max_joint_error": 0.08341613424189559,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": true,
+          "max_joint_error": 0.10537921528210567,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": true,
+          "max_joint_error": 0.11636006016635266,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": true,
+          "max_joint_error": 0.11636006016635266,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": true,
+          "max_joint_error": 0.10537921528210567,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": true,
+          "max_joint_error": 0.08341613424189559,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": true,
+          "max_joint_error": 0.05047362082149788,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": true,
+          "max_joint_error": 0.011776615460638346,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": true,
+          "max_joint_error": 0.045024201951687846,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": true,
+          "max_joint_error": 0.07976049958607122,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": true,
+          "max_joint_error": 0.1035548310438008,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": true,
+          "max_joint_error": 0.11637333961322653,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": true,
+          "max_joint_error": 0.11818901321021578,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": true,
+          "max_joint_error": 0.10897361183595233,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": true,
+          "max_joint_error": 0.08869689161952636,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": true,
+          "max_joint_error": 0.0573283563037301,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": true,
+          "max_joint_error": 0.014879633693161698,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": true,
+          "max_joint_error": 0.009670412312981968,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.7421875,
+          "loop": true,
+          "max_joint_error": 0.026094777536235327,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": true,
+          "max_joint_error": 0.055756428826022345,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": true,
+          "max_joint_error": 0.07717833052216898,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": true,
+          "max_joint_error": 0.08751629189013782,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": true,
+          "max_joint_error": 0.08672716249324564,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": true,
+          "max_joint_error": 0.07478054370573128,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": true,
+          "max_joint_error": 0.05167862838982679,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": true,
+          "max_joint_error": 0.017798529240865096,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": true,
+          "max_joint_error": 0.03212082192446521,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": true,
+          "max_joint_error": 0.06901234165330018,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": true,
+          "max_joint_error": 0.0949120894487933,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": true,
+          "max_joint_error": 0.10964682732462291,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": true,
+          "max_joint_error": 0.11317645403065035,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": true,
+          "max_joint_error": 0.10547982248201318,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": true,
+          "max_joint_error": 0.08654328378139871,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": true,
+          "max_joint_error": 0.05636008839762767,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": true,
+          "max_joint_error": 0.021247498839937082,
+          "joint": "rWrist",
+          "within": false
+        }
+      ]
+    },
+    "stance": {
+      "max_joint_error": 0.2626099199991671,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.005860938419864052,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.005857060921894829,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.005424049171235592,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006008769347102695,
+          "joint": "lShoulder",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.006008769347102695,
+          "joint": "lShoulder",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.005424049171235592,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005857060921894829,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.005860938419864052,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": true,
+          "max_joint_error": 0.058207510727869824,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": true,
+          "max_joint_error": 0.14648045890231176,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": true,
+          "max_joint_error": 0.21005964943009528,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": true,
+          "max_joint_error": 0.24877131121700785,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": true,
+          "max_joint_error": 0.26260991999916256,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": true,
+          "max_joint_error": 0.2515914985634819,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": true,
+          "max_joint_error": 0.21574161428051591,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": true,
+          "max_joint_error": 0.15509343707391432,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": true,
+          "max_joint_error": 0.06969176819007306,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": true,
+          "max_joint_error": 0.035636336159251956,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": true,
+          "max_joint_error": 0.1136435176515393,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": true,
+          "max_joint_error": 0.16678955099184786,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": true,
+          "max_joint_error": 0.19511842017569328,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": true,
+          "max_joint_error": 0.1986979181457539,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": true,
+          "max_joint_error": 0.17760510817960765,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": true,
+          "max_joint_error": 0.13193050398126038,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": true,
+          "max_joint_error": 0.06796665013004746,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": true,
+          "max_joint_error": 0.022956493672664984,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": true,
+          "max_joint_error": 0.02056177854127299,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": true,
+          "max_joint_error": 0.11550422474385168,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": true,
+          "max_joint_error": 0.18639681914718015,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": true,
+          "max_joint_error": 0.23271026889448876,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": true,
+          "max_joint_error": 0.25448547550742184,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": true,
+          "max_joint_error": 0.25177826276074394,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": true,
+          "max_joint_error": 0.2246428025461681,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": true,
+          "max_joint_error": 0.17312928057592186,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": true,
+          "max_joint_error": 0.09728660001515846,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": true,
+          "max_joint_error": 0.013151779374241264,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": true,
+          "max_joint_error": 0.11055527507438387,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": true,
+          "max_joint_error": 0.18368479697849713,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": true,
+          "max_joint_error": 0.23242999827858,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": true,
+          "max_joint_error": 0.256799791827356,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": true,
+          "max_joint_error": 0.256799791827356,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": true,
+          "max_joint_error": 0.23242999827858,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": true,
+          "max_joint_error": 0.18368479697849713,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": true,
+          "max_joint_error": 0.11055527507438387,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": true,
+          "max_joint_error": 0.013151779374241264,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": true,
+          "max_joint_error": 0.09728660001515846,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": true,
+          "max_joint_error": 0.17312928057592186,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": true,
+          "max_joint_error": 0.22464280254617816,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": true,
+          "max_joint_error": 0.25177826276074394,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": true,
+          "max_joint_error": 0.25448547550742184,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": true,
+          "max_joint_error": 0.23271026889448876,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": true,
+          "max_joint_error": 0.18639681914719047,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": true,
+          "max_joint_error": 0.11550422474385168,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": true,
+          "max_joint_error": 0.02056177854127299,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": true,
+          "max_joint_error": 0.022956493672660085,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": true,
+          "max_joint_error": 0.06796665013003653,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": true,
+          "max_joint_error": 0.1319305039812497,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": true,
+          "max_joint_error": 0.17760510817960296,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": true,
+          "max_joint_error": 0.19869791814573787,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": true,
+          "max_joint_error": 0.19511842017568257,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": true,
+          "max_joint_error": 0.1667895509918371,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": true,
+          "max_joint_error": 0.11364351765154852,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": true,
+          "max_joint_error": 0.035636336159250874,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": true,
+          "max_joint_error": 0.06969176819007306,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": true,
+          "max_joint_error": 0.15509343707392517,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": true,
+          "max_joint_error": 0.21574161428053137,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": true,
+          "max_joint_error": 0.2515914985634919,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": true,
+          "max_joint_error": 0.2626099199991671,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": true,
+          "max_joint_error": 0.24877131121703144,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": true,
+          "max_joint_error": 0.2100596494301162,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": true,
+          "max_joint_error": 0.14648045890231098,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": true,
+          "max_joint_error": 0.058207510727874855,
+          "joint": "lWrist",
+          "within": false
+        }
+      ]
+    },
+    "run": {
+      "max_joint_error": 7.948296417865572,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.006816342359559697,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.004462918283689503,
+          "joint": "lShoulder",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.00641414254933452,
+          "joint": "lToe",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006415527170083175,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.006737900837856245,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.006422753430999982,
+          "joint": "lAnkle",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005719829829331949,
+          "joint": "rAnkle",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.006816342359559697,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": true,
+          "max_joint_error": 1.1076223148835995,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": true,
+          "max_joint_error": 2.937299111422931,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": true,
+          "max_joint_error": 4.263271077024546,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": true,
+          "max_joint_error": 5.078465894898492,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": true,
+          "max_joint_error": 5.371328645989049,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": true,
+          "max_joint_error": 5.124776592650778,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": true,
+          "max_joint_error": 4.315605366003091,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": true,
+          "max_joint_error": 2.9143792068514913,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": true,
+          "max_joint_error": 1.0310570771421306,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": true,
+          "max_joint_error": 0.8076822869128659,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": true,
+          "max_joint_error": 2.702905973730038,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": true,
+          "max_joint_error": 4.030539394424748,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": true,
+          "max_joint_error": 4.76853556657601,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": true,
+          "max_joint_error": 4.899288618050448,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": true,
+          "max_joint_error": 4.409462010473113,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": true,
+          "max_joint_error": 3.291111309113958,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": true,
+          "max_joint_error": 1.698774618824454,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": true,
+          "max_joint_error": 0.9853017288592769,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": true,
+          "max_joint_error": 0.6341321169499716,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": true,
+          "max_joint_error": 3.0016857994948336,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": true,
+          "max_joint_error": 4.3946956299590445,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": true,
+          "max_joint_error": 4.844044930681202,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": true,
+          "max_joint_error": 4.387735105009514,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": true,
+          "max_joint_error": 3.0700738164563934,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": true,
+          "max_joint_error": 1.1555935417451535,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": true,
+          "max_joint_error": 0.06055805342791301,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": true,
+          "max_joint_error": 0.41181628718946234,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": true,
+          "max_joint_error": 0.24529268535709198,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": true,
+          "max_joint_error": 3.1859765531690467,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": true,
+          "max_joint_error": 5.29853520490438,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": true,
+          "max_joint_error": 6.605237388137989,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": true,
+          "max_joint_error": 7.121865461157772,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": true,
+          "max_joint_error": 6.884987499311171,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": true,
+          "max_joint_error": 6.068142709413432,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": true,
+          "max_joint_error": 4.691709495041854,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": true,
+          "max_joint_error": 2.7421509767304793,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": true,
+          "max_joint_error": 0.20276496679025016,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": true,
+          "max_joint_error": 0.2871652070916848,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": true,
+          "max_joint_error": 0.040858698216079715,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": true,
+          "max_joint_error": 0.8122033411607175,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": true,
+          "max_joint_error": 2.1477560434809604,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": true,
+          "max_joint_error": 3.0602965872311043,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": true,
+          "max_joint_error": 3.3695180534509412,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": true,
+          "max_joint_error": 3.0492661933087852,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": true,
+          "max_joint_error": 2.07760431953177,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": true,
+          "max_joint_error": 0.43699848450095413,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": true,
+          "max_joint_error": 1.5616451129879048,
+          "joint": "lAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": true,
+          "max_joint_error": 3.6201416556625534,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": true,
+          "max_joint_error": 5.893866907243727,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": true,
+          "max_joint_error": 7.3758642692935705,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": true,
+          "max_joint_error": 7.922825075858744,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": true,
+          "max_joint_error": 7.553510576621479,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": true,
+          "max_joint_error": 6.293225103485592,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": true,
+          "max_joint_error": 4.173944488304429,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": true,
+          "max_joint_error": 1.2356681563613,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": true,
+          "max_joint_error": 1.506292901437373,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": true,
+          "max_joint_error": 4.241710494332015,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": true,
+          "max_joint_error": 6.259501340304771,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": true,
+          "max_joint_error": 7.469533455832912,
+          "joint": "lAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": true,
+          "max_joint_error": 7.948296417865572,
+          "joint": "lAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": true,
+          "max_joint_error": 7.614572526119254,
+          "joint": "lAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": true,
+          "max_joint_error": 6.464191080145794,
+          "joint": "lAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": true,
+          "max_joint_error": 4.493846995808203,
+          "joint": "lAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": true,
+          "max_joint_error": 1.701409883902635,
+          "joint": "lAnkle",
+          "within": false
+        }
+      ]
+    },
+    "jump": {
+      "max_joint_error": 24.68839962315032,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.005069511006754812,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.005656873911495402,
+          "joint": "lToe",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.005250917845791646,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006769603010438825,
+          "joint": "lHip",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.006525107837236385,
+          "joint": "lToe",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.005791813362979231,
+          "joint": "rShoulder",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005336743210969432,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.0056223095023301365,
+          "joint": "lToe",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 1.2815905012648772,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 3.4221449082502606,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 4.996559030482092,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 5.996334609219743,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 6.408572385414455,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 6.215695142041394,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 5.395358517420575,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 3.9205605756919835,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 1.7599681142203516,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 0.911962141571982,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 3.4128406444637,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 5.315475664451914,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 6.57751564195768,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 7.168007422247056,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 7.060433145148774,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 6.232491979325774,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 4.6660593774013375,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 2.347339765312936,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 2.0183087830849464,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 10.983622899075414,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 17.959277804884408,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 22.522861208075327,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 24.68839962315032,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 24.45330368532283,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 21.793599111161353,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 16.676246412300284,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 9.08814288556318,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.7779049369047256,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 10.280104469513876,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 17.210421656538454,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 21.635683248663824,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 23.654318707175122,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 23.355958573425127,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 20.798853417013383,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 16.00422610357184,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 9.017067355706184,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.6352226427926742,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 4.338475342445975,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 7.978319151125973,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 10.509293002030553,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 11.893008325070609,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 12.086413529621938,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 11.044851207414123,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 8.727658924673205,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 5.106234172750913,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.7891104862393595,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 4.1151077097046365,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 8.221088839934499,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 11.050737642715902,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 12.608672999347602,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 12.908865897586121,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 11.96785329233912,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 9.800376455254021,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 6.417443706554035,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 1.8320753454270755,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.4326190545987905,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 0.7844830757590834,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 0.7468065295285408,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 0.3226637667878897,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 0.4492394814950463,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 1.0203336282655548,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 1.2059177950278241,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 1.0093963046307215,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 0.4329823793813511,
+          "joint": "rWrist",
+          "within": false
+        }
+      ]
+    },
+    "jab": {
+      "max_joint_error": 8.551481456504478,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.006844225728096842,
+          "joint": "lHip",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.005901087936213769,
+          "joint": "lShoulder",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.0062324263977027216,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.005942098573643658,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.006096018762659,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.006297968563563631,
+          "joint": "rShoulder",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 0.7811196518085488,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 2.042933994208949,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 2.933047700674491,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 3.45600975488658,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 3.618806382886771,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 3.430804721393206,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 2.9038572709282504,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 2.052556685314552,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 0.8946297826377293,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 0.4454159740694503,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 1.6115917320216744,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 2.4260351146134984,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 2.9072415632363144,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 3.075012396213095,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 2.946715781402103,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 2.5369724008373464,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 1.8575302003814635,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 0.9173198328323282,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 0.7623069728069563,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 4.114575849629481,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 6.606132928854614,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 8.072487473395698,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 8.551481456504478,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 8.110367008839399,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 6.850728447925797,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 4.913882158207757,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 2.4829786845188417,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.1880943917062129,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 2.340345630337579,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 3.649758377894335,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 4.333044046824798,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 4.5448343483767095,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 4.368450273133897,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 3.8246628290067206,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 2.89352957649602,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 1.5598678322745485,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.10497172973198354,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 0.7883273994041194,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 1.3913337613845143,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 1.7422298976783028,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 1.8436478775981644,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 1.6990257516217402,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 1.3126620337286201,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 0.7114990839117619,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 0.24049702288392907,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.013396772648382687,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 0.3933052374833904,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 0.8033477090358258,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 1.1000824020286109,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 1.2790712376443187,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 1.3725738359172226,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 1.4576280746520853,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 1.3951902623241463,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 1.0346479501956707,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 0.3403087166217191,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.05908409985895721,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 0.49814364077458434,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 1.3409643017128532,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 2.2416303554422283,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 2.724337127119871,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 2.799914157194079,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 2.480391305909424,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 1.774653200243678,
+          "joint": "lElbow",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 0.6885108035488599,
+          "joint": "lElbow",
+          "within": false
+        }
+      ]
+    },
+    "hook": {
+      "max_joint_error": 15.677603648031138,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.005978555249462759,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.005773100697983414,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.006204699108468891,
+          "joint": "lShoulder",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006003108197800936,
+          "joint": "lKnee",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.005913923007180549,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.006257339450276337,
+          "joint": "lShoulder",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.0052302987809453175,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.005978555249462759,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 1.0452556507579072,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 2.800761197283532,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 4.089874371670315,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 4.899825379484432,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 5.211499415153872,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 4.999235036662746,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 4.231260353601646,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 2.870821351988326,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 1.021457039982281,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 0.9877256274341208,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 3.409769146263869,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 5.276779914669601,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 6.563839490592601,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 7.253039735818999,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 7.331883869964074,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 6.792279352214133,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 5.533212691039866,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 2.9758052170146305,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 1.2047912639279235,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 5.827803258415732,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 8.843126161926556,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 10.334620588879936,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 10.439228950078421,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 9.789441673793684,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 8.238416939007124,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 5.405268924211586,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 2.1157805506148257,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.4415336889502766,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 6.020990133828735,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 10.482249587694637,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 13.668747194692825,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 15.441356306420557,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 15.677603648031138,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 14.272064810876063,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 11.139710442027676,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 6.273635878112936,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.44486121508995535,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 1.782210028930774,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 3.121837389804965,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 3.877139473372518,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 4.067458897937469,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 3.7158274567752576,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 2.8476740828195126,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 1.5360409754320579,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 0.5247840732364006,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.043313602014704806,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 0.8144728570022174,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 1.4139827934245557,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 1.6097587473207238,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 1.4855196365227659,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 1.3781487645408024,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 1.9759912482420716,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 2.4072252821324427,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 1.977424188568692,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 0.6659258221392793,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.13685551685201242,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 1.0903062375657455,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 3.0192907990771194,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 5.219752738433822,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 6.55310408613629,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 6.941245763808221,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 6.318381191173142,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 4.627622042074728,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 1.8273385794974444,
+          "joint": "rElbow",
+          "within": false
+        }
+      ]
+    },
+    "uppercut": {
+      "max_joint_error": 63.01042409082169,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.0049196765264701,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.006077789223211921,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.005684381961196856,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.005089539843723978,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.00542999683078412,
+          "joint": "lToe",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.005833138128883331,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005579426485675432,
+          "joint": "rAnkle",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 0.8547156042452044,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 2.263013518244776,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 3.28545147226577,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 3.9196800377429684,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 4.16221449456135,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 4.008240298106384,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 3.451885465928541,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 2.486975529057444,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 1.1082906434904696,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 0.5577397772229686,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 2.0754914914816585,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 3.190847379626343,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 3.8958105336041577,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 4.1900878956215,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 4.075738390207205,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 3.5561454810589552,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 2.635266541753302,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 1.3171808689458788,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 1.409352648893728,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 7.793282772556009,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 12.964860917023174,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 16.572618272825217,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 18.58405953978532,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 18.936433230725406,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 17.50729573550919,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 14.067872522702935,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 8.205652956890255,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 1.749148520465274,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 25.54750786497177,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 43.05954111837972,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 49.60230063994653,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 46.44313215234863,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 36.805125763345764,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 24.464451646710007,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 13.835866662206737,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 8.266533504287853,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.6233818023227491,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 9.953410724273208,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 16.571514341045166,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 20.285810909494266,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 22.02731178378657,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 21.813698493474288,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 19.660416063176314,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 15.587633101820684,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 9.635601282005267,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 1.8877102097496206,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 4.928958712278763,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 10.409484853968562,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 13.869339388285468,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 15.468165928847833,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 15.356064324986123,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 13.656565981181773,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 10.46461880501522,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 5.889934194168757,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 1.8040028600488751,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 7.112314454586689,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 20.28219379557024,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 36.81061443655112,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 53.387678025102076,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 63.01042409082169,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 58.43803334305452,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 44.015151409404496,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 25.722555859141934,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 7.870846242173219,
+          "joint": "rWrist",
+          "within": false
+        }
+      ]
+    },
+    "kick": {
+      "max_joint_error": 14.996781536708266,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.006941272412149925,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.00526675214795333,
+          "joint": "lAnkle",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006160540880098661,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.005711956420291801,
+          "joint": "lAnkle",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.006460935894824776,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.006093318299836318,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 1.6646165843510443,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 4.4091783069091335,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 6.346888419861656,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 7.478154956825565,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 7.804844934629668,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 7.330477695545521,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 6.061142078349116,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 4.00711766115394,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 1.3812568348545957,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 1.1217221697839177,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 3.871863886680877,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 5.997052457732829,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 7.379349582289474,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 7.948536244164299,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 7.7821491957514946,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 6.8382391812010335,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 5.7033965641682425,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 2.783228432853959,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 0.9027731071436298,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 4.637725970818594,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 7.544036621639381,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 9.530928445594732,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 10.483757623125515,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 10.265220522115559,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 8.723876136527878,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 5.710208762274811,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 2.202055136920916,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.45704767904786625,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 6.126077451723865,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 10.46514023434877,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 13.407808956267727,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 14.922574179684483,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 14.996781536708266,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 13.625213733948486,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 10.803701134227397,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 6.511952998722944,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.4971739265259163,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 5.697774201638828,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 10.078511677293944,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 12.628347090206443,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 13.35278630579679,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 12.273742454302068,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 9.437352911466345,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 5.082070061932946,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 1.7169090970608227,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.12334016103804071,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 4.022029366342031,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 7.63141978835398,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 9.616203176101202,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 10.044354258066404,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 8.97360660996715,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 6.60608037063435,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 4.421996739198724,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 2.5163825771468606,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 0.8000579322487458,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.15468620378528602,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 1.2892748960582159,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 3.5341391626515466,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 6.0244701217395775,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 7.447793467919305,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 7.766729167063525,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 6.964065880884675,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 5.028754612387649,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 1.9547123170841014,
+          "joint": "lWrist",
+          "within": false
+        }
+      ]
+    },
+    "roundhouse": {
+      "max_joint_error": 16.105404385786926,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.00553183958080483,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.006680740730665909,
+          "joint": "lAnkle",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.005193600170537322,
+          "joint": "lToe",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.0050863400422194996,
+          "joint": "rElbow",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.005929116215193973,
+          "joint": "lKnee",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005723595423125826,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 2.4301906221105436,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 6.425708838417372,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 9.26199380343708,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 10.960809008349994,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 11.5433589560372,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 11.010393300576581,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 9.320809527541346,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 6.369201790593287,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 2.289944756050864,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 1.9372289375241178,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 6.624747395465231,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 10.145360016677675,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 12.361043562372563,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 13.144561631822299,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 12.383321691445545,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 9.985665319168803,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 6.161905786737538,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 2.523600292428035,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 0.9436009230207115,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 4.855834882775931,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 7.884501511618123,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 9.939135378840248,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 10.91002641940745,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 10.667162577606756,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 9.063364167277815,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 5.942235755684238,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 2.30165942090565,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.4758066911195237,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 6.446498786845621,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 11.073339137059277,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 14.263952033703585,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 15.955895105475122,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 16.105404385786926,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 14.679763655222404,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 11.65368089424361,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 6.999042874871401,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.5376285627087367,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 5.750230061070054,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 10.096613995320247,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 12.559419388204956,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 13.183973042237108,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 12.033467145574896,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 9.192120953782158,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 4.922344079088411,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 1.657130818042586,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.12027060170398493,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 3.9496559021515543,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 7.52262238328139,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 9.531402515524022,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 10.041393800402155,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 9.108790406811362,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 6.909502208978432,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 4.9526808467700585,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 2.985851638724414,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 0.8307404137695954,
+          "joint": "rToe",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.18358105791750542,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 1.4141477342051374,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 3.7608315373236607,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 6.272155552854377,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 7.645463518849722,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 7.906092973113691,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 7.058531763625491,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 5.089219022676532,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 1.980526902507172,
+          "joint": "rWrist",
+          "within": false
+        }
+      ]
+    },
+    "block": {
+      "max_joint_error": 6.797531683458401,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.006281743982697381,
+          "joint": "rElbow",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.006232402532717394,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.00580218566600384,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006737870264330835,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.006737870264330835,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.00580218566600384,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.006232402532712958,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 1.2368511745845459,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 3.2521286429395495,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 4.667821308980714,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 5.492593736811363,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 5.739950988947226,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 5.428095956830635,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 4.58037114941282,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 3.226250030928903,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 1.402830386108314,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 0.6840872515452102,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 2.472888090478832,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 3.6932933246418593,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 4.386878725087415,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 4.597710521084852,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 4.365623977075487,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 3.7250477134157927,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 2.7043484425574102,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 1.3256589910173173,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 0.06704424192391872,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 0.14554544406569375,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 0.12643408279450363,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 0.10732884428673857,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 0.0882305123104126,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 0.06914073243073349,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 0.050063653155449195,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 0.03207621294806998,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 0.01749786631571206,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.007562202277960758,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 0.007562202277957445,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.007562202277960758,
+          "joint": "rWrist",
+          "within": true
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 0.01749786631571206,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 0.03207621294806998,
+          "joint": "rElbow",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 0.050063653155449195,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 0.06914073243073006,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 0.0882305123104126,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 0.10732884428673857,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 0.1264340827944863,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 0.14554544406569025,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.06704424192391531,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 1.3256589910173058,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 2.704348442557412,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 3.7250477134157864,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 4.365623977075487,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 4.597710521084851,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 4.3868787250874135,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 3.693293324641842,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 2.4728880904788277,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 0.6840872515452102,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 1.513717301306121,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 3.535939461868473,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 5.114380097505075,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 6.2058109697252535,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 6.775815126158138,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 6.797531683458401,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 6.251297920009187,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 5.126561760658286,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 3.434776518830305,
+          "joint": "lWrist",
+          "within": false
+        }
+      ]
+    },
+    "hit": {
+      "max_joint_error": 20.490263521341337,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.005143851297102205,
+          "joint": "rElbow",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.006381217340798728,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.005265995532904126,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006838611623358865,
+          "joint": "lHip",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.005145365381108214,
+          "joint": "shoulderMid",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.00628260192713211,
+          "joint": "lKnee",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005051357532452646,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.00593087196467465,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 5.08017410850258,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 13.137720693983235,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 18.292418319082525,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 20.490263521341337,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 19.70378548877521,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 15.947028955639277,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 9.336245793454912,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 3.3964650910885044,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 0.41590200579952746,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 2.6350343639399956,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 8.103866855543425,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 10.798033198671428,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 10.767590286903882,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 8.718122492503609,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 6.662654173960872,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 4.730879042294933,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 2.9233960878103233,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 1.2394090845621921,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 0.07454114514112055,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 0.29884505423969504,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 0.32032999029646725,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 0.13448312649675967,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 0.26179192353900343,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 0.6239276003270058,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 0.7785272709990763,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 0.720910106013284,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 0.447127440138947,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.12355308136918826,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 1.7602557852684408,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 3.1868782899333,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 4.411344901238995,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 5.4437574334958985,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 6.197865837395543,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 6.091399350506011,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 5.039507516091446,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 3.0719637502730057,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.2337838718285302,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 1.8612330868414015,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 2.910009878064612,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 3.052428351693772,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 2.4882739401043525,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 1.074696132206061,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 0.5476378689845695,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 1.355231015437855,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 1.2957250049356532,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.3276305456706262,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 1.828927910137974,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 3.3575804205569195,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 3.9724484248912577,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 3.6635577060046964,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 2.9128987756694547,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 1.6349778167363103,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 1.358180418558369,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 1.5714397776421114,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 0.6278491500826654,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.24363411323828787,
+          "joint": "headCenter",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 1.458239062215191,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 3.983839743836924,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 6.775868609595092,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 8.360037261722374,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 8.701753531598754,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 7.789108041046958,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 5.6160716754860065,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 3.15998608332923,
+          "joint": "headCenter",
+          "within": false
+        }
+      ]
+    },
+    "ko": {
+      "max_joint_error": 68.02701496517625,
+      "samples": [
+        {
+          "u": 0,
+          "loop": false,
+          "max_joint_error": 0.00609263366232033,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 0.14285714285714285,
+          "loop": false,
+          "max_joint_error": 0.005327413047186633,
+          "joint": "lWrist",
+          "within": true
+        },
+        {
+          "u": 0.2857142857142857,
+          "loop": false,
+          "max_joint_error": 0.006139939607040105,
+          "joint": "rElbow",
+          "within": true
+        },
+        {
+          "u": 0.42857142857142855,
+          "loop": false,
+          "max_joint_error": 0.006243355258144845,
+          "joint": "neckEnd",
+          "within": true
+        },
+        {
+          "u": 0.5714285714285714,
+          "loop": false,
+          "max_joint_error": 0.005970970814892151,
+          "joint": "lElbow",
+          "within": true
+        },
+        {
+          "u": 0.7142857142857143,
+          "loop": false,
+          "max_joint_error": 0.006307383603170951,
+          "joint": "rKnee",
+          "within": true
+        },
+        {
+          "u": 0.8571428571428571,
+          "loop": false,
+          "max_joint_error": 0.005796041645084694,
+          "joint": "headCenter",
+          "within": true
+        },
+        {
+          "u": 1,
+          "loop": false,
+          "max_joint_error": 0.006318168729561815,
+          "joint": "rToe",
+          "within": true
+        },
+        {
+          "u": 0.0078125,
+          "loop": false,
+          "max_joint_error": 6.431268784953255,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0234375,
+          "loop": false,
+          "max_joint_error": 21.872711216422324,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0390625,
+          "loop": false,
+          "max_joint_error": 38.985333875538224,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0546875,
+          "loop": false,
+          "max_joint_error": 54.91565896882171,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0703125,
+          "loop": false,
+          "max_joint_error": 65.99335582796625,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.0859375,
+          "loop": false,
+          "max_joint_error": 68.02701496517625,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1015625,
+          "loop": false,
+          "max_joint_error": 57.25443727904013,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1171875,
+          "loop": false,
+          "max_joint_error": 36.580011332849445,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1328125,
+          "loop": false,
+          "max_joint_error": 13.722899521091128,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.1484375,
+          "loop": false,
+          "max_joint_error": 4.1065922209083165,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1640625,
+          "loop": false,
+          "max_joint_error": 13.022909780591828,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1796875,
+          "loop": false,
+          "max_joint_error": 17.564370267040182,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.1953125,
+          "loop": false,
+          "max_joint_error": 17.278839731312654,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2109375,
+          "loop": false,
+          "max_joint_error": 13.311341034725324,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2265625,
+          "loop": false,
+          "max_joint_error": 9.567388591801421,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2421875,
+          "loop": false,
+          "max_joint_error": 6.314876745601493,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2578125,
+          "loop": false,
+          "max_joint_error": 3.571927712196866,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.2734375,
+          "loop": false,
+          "max_joint_error": 1.361235932515037,
+          "joint": "lWrist",
+          "within": false
+        },
+        {
+          "u": 0.2890625,
+          "loop": false,
+          "max_joint_error": 0.41369284648767707,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3046875,
+          "loop": false,
+          "max_joint_error": 1.978851390446214,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3203125,
+          "loop": false,
+          "max_joint_error": 2.9694392312925704,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3359375,
+          "loop": false,
+          "max_joint_error": 3.3634901957192658,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3515625,
+          "loop": false,
+          "max_joint_error": 3.1372042433238008,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3671875,
+          "loop": false,
+          "max_joint_error": 2.2653584575836896,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3828125,
+          "loop": false,
+          "max_joint_error": 0.8837618570165847,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.3984375,
+          "loop": false,
+          "max_joint_error": 0.04239930856192188,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4140625,
+          "loop": false,
+          "max_joint_error": 0.327181266354752,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4296875,
+          "loop": false,
+          "max_joint_error": 0.20524580642101067,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4453125,
+          "loop": false,
+          "max_joint_error": 2.758771656293174,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4609375,
+          "loop": false,
+          "max_joint_error": 4.66088844365023,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4765625,
+          "loop": false,
+          "max_joint_error": 5.89846329111975,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.4921875,
+          "loop": false,
+          "max_joint_error": 6.461358205783995,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5078125,
+          "loop": false,
+          "max_joint_error": 6.341818058496948,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5234375,
+          "loop": false,
+          "max_joint_error": 5.534080712060158,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5390625,
+          "loop": false,
+          "max_joint_error": 4.034238361323063,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5546875,
+          "loop": false,
+          "max_joint_error": 1.9020534972114445,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5703125,
+          "loop": false,
+          "max_joint_error": 0.1065847951486526,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.5859375,
+          "loop": false,
+          "max_joint_error": 2.5720171292330853,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6015625,
+          "loop": false,
+          "max_joint_error": 4.697377550573244,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6171875,
+          "loop": false,
+          "max_joint_error": 6.143274667915059,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6328125,
+          "loop": false,
+          "max_joint_error": 6.902857983899119,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6484375,
+          "loop": false,
+          "max_joint_error": 6.96813514075007,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6640625,
+          "loop": false,
+          "max_joint_error": 6.330197671579953,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6796875,
+          "loop": false,
+          "max_joint_error": 4.9796680178214885,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.6953125,
+          "loop": false,
+          "max_joint_error": 2.907372166302013,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7109375,
+          "loop": false,
+          "max_joint_error": 0.45444304016291537,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7265625,
+          "loop": false,
+          "max_joint_error": 2.332617494231211,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7421875,
+          "loop": false,
+          "max_joint_error": 4.6802605910437185,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7578125,
+          "loop": false,
+          "max_joint_error": 6.317588492440818,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7734375,
+          "loop": false,
+          "max_joint_error": 7.239609508419317,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.7890625,
+          "loop": false,
+          "max_joint_error": 7.443009993418754,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8046875,
+          "loop": false,
+          "max_joint_error": 6.925524015039252,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8203125,
+          "loop": false,
+          "max_joint_error": 5.685542010651634,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8359375,
+          "loop": false,
+          "max_joint_error": 3.7219606765440907,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8515625,
+          "loop": false,
+          "max_joint_error": 1.0394686381599054,
+          "joint": "rWrist",
+          "within": false
+        },
+        {
+          "u": 0.8671875,
+          "loop": false,
+          "max_joint_error": 0.5970683948550325,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.8828125,
+          "loop": false,
+          "max_joint_error": 1.075376003008594,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.8984375,
+          "loop": false,
+          "max_joint_error": 1.0200677165446985,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9140625,
+          "loop": false,
+          "max_joint_error": 0.4409166124479679,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9296875,
+          "loop": false,
+          "max_joint_error": 0.6012397729683292,
+          "joint": "rAnkle",
+          "within": false
+        },
+        {
+          "u": 0.9453125,
+          "loop": false,
+          "max_joint_error": 1.3682488945309716,
+          "joint": "lToe",
+          "within": false
+        },
+        {
+          "u": 0.9609375,
+          "loop": false,
+          "max_joint_error": 1.6224424121928478,
+          "joint": "lToe",
+          "within": false
+        },
+        {
+          "u": 0.9765625,
+          "loop": false,
+          "max_joint_error": 1.3602858631421626,
+          "joint": "lToe",
+          "within": false
+        },
+        {
+          "u": 0.9921875,
+          "loop": false,
+          "max_joint_error": 0.5815162081706937,
+          "joint": "lToe",
+          "within": false
+        }
+      ]
+    }
+  },
+  "reference_sha256": {
+    "animations.js": "00a91f16bdfad751990799eda3b5d5ad533091ee77310c9c7ee67eb6b98c7697",
+    "rig.js": "e802c6a2d6a8843e5de4cc09d52b0a870382f6236046eb84233662a3e49ef7e6"
+  }
+}

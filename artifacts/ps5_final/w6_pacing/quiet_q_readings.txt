@@ -1,0 +1,15 @@
+proposed_q1 start 2026-12-16 02:00:12 load 2.84 3.76 4.61
+D3 PASS {'frames': 3600, 'p50_ms': 16.666073, 'p99_ms': 18.556100719999975, 'over_33_3_ms': 1, 'share_over_33_3_ms': 0.0002777777777777778, 'elapsed_s': 60.126705099, 'passed': True}
+CPU user=22.05 sys=3.81 wall=61.34
+control_q1 start 2026-12-16 02:01:13 load 3.19 3.74 4.55
+D3 PASS {'frames': 3600, 'p50_ms': 16.6645995, 'p99_ms': 18.937469849999975, 'over_33_3_ms': 6, 'share_over_33_3_ms': 0.0016666666666666668, 'elapsed_s': 60.82912313, 'passed': True}
+CPU user=20.90 sys=3.90 wall=64.23
+control_q2 start 2026-12-16 02:02:17 load 6.03 4.41 4.72
+D3 PASS {'frames': 3600, 'p50_ms': 16.6623345, 'p99_ms': 17.550456589999996, 'over_33_3_ms': 1, 'share_over_33_3_ms': 0.0002777777777777778, 'elapsed_s': 60.044916111, 'passed': True}
+CPU user=20.10 sys=3.74 wall=79.78
+proposed_q2 start 2026-12-16 02:03:37 load 11.05 6.24 5.33
+D3 PASS {'frames': 3600, 'p50_ms': 16.664804, 'p99_ms': 19.802938579999957, 'over_33_3_ms': 3, 'share_over_33_3_ms': 0.0008333333333333334, 'elapsed_s': 60.276569148, 'passed': True}
+CPU user=21.27 sys=3.92 wall=91.56
+end 2026-12-16 02:05:09 load 6.35 6.02 5.35
+
+[exited with code 0]

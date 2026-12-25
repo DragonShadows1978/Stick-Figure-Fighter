@@ -1,0 +1,8 @@
+Suite Counter({'pass': 127, 'RuntimeError: Cannot open display: :99': 9, "AssertionError: assert {'flash', 'kn...ile', 'spark'} == {'dodge', 'fl...ile', 'spark'}\n  \n  Extra items in the right set:\n  'dodge'\n  Use -v to get more diff": 1}) retained 95 of 96, added Counter({'pass': 32})
+Traceback (most recent call last):
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2/artifacts/ps4/tools/audit.py", line 105, in <module>
+    tests(arm)
+  File "/home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps2/artifacts/ps4/tools/audit.py", line 85, in tests
+    assert len(retained) == 96 and set(old) <= set(new)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

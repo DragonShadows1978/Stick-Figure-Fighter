@@ -1,0 +1,19 @@
+PS5_G_A2 sha256 receipts (sha256sum; 2026-12-14)
+
+before (untouched worktree, 616d4b5):
+088a25db007afa19da84f9de3e0a9ddf693b2baf3f75c90a74a3a856f512cab9  fighter_gait.py
+c4d7238f3bf74af4bf74ab133ac7ac6b294ff6567850bbfc86bad7f6f86f295a  gait_tuning.py
+95240c4cb1f21a590f54031d9b50f4311ad4f34d89f83d3dcadb0a7668efec5b  tests/test_ps5_walk.py
+
+after:
+0ebad345724ba1978e6090d130b98e35d5ad8d9698d9cf241bd9b08bf38a86ca  fighter_gait.py
+c4d7238f3bf74af4bf74ab133ac7ac6b294ff6567850bbfc86bad7f6f86f295a  gait_tuning.py   (unchanged)
+b7a6f77a6b7837d1a2308eccffb30f8191829d00705229c5b3eab517d8ab261b  tests/test_ps5_walk.py
+
+fighter_gait.py AST dump sha256 (tools/ast_hash.py):
+  gates ran on 7f71abf9... (AST c43390b85a77c74c837a5e6bdd16769a457df788f7a3fddea582b4a382e20af6)
+  final  0ebad345... adds only the two-line prior-art comment (AST c43390b85a77c74c837a5e6bdd16769a457df788f7a3fddea582b4a382e20af6, identical)
+
+PLAN and RULING (start and end, equal to artifacts/ps5_final/plan_ruling_end.sha256):
+8b0f1bcbb450471668c405064dcf93b1f544ed322657773879d9187e9aebace9  docs/PLAN_PS5_WALK.md
+ab8d482247516f6a387ff14fad50284614a40a098f2eb9bb35059ec35067526f  docs/PLAN_PS5_RULING_T3.md

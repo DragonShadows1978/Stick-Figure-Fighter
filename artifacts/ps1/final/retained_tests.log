@@ -1,0 +1,355 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /usr/bin/python3
+rootdir: /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1
+plugins: anyio-4.13.0
+collecting ... collected 71 items
+
+tests/test_adversarial_properties.py::test_extreme_positions PASSED      [  1%]
+tests/test_adversarial_properties.py::test_extreme_velocities PASSED     [  2%]
+tests/test_adversarial_properties.py::test_extreme_damage PASSED         [  4%]
+tests/test_adversarial_properties.py::test_rapid_state_changes PASSED    [  5%]
+tests/test_adversarial_properties.py::test_simultaneous_attacks PASSED   [  7%]
+tests/test_adversarial_properties.py::test_stock_edge_cases PASSED       [  8%]
+tests/test_adversarial_properties.py::test_character_combos PASSED       [  9%]
+tests/test_adversarial_properties.py::test_long_match PASSED             [ 11%]
+tests/test_adversarial_properties.py::test_projectile_stress PASSED      [ 12%]
+tests/test_adversarial_properties.py::test_menu_edge_cases PASSED        [ 14%]
+tests/test_cycle13_adversarial.py::test_frame_advantage_edge_cases PASSED [ 15%]
+tests/test_cycle13_adversarial.py::test_hit_spark_color_edge_cases PASSED [ 16%]
+tests/test_cycle13_adversarial.py::test_gamepad_rumble_edge_cases PASSED [ 18%]
+tests/test_cycle13_adversarial.py::test_crowd_sounds_edge_cases PASSED   [ 19%]
+tests/test_cycle13_adversarial.py::test_training_mode_integration_edge_cases PASSED [ 21%]
+tests/test_cycle20_final.py::test_game_engine PASSED                     [ 22%]
+tests/test_cycle20_final.py::test_characters PASSED                      [ 23%]
+tests/test_cycle20_final.py::test_menu_system PASSED                     [ 25%]
+tests/test_cycle20_final.py::test_audio_system PASSED                    [ 26%]
+tests/test_cycle20_final.py::test_training_mode PASSED                   [ 28%]
+tests/test_cycle20_final.py::test_replay_system PASSED                   [ 29%]
+tests/test_cycle20_final.py::test_visual_effects PASSED                  [ 30%]
+tests/test_cycle20_final.py::test_settings_persistence PASSED            [ 32%]
+tests/test_cycle20_final.py::test_gamepad_support PASSED                 [ 33%]
+tests/test_cycle20_final.py::test_stage_features PASSED                  [ 35%]
+tests/test_cycle20_final.py::test_cycle19_stock_icons PASSED             [ 36%]
+tests/test_cycle20_final.py::test_cycle19_pause_menu PASSED              [ 38%]
+tests/test_cycle20_final.py::test_combat_system PASSED                   [ 39%]
+tests/test_cycle20_final.py::test_defensive_mechanics PASSED             [ 40%]
+tests/test_cycle20_final.py::test_projectile_system PASSED               [ 42%]
+tests/test_cycle20_final.py::test_ml_interface PASSED                    [ 43%]
+tests/test_cycle20_final.py::test_input_system PASSED                    [ 45%]
+tests/test_cycle20_final.py::test_combo_counter PASSED                   [ 46%]
+tests/test_ps1.py::test_all_exported_poses_have_soles_eyes_and_connected_inbetweens PASSED [ 47%]
+tests/test_ps1.py::test_run_interpolates_between_keys_and_across_loop_boundary PASSED [ 49%]
+tests/test_ps1.py::test_move_selection_uses_live_attack_keys PASSED      [ 50%]
+tests/test_ps1.py::test_takeoff_apex_and_landing_follow_real_platform_crossings PASSED [ 52%]
+tests/test_ps1.py::test_passthrough_while_holding_down PASSED            [ 53%]
+tests/test_ps1.py::test_cairo_premultiplication_and_clipped_source_over PASSED [ 54%]
+tests/test_ps1.py::test_both_arenas_move_the_scenery_and_hold_the_platforms PASSED [ 56%]
+tests/test_ps1.py::test_keymap_reads_high_bits_after_nul_bytes PASSED    [ 57%]
+tests/test_ps1.py::test_one_composed_present_and_one_poll_per_tick_including_countdown PASSED [ 59%]
+tests/test_ps1.py::test_hit_flash_dodge_and_projectile_paths PASSED      [ 60%]
+tests/test_ps1.py::test_procedural_flag_renders_without_the_vector_cache PASSED [ 61%]
+tests/test_ps1.py::test_interpoll_tap_acts_once_and_late_events_do_not_extend_a_press PASSED [ 63%]
+tests/test_ps1.py::test_defensive_effects_render_on_real_special_moves PASSED [ 64%]
+tests/test_ps1.py::test_landing_dust_lifetime_and_contact PASSED         [ 66%]
+tests/test_ps1.py::test_mirror_markers_add_identity_without_changing_palette PASSED [ 67%]
+tests/test_sprite_system.py::test_cache_rasterizes_frames PASSED         [ 69%]
+tests/test_sprite_system.py::test_flip_produces_mirror PASSED            [ 70%]
+tests/test_sprite_system.py::test_cache_hit_returns_same_object PASSED   [ 71%]
+tests/test_sprite_system.py::test_missing_move_returns_none PASSED       [ 73%]
+tests/test_sprite_system.py::test_all_four_palettes_preload PASSED       [ 74%]
+tests/test_sprite_system.py::test_state_map_covers_all_engine_states PASSED [ 76%]
+tests/test_sprite_system.py::test_sprite_system_resolves_rush_idle PASSED [ 77%]
+tests/test_sprite_system.py::test_sprite_system_flips_when_facing_left PASSED [ 78%]
+tests/test_sprite_system.py::test_state_frame_advances_across_frames PASSED [ 80%]
+tests/test_sprite_system.py::test_non_looping_state_clamps_to_last_frame PASSED [ 81%]
+tests/test_sprite_system.py::test_unknown_character_returns_none PASSED  [ 83%]
+test_characters.py::test_character_stats PASSED                          [ 84%]
+test_characters.py::test_character_attacks PASSED                        [ 85%]
+test_characters.py::test_game_creation PASSED                            [ 87%]
+test_characters.py::test_headless_match PASSED                           [ 88%]
+test_characters.py::test_character_attack_data_used PASSED               [ 90%]
+test_characters.py::test_special_moves PASSED                            [ 91%]
+test_characters.py::test_projectile_system PASSED                        [ 92%]
+test_characters.py::test_shield_mechanics PASSED                         [ 94%]
+test_characters.py::test_dodge_mechanics PASSED                          [ 95%]
+test_characters.py::test_counter_mechanic PASSED                         [ 97%]
+test_characters.py::test_reflector_mechanic PASSED                       [ 98%]
+test_characters.py::test_super_armor PASSED                              [100%]
+
+=============================== warnings summary ===============================
+tests/test_cycle13_functional.py:34
+  /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/tests/test_cycle13_functional.py:34: PytestCollectionWarning: cannot collect test class 'TestResult' because it has a __init__ constructor (from: tests/test_cycle13_functional.py)
+    @dataclass
+
+tests/test_adversarial_properties.py::test_extreme_positions
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_extreme_positions returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_extreme_velocities
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_extreme_velocities returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_extreme_damage
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_extreme_damage returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_rapid_state_changes
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_rapid_state_changes returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_simultaneous_attacks
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_simultaneous_attacks returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_stock_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_stock_edge_cases returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_character_combos
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_character_combos returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_long_match
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_long_match returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_projectile_stress
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_projectile_stress returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_adversarial_properties.py::test_menu_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_adversarial_properties.py::test_menu_edge_cases returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_frame_advantage_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_frame_advantage_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_hit_spark_color_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_hit_spark_color_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_gamepad_rumble_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_gamepad_rumble_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_crowd_sounds_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_crowd_sounds_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle13_adversarial.py::test_training_mode_integration_edge_cases
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle13_adversarial.py::test_training_mode_integration_edge_cases returned <class 'test_cycle13_adversarial.AdversarialResult'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_game_engine
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_game_engine returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_characters
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_characters returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_menu_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_menu_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_audio_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_audio_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_training_mode
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_training_mode returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_replay_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_replay_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_visual_effects
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_visual_effects returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_settings_persistence
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_settings_persistence returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_gamepad_support
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_gamepad_support returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_stage_features
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_stage_features returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_cycle19_stock_icons
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_cycle19_stock_icons returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_cycle19_pause_menu
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_cycle19_pause_menu returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_combat_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_combat_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_defensive_mechanics
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_defensive_mechanics returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_projectile_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_projectile_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_ml_interface
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_ml_interface returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_input_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_input_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_cycle20_final.py::test_combo_counter
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_cycle20_final.py::test_combo_counter returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_character_stats
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_character_stats returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_character_attacks
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_character_attacks returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_game_creation
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_game_creation returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_headless_match
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_headless_match returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_character_attack_data_used
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_character_attack_data_used returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_special_moves
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_special_moves returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_projectile_system
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_projectile_system returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_shield_mechanics
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_shield_mechanics returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_dodge_mechanics
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_dodge_mechanics returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_counter_mechanic
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_counter_mechanic returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_reflector_mechanic
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_reflector_mechanic returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+test_characters.py::test_super_armor
+  /home/vader/.local/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but test_characters.py::test_super_armor returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 71 passed, 46 warnings in 8.95s ========================

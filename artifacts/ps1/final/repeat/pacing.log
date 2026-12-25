@@ -1,0 +1,29 @@
+Mon Dec 14 02:21:29 UTC 2026
+[AudioSystem] sounddevice not available - audio disabled
+transport: offscreen
+
+=== VERSUS MATCH START ===
+P1: RUSH vs P2: ZONE
+Stage: battlefield
+Stocks: 3
+
+=== STICK FIGURE FIGHTER ===
+Display: :2
+Headless: False
+
+Controls:
+  P1: WASD + Space/J/K/L
+  P2: Arrows + Enter/Numpad 1,2,3
+  P: Pause | Tab: Hitboxes | ESC: Quit
+
+Starting game...
+
+tick-end diagnostics {'frames': 3600, 'p50_ms': 16.6641385, 'p99_ms': 16.94667354, 'over_33_3_ms': 0, 'share_over_33_3_ms': 0.0, 'elapsed_s': 60.000628039000006, 'pass_p50': True, 'pass_p99': True, 'pass_share': True, 'passed': True}
+{'seed': 20261213, 'fighters': ('RUSH', 'ZONE'), 'weights': ['checkpoints/char_variety/rush_policy.npz', 'checkpoints/char_variety/zone_policy.npz'], 'stage': 'Battlefield', 'ticks': 3601, 'rematches_after': [], 'states': Counter({'ATTACKING': 6601, 'IDLE': 358, 'WALKING': 112, 'FALLING': 57, 'HITSTUN': 53, 'JUMPING': 20, 'LANDING': 1}), 'actions_sha256': 'c13d277d0e03c2dc843dd70c3f83aa318951ee929430bdcc0084d057152dcb1e', 'transport': 'offscreen', 'resolution': [1280, 720], 'target_fps': 60, 'sprites': True, 'clock': 'perf_counter_ns'}
+read /home/vader/Stick Figure Fighter/WorkTree/sff_wt_ps1/artifacts/ps1/final/repeat/pacing.json
+frame-count 3600
+over-33.3 ms 0 / 3600 share 0.0
+p50 ms 16.6641385 p99 ms 16.94667354
+S1 PASS
+Mon Dec 14 02:22:29 UTC 2026
+pace exit=0

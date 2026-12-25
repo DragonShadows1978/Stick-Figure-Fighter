@@ -1,0 +1,87 @@
+{
+  "0": {
+    "w1": 3,
+    "low": {
+      "knee": -10.43226733173147,
+      "elbow": 0.807508909020134
+    },
+    "w2": {
+      "contacts": 243,
+      "max_drift_px": 25.622678322989316,
+      "over_1px": 2,
+      "worst": {
+        "side": "l",
+        "start_tick": 1164,
+        "frames": 3,
+        "states": [
+          "IDLE"
+        ],
+        "drift": 25.622678322989316
+      },
+      "travel_px": 7694.914869739271,
+      "planted_travel_px": 7092.986077606459,
+      "planted_share": 0.9217757698009195,
+      "unplanted_by_state": {
+        "ATTACKING": 556.0022463929906,
+        "IDLE": 41.88110354447588,
+        "WALKING": 4.045442195349096
+      },
+      "travel_by_state": {
+        "ATTACKING": 7131.093522581475,
+        "IDLE": 436.29285891331483,
+        "WALKING": 127.52848824448688
+      },
+      "teleports_skipped": 0
+    },
+    "w5": {
+      "checked": 2783,
+      "max_err": 4.3410032600678304e-13,
+      "over": 0,
+      "first": []
+    }
+  },
+  "1": {
+    "w1": 5,
+    "low": {
+      "knee": -20.071378776013358,
+      "elbow": 0.8106346060893174
+    },
+    "w2": {
+      "contacts": 199,
+      "max_drift_px": 149.07542657075567,
+      "over_1px": 3,
+      "worst": {
+        "side": "l",
+        "start_tick": 2018,
+        "frames": 140,
+        "states": [
+          "ATTACKING",
+          "IDLE",
+          "WALKING"
+        ],
+        "drift": 149.07542657075567
+      },
+      "travel_px": 5657.008674581352,
+      "planted_travel_px": 5384.570590098473,
+      "planted_share": 0.9518406104436385,
+      "unplanted_by_state": {
+        "ATTACKING": 252.01421413800898,
+        "IDLE": 17.615117636899242,
+        "WALKING": 2.808752707970939
+      },
+      "travel_by_state": {
+        "ATTACKING": 5328.864246894545,
+        "IDLE": 252.37896124055328,
+        "WALKING": 75.40662992942919,
+        "LANDING": 0.3588365168355949
+      },
+      "teleports_skipped": 2
+    },
+    "w5": {
+      "checked": 2907,
+      "max_err": 6.430804311694326e-13,
+      "over": 0,
+      "first": []
+    }
+  }
+}

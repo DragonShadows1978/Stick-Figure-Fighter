@@ -1,0 +1,325 @@
+{
+  "status": "NOT MEASURED",
+  "reason": "Training timeout (rc=124), no retrained ZONE checkpoint.",
+  "bar": 0,
+  "ticks_before": 180,
+  "fixed_shipped": {
+    "ticks_before": 180,
+    "walkoffs": 0,
+    "losses": 0,
+    "seeds": [
+      {
+        "seed": 20261213,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            918,
+            920,
+            1495,
+            3179
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261214,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            1486,
+            1488
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261215,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            568,
+            570,
+            3178
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261216,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          [
+            1964,
+            1965,
+            1967
+          ]
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261217,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          [
+            1080
+          ]
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261218,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261219,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            956,
+            1324,
+            2919
+          ],
+          [
+            2450
+          ]
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261220,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261221,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            1428,
+            1430,
+            2060
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261222,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            1973
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261223,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            2349,
+            3316
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261224,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261225,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            933,
+            935,
+            2855,
+            3568
+          ],
+          [
+            3295
+          ]
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261226,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          [
+            1131,
+            1132,
+            1134
+          ]
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261227,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            2485
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261228,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261229,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            1028,
+            2338
+          ],
+          [
+            908,
+            909,
+            910,
+            1365,
+            1368
+          ]
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261230,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            712
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261231,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            1903,
+            1905,
+            3511
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261232,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [
+            1997,
+            1999
+          ],
+          []
+        ],
+        "rematches_after": []
+      },
+      {
+        "seed": 20261233,
+        "losses": 0,
+        "walkoffs": 0,
+        "events": [],
+        "damage_ticks": [
+          [],
+          []
+        ],
+        "rematches_after": []
+      }
+    ]
+  },
+  "players": {
+    "RUSH": {
+      "wins": 0,
+      "stocks_left": 63,
+      "losses": 0,
+      "stocks_taken": 0,
+      "walkoffs": 0
+    },
+    "ZONE": {
+      "wins": 0,
+      "stocks_left": 63,
+      "losses": 0,
+      "stocks_taken": 0,
+      "walkoffs": 0
+    }
+  },
+  "fixed_retrained": null
+}

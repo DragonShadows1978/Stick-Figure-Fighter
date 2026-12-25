@@ -1,0 +1,11 @@
+Suite Counter({'pass': 128, 'RuntimeError: Cannot open display: :99': 9}) retained 96 of 96, added Counter({'pass': 32})
+TESTS PASS: 96/96 retained, 32/32 added, identical nine :99 failures
+test_effects_comprehensive.py::test_projectile_rendering RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_hit_effects RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_shield_visualization RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_dodge_afterimages RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_counter_reflector RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_super_armor RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_knockback_trails RuntimeError: Cannot open display: :99
+test_effects_comprehensive.py::test_landing_dust RuntimeError: Cannot open display: :99
+test_visual_effects.py::test_visual_effects RuntimeError: Cannot open display: :99
