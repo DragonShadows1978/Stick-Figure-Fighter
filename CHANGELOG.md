@@ -37,3 +37,11 @@
   `--robots`. The simulation and AI interface are unchanged. tests/test_stick.py holds the motion rules: a foot planted
   (within 1 px) on at least 95% of walking frames, turns over 3 or more frames, hit-freeze shake at most 3 px per frame,
   damage flash at most 0.25 per frame, nothing below the floor. New tools: motion_sheet.py, record_clip.py.
+- 2026-12-27 | Back-airs and legs (David: "Fix both bugs"). Back-air can now be done: in the air left and right move
+  you without turning you round, so holding back plus attack is a back-air (you still turn on the ground, as you jump,
+  and with a side special). Its hitboxes sat on the attacker's own body; they now reach behind, over the drawn kick.
+  Hurtboxes run from head to feet (they stopped 40 px above the floor), and the low attacks (down tilts, down smashes,
+  GRAB's ground pound, ZONE's trap) rest on the floor so they can still be jumped. Over 192 bot matches, hits 4258 ->
+  4271 and match length 43 -> 42 s; back-airs used 0 -> 933; 698 hits land only on legs. Golden traces re-recorded.
+  Replays saved before this play out differently, and policies trained before it saw the old rules.
+  tests/test_backair_and_legs.py covers both.

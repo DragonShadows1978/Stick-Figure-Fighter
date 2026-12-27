@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 
-from engine import AttackType, FOOT_OFFSET, FighterState, GameLoop, InputState, Vector2  # noqa: E402
+from engine import AttackType, FOOT_OFFSET, GameLoop, InputState, Vector2  # noqa: E402
 from match_setup import create_game  # noqa: E402
 from stick import StickAnimator  # noqa: E402
 
@@ -96,10 +96,8 @@ def run(char, name):
             inp = S(jump=True)
         if i == start:
             inp = S(**press)
-        f.input = inp if name != "bair" or i != start else S()
+        f.input = inp
         loop.step()
-        if name == "bair" and i == start:       # holding back turns you round first, so force it
-            f.current_attack, f.attack_frame, f.state = atk, 0, FighterState.ATTACKING
         sk = anim.skeletons(g)[0]
         if i >= start - 1:
             out.append((i - start, sk, f.position.x, f.position.y + FOOT_OFFSET,

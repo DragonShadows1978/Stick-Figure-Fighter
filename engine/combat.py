@@ -3,6 +3,7 @@ from dataclasses import dataclass, field, replace
 from enum import Enum, auto
 from typing import TYPE_CHECKING, Callable, List, Optional, Tuple
 
+from .config import FOOT_OFFSET
 from .geometry import AABB, Vector2
 
 if TYPE_CHECKING:
@@ -215,11 +216,12 @@ def default_attack(attack_type: AttackType) -> AttackData:
         return _single_hit(attack_type, 30, Vector2(25, -55), 55, 35, 8.0, 4.0, 0.08, 40, (8, 12), 8, 18)
     if attack_type in (A.UP_TILT, A.UP_AIR):
         return _single_hit(attack_type, 28, Vector2(-20, -90), 60, 40, 7.0, 5.0, 0.1, 85, (6, 10), 6, 18)
-    if attack_type in (A.DOWN_TILT, A.DOWN_AIR):
-        angle = 80 if attack_type == A.DOWN_TILT else 270
-        return _single_hit(attack_type, 25, Vector2(15, -20), 50, 25, 6.0, 3.0, 0.06, angle, (7, 10), 7, 15)
+    if attack_type == A.DOWN_TILT:      # along the floor
+        return _single_hit(attack_type, 25, Vector2(15, FOOT_OFFSET - 25), 50, 25, 6.0, 3.0, 0.06, 80, (7, 10), 7, 15)
+    if attack_type == A.DOWN_AIR:
+        return _single_hit(attack_type, 25, Vector2(15, -20), 50, 25, 6.0, 3.0, 0.06, 270, (7, 10), 7, 15)
     if attack_type == A.BACK_AIR:
-        return _single_hit(attack_type, 32, Vector2(-30, -55), 50, 35, 12.0, 6.0, 0.12, 35, (10, 14), 10, 18)
+        return _single_hit(attack_type, 32, Vector2(-75, -55), 50, 35, 12.0, 6.0, 0.12, 145, (10, 14), 10, 18)
     if attack_type == A.NEUTRAL_AIR:
         return _single_hit(attack_type, 26, Vector2(-25, -60), 70, 60, 6.0, 3.5, 0.07, 45, (5, 18), 5, 8)
     return _single_hit(attack_type, 20, Vector2(20, -50), 40, 30, 5.0, 3.0, 0.06, 45, (5, 10), 5, 10)

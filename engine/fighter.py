@@ -128,11 +128,11 @@ class Fighter:
         # Input
         self.input = InputState()
 
-        # Hurtbox (vulnerable area), relative to position (not the feet)
+        # Hurtbox (vulnerable area), from the top of the head down to the feet
         self.hurtbox = Hurtbox(
             offset=Vector2(-stats.width / 2, -stats.height),
             width=stats.width,
-            height=stats.height
+            height=stats.height + self.config.foot_offset
         )
 
         # Active hitboxes (set during attacks)

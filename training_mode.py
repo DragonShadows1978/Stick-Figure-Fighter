@@ -183,8 +183,8 @@ class CPUController:
 
         # STAND: Do nothing (default training dummy)
         if behavior == CPUBehavior.STAND:
-            # Face opponent
-            if not facing_opponent:
+            # Face opponent (only the ground turns you round)
+            if not facing_opponent and cpu_fighter.grounded:
                 if dx > 0:
                     inputs['right'] = True
                 else:
@@ -287,8 +287,8 @@ class CPUController:
 
         difficulty = self.state.difficulty.value
 
-        # Face opponent
-        if not facing_opponent:
+        # Face opponent (only the ground turns you round)
+        if not facing_opponent and cpu_fighter.grounded:
             if dx > 0:
                 inputs['right'] = True
             else:

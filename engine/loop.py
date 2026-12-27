@@ -230,27 +230,28 @@ class GameLoop:
         inp = fighter.input
         previous_vx = fighter.velocity.x
 
-        # Horizontal movement
+        # Horizontal movement. Only the ground turns you round: in the air you keep
+        # facing the way you took off, so holding back plus attack is a back-air.
         if inp.left and not inp.right:
             if fighter.grounded:
                 fighter.velocity.x = -fighter.stats.walk_speed
                 fighter.state = FighterState.WALKING
+                fighter.facing_right = False
             else:
                 fighter.velocity.x = max(
                     fighter.velocity.x - 0.3,
                     -fighter.stats.air_speed
                 )
-            fighter.facing_right = False
         elif inp.right and not inp.left:
             if fighter.grounded:
                 fighter.velocity.x = fighter.stats.walk_speed
                 fighter.state = FighterState.WALKING
+                fighter.facing_right = True
             else:
                 fighter.velocity.x = min(
                     fighter.velocity.x + 0.3,
                     fighter.stats.air_speed
                 )
-            fighter.facing_right = True
         else:
             if fighter.grounded:
                 fighter.velocity.x = self._ground_speed(fighter.velocity.x)

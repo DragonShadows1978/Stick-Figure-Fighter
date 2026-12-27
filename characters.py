@@ -18,7 +18,7 @@ from typing import Dict, List, Tuple, Optional
 from enum import Enum, auto
 
 from engine import (
-    FighterStats, AttackType, AttackData, Hitbox, ProjectileSpec, Vector2
+    FOOT_OFFSET, FighterStats, AttackType, AttackData, Hitbox, ProjectileSpec, Vector2
 )
 
 
@@ -193,7 +193,7 @@ def create_rush_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.DOWN_TILT,
         total_frames=18,
         hitboxes=[Hitbox(
-            offset=Vector2(15, -15),
+            offset=Vector2(15, FOOT_OFFSET - 20),
             width=45,
             height=20,
             damage=4.0,
@@ -248,7 +248,7 @@ def create_rush_attacks() -> Dict[AttackType, AttackData]:
         total_frames=35,
         hitboxes=[
             Hitbox(  # Front hit
-                offset=Vector2(15, -20),
+                offset=Vector2(15, FOOT_OFFSET - 25),
                 width=50,
                 height=25,
                 damage=11.0,
@@ -258,7 +258,7 @@ def create_rush_attacks() -> Dict[AttackType, AttackData]:
                 active_frames=(8, 10)
             ),
             Hitbox(  # Back hit
-                offset=Vector2(-45, -20),
+                offset=Vector2(-45, FOOT_OFFSET - 25),
                 width=50,
                 height=25,
                 damage=10.0,
@@ -315,7 +315,7 @@ def create_rush_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.BACK_AIR,
         total_frames=26,
         hitboxes=[Hitbox(
-            offset=Vector2(-25, -50),
+            offset=Vector2(-65, -50),
             width=45,
             height=35,
             damage=9.0,
@@ -549,7 +549,7 @@ def create_zone_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.DOWN_TILT,
         total_frames=22,
         hitboxes=[Hitbox(
-            offset=Vector2(18, -18),
+            offset=Vector2(18, FOOT_OFFSET - 22),
             width=55,
             height=22,
             damage=5.0,
@@ -604,7 +604,7 @@ def create_zone_attacks() -> Dict[AttackType, AttackData]:
         total_frames=38,
         hitboxes=[
             Hitbox(
-                offset=Vector2(20, -22),
+                offset=Vector2(20, FOOT_OFFSET - 28),
                 width=60,
                 height=28,
                 damage=12.0,
@@ -614,7 +614,7 @@ def create_zone_attacks() -> Dict[AttackType, AttackData]:
                 active_frames=(10, 13)
             ),
             Hitbox(
-                offset=Vector2(-50, -22),
+                offset=Vector2(-50, FOOT_OFFSET - 28),
                 width=60,
                 height=28,
                 damage=11.0,
@@ -671,7 +671,7 @@ def create_zone_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.BACK_AIR,
         total_frames=30,
         hitboxes=[Hitbox(
-            offset=Vector2(-28, -52),
+            offset=Vector2(-72, -52),
             width=50,
             height=38,
             damage=11.0,
@@ -798,7 +798,7 @@ def create_zone_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.DOWN_SPECIAL,
         total_frames=50,
         hitboxes=[Hitbox(
-            offset=Vector2(30, -10),  # Trap at feet level
+            offset=Vector2(30, FOOT_OFFSET - 30),  # Trap at feet level
             width=50,
             height=30,
             damage=6.0,
@@ -884,7 +884,7 @@ def create_grab_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.DOWN_TILT,
         total_frames=30,
         hitboxes=[Hitbox(
-            offset=Vector2(18, -20),
+            offset=Vector2(18, FOOT_OFFSET - 28),
             width=60,
             height=28,
             damage=9.0,
@@ -940,7 +940,7 @@ def create_grab_attacks() -> Dict[AttackType, AttackData]:
         total_frames=48,
         hitboxes=[
             Hitbox(
-                offset=Vector2(25, -25),
+                offset=Vector2(25, FOOT_OFFSET - 35),
                 width=70,
                 height=35,
                 damage=18.0,
@@ -950,7 +950,7 @@ def create_grab_attacks() -> Dict[AttackType, AttackData]:
                 active_frames=(14, 18)
             ),
             Hitbox(
-                offset=Vector2(-55, -25),
+                offset=Vector2(-55, FOOT_OFFSET - 35),
                 width=70,
                 height=35,
                 damage=16.0,
@@ -1007,7 +1007,7 @@ def create_grab_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.BACK_AIR,
         total_frames=35,
         hitboxes=[Hitbox(
-            offset=Vector2(-30, -55),
+            offset=Vector2(-75, -55),
             width=50,
             height=45,
             damage=15.0,
@@ -1142,7 +1142,7 @@ def create_grab_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.DOWN_SPECIAL,
         total_frames=60,
         hitboxes=[Hitbox(
-            offset=Vector2(-35, -20),
+            offset=Vector2(-35, FOOT_OFFSET - 40),
             width=90,
             height=40,
             damage=20.0,
@@ -1228,7 +1228,7 @@ def create_flex_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.DOWN_TILT,
         total_frames=24,
         hitboxes=[Hitbox(
-            offset=Vector2(16, -18),
+            offset=Vector2(16, FOOT_OFFSET - 24),
             width=50,
             height=24,
             damage=6.0,
@@ -1283,7 +1283,7 @@ def create_flex_attacks() -> Dict[AttackType, AttackData]:
         total_frames=38,
         hitboxes=[
             Hitbox(
-                offset=Vector2(18, -22),
+                offset=Vector2(18, FOOT_OFFSET - 28),
                 width=55,
                 height=28,
                 damage=13.0,
@@ -1293,7 +1293,7 @@ def create_flex_attacks() -> Dict[AttackType, AttackData]:
                 active_frames=(9, 12)
             ),
             Hitbox(
-                offset=Vector2(-48, -22),
+                offset=Vector2(-48, FOOT_OFFSET - 28),
                 width=55,
                 height=28,
                 damage=12.0,
@@ -1350,7 +1350,7 @@ def create_flex_attacks() -> Dict[AttackType, AttackData]:
         attack_type=AttackType.BACK_AIR,
         total_frames=34,
         hitboxes=[Hitbox(
-            offset=Vector2(-28, -54),
+            offset=Vector2(-72, -54),
             width=50,
             height=38,
             damage=13.0,
